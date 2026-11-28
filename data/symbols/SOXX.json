@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T12:28:53.997533+00:00",
+  "generated_at": "2026-11-28T20:29:48.522134+00:00",
   "snapshot": {
     "symbol": "SOXX",
     "price": 134.07,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-27T23:11:55.372580+00:00",
-      "close": 511.06
-    },
     {
       "timestamp": "2026-10-28T02:18:19.327422+00:00",
       "close": 511.06
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-11-28T12:28:53.997533+00:00",
       "close": 134.07
+    },
+    {
+      "timestamp": "2026-11-28T20:29:48.522134+00:00",
+      "close": 134.07
     }
   ],
   "events": [
@@ -509,6 +509,30 @@
       "timestamp": "2026-11-27T17:33:38+00:00",
       "title": "Chips Are Having a Good Black Friday",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-11-27T17:15:13+00:00",
+      "title": "If You Invested $1000 In iShares PHLX SOX Semiconductor Sector Index Fund Stock 20 Years Ago, You Would Have This Much Today",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-11-27T13:42:59+00:00",
+      "title": "Wall Street’s $6 Trillion Rout Is Reversing. SOXL, DRAM See Heavy Black Friday Trading",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-11-27T12:48:16+00:00",
+      "title": "AMD Stock Rises Over 2% as Chipmakers Rebound Despite AI Export, Security Scrutiny",
+      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -540,30 +564,6 @@
     {
       "timestamp": "2026-11-27T11:02:56+00:00",
       "title": "ETFs Are Net Sellers of Entegris (ENTG) on Wednesday",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-11-27T11:02:29+00:00",
-      "title": "ETFs Sold $34.5 Million of Taiwan Semiconductor (TSM) on Nov. 25",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-11-27T11:02:04+00:00",
-      "title": "ETFs Are Net Sellers of NXP Semiconductors (NXPI) on Nov. 25",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-11-27T11:00:09+00:00",
-      "title": "ETF Activity: QQQ Leads With $2.88 Billion Inflow on Nov. 25",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
