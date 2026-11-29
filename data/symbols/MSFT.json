@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:33:37.660108+00:00",
+  "generated_at": "2026-11-29T09:22:16.193125+00:00",
   "snapshot": {
     "symbol": "MSFT",
     "price": 492.85,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/MSFT"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-28T08:43:58.262628+00:00",
-      "close": 531.33
-    },
     {
       "timestamp": "2026-10-28T15:29:38.731217+00:00",
       "close": 528.24
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-11-29T01:33:37.660108+00:00",
       "close": 492.85
+    },
+    {
+      "timestamp": "2026-11-29T09:22:16.193125+00:00",
+      "close": 492.85
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-11-29T03:03:00+00:00",
+      "title": "Bill Ackman's Microsoft sale hides a surprising $310 bet",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-11-28T15:20:02+00:00",
       "title": "Is Microsoft Office's Moat In Trouble?",
@@ -557,14 +565,6 @@
       "timestamp": "2026-11-28T11:05:18+00:00",
       "title": "Gavin Baker Got “Much Better Versions” of His Claude Code Builds From Grok Bot. Warning for Anthropic",
       "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-11-28T09:15:00+00:00",
-      "title": "The Next Decade Belongs To Boring Cash Flow",
-      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

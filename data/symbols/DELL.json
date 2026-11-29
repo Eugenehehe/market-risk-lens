@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T01:33:37.660108+00:00",
+  "generated_at": "2026-11-29T09:22:16.193125+00:00",
   "snapshot": {
     "symbol": "DELL",
     "price": 316.96,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/DELL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-28T08:43:58.262628+00:00",
-      "close": 501.96
-    },
     {
       "timestamp": "2026-10-28T15:29:38.731217+00:00",
       "close": 496.85
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-11-29T01:33:37.660108+00:00",
       "close": 316.96
+    },
+    {
+      "timestamp": "2026-11-29T09:22:16.193125+00:00",
+      "close": 316.96
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-11-29T01:03:00+00:00",
+      "title": "Nvidia faces a troubling new threat in four countries",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-11-28T19:07:14+00:00",
       "title": "Dell Technologies (DELL) Pauses AI Server Shipments To Southeast Asia",
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-11-27T23:23:55+00:00",
       "title": "Plot Twist: Nvidia’s Vera Rubin Gets 2-6.5x GB300’s Tokens per Dollar. Amazon’s Trainium Edge Was Against the Old Chip",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-11-27T21:03:59+00:00",
-      "title": "How NVIDIA’s new export restrictions could impact neoclouds like CoreWeave, Nebius",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
