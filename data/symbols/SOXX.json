@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T09:22:16.193125+00:00",
+  "generated_at": "2026-11-29T18:02:35.322988+00:00",
   "snapshot": {
     "symbol": "SOXX",
     "price": 134.07,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-28T15:29:38.731217+00:00",
-      "close": 516.14
-    },
     {
       "timestamp": "2026-10-28T20:30:18.732831+00:00",
       "close": 521.94
@@ -502,9 +498,29 @@
     {
       "timestamp": "2026-11-29T09:22:16.193125+00:00",
       "close": 134.07
+    },
+    {
+      "timestamp": "2026-11-29T18:02:35.322988+00:00",
+      "close": 134.07
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-11-29T09:08:00+00:00",
+      "title": "QQQ: Black Friday Prices On The Nasdaq, Leverage Sold Separately",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-11-29T07:30:33+00:00",
+      "title": "This Feels Like 2018 All Over Again",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-11-27T17:33:38+00:00",
       "title": "Chips Are Having a Good Black Friday",
@@ -548,22 +564,6 @@
     {
       "timestamp": "2026-11-27T11:03:45+00:00",
       "title": "iShares PHLX SOX Semiconductor (SOXX) Sells AMD and Broadcom on Nov. 25",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-11-27T11:03:13+00:00",
-      "title": "ETFs Are Net Sellers of ON Semiconductor (ON) on Nov. 25",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-11-27T11:02:56+00:00",
-      "title": "ETFs Are Net Sellers of Entegris (ENTG) on Wednesday",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
