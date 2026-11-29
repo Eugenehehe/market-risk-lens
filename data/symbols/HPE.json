@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:29:48.522134+00:00",
+  "generated_at": "2026-11-29T01:33:37.660108+00:00",
   "snapshot": {
     "symbol": "HPE",
     "price": 42.76,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/HPE"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-28T02:18:19.327422+00:00",
-      "close": 60.84
-    },
     {
       "timestamp": "2026-10-28T08:43:58.262628+00:00",
       "close": 60.84
@@ -502,12 +498,24 @@
     {
       "timestamp": "2026-11-28T20:29:48.522134+00:00",
       "close": 42.76
+    },
+    {
+      "timestamp": "2026-11-29T01:33:37.660108+00:00",
+      "close": 42.76
     }
   ],
   "events": [
     {
       "timestamp": "2026-11-28T14:32:00+00:00",
       "title": "Dell Stock Shrugged Off the Nvidia Shipment Pause Reports and Jumped 6.7%",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-11-28T14:00:03+00:00",
+      "title": "HPE Stock: 105% Earnings Growth and Strong Orders Strengthen the Buy Case",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
@@ -557,14 +565,6 @@
       "timestamp": "2026-11-27T12:37:00+00:00",
       "title": "UI's Enterprise Technology Sales Surge: Can UniFi Momentum Sustain?",
       "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-11-27T12:20:52+00:00",
-      "title": "Corning shares are trading lower after the company reported Q1 financial results and issued Q2 sales guidance below estimates.",
-      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
