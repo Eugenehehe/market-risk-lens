@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T07:56:20.541722+00:00",
+  "generated_at": "2026-11-30T20:56:47.894541+00:00",
   "snapshot": {
     "symbol": "TSM",
-    "price": 353.34,
-    "change_pct": 3.2131798796518174
+    "price": 365.54,
+    "change_pct": 3.452765042169026
   },
   "risk": {
-    "score": 72,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/TSM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-29T06:02:48.536891+00:00",
-      "close": 439.51
-    },
     {
       "timestamp": "2026-10-29T12:52:00.102076+00:00",
       "close": 439.51
@@ -502,9 +498,61 @@
     {
       "timestamp": "2026-11-30T07:56:20.541722+00:00",
       "close": 353.34
+    },
+    {
+      "timestamp": "2026-11-30T20:56:47.894541+00:00",
+      "close": 365.54
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-11-30T13:08:25+00:00",
+      "title": "3 Stocks I'm Buying After Chip Stocks Tanked",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-11-30T12:22:08+00:00",
+      "title": "Amazon Is Coming for Nvidia’s Customers With Its Own Trainium AI Chips",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-11-30T12:09:09+00:00",
+      "title": "AI Capex Sustainability Concerns Widen ASE's Performance-Valuation Gap",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-11-30T09:26:30+00:00",
+      "title": "Why TSMC Stock Is Climbing Today Ahead of Trump’s Arizona Plant Visit?",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-11-30T05:50:02+00:00",
+      "title": "Follow the Smart Money: This Top Tech Billionaire Investor Just Bought These 3 AI Stocks After Dumping Microsoft and Meta",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-11-30T05:14:00+00:00",
+      "title": "SGA U.S. Large Cap Growth WRAP Q3 2026 Portfolio Update",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-11-29T16:57:36+00:00",
       "title": "Microsoft CEO Satya Nadella Says Jensen Huang Is a Unique Talent, but Founders Are ‘Not Gods’",
@@ -516,38 +564,6 @@
     {
       "timestamp": "2026-11-29T16:33:02+00:00",
       "title": "A Billionaire Tech Investor Just Made a Big Bet on These 5 AI Stocks",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-11-29T12:09:19+00:00",
-      "title": "Taiwan Semiconductor Manufacturing (TSM) Reached Version 0.9 Of Its A14 Process Kit",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-11-29T11:39:19+00:00",
-      "title": "Tracking Ruane, Cunniff, & Goldfarb's Sequoia Fund Portfolio - Q3 2026 Update",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-11-28T15:53:11+00:00",
-      "title": "Consumer Tech (Nov 23-27): Palantir Wins Polish Defense Deal, Nvidia Faces China Curbs & More",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-11-28T05:06:19+00:00",
-      "title": "Taiwan, South Korea share chip whiplash but not the factory boom",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

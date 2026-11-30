@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T07:56:20.541722+00:00",
+  "generated_at": "2026-11-30T20:56:47.894541+00:00",
   "snapshot": {
     "symbol": "SOXX",
-    "price": 134.07,
-    "change_pct": 4.758556024378802
+    "price": 138.63,
+    "change_pct": 3.4012083240098523
   },
   "risk": {
-    "score": 64,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-29T06:02:48.536891+00:00",
-      "close": 521.94
-    },
     {
       "timestamp": "2026-10-29T12:52:00.102076+00:00",
       "close": 521.94
@@ -502,9 +498,61 @@
     {
       "timestamp": "2026-11-30T07:56:20.541722+00:00",
       "close": 134.07
+    },
+    {
+      "timestamp": "2026-11-30T20:56:47.894541+00:00",
+      "close": 138.63
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-11-30T15:20:00+00:00",
+      "title": "Has The Market Selloff Gone Too Far?",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-11-30T13:55:07+00:00",
+      "title": "How We'll Know Chip Stocks Bottomed In 2027",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-11-30T13:08:25+00:00",
+      "title": "3 Stocks I'm Buying After Chip Stocks Tanked",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-11-30T11:25:26+00:00",
+      "title": "Is AI Capex A Bubble? Follow The Money",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-11-30T06:34:06+00:00",
+      "title": "Semiconductors Trading At 10x Forward P/E: Growth Sustainability Fears Are Overdone",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-11-30T00:09:53+00:00",
+      "title": "‘Another Moment of Truth’: Dan Ives Says Nvidia CEO Jensen Huang’s Washington Trip Could Clear the ‘Black Cloud’ Over Tech Stocks",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-11-29T09:08:00+00:00",
       "title": "QQQ: Black Friday Prices On The Nasdaq, Leverage Sold Separately",
