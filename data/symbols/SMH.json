@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-11-30T00:00:14.943703+00:00",
+  "generated_at": "2026-11-30T07:56:20.541722+00:00",
   "snapshot": {
     "symbol": "SMH",
     "price": 440.06,
     "change_pct": 4.166074894664584
   },
   "risk": {
-    "score": 66,
+    "score": 70,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-29T00:19:33.515697+00:00",
-      "close": 567.67
-    },
     {
       "timestamp": "2026-10-29T06:02:48.536891+00:00",
       "close": 567.67
@@ -502,13 +498,33 @@
     {
       "timestamp": "2026-11-30T00:00:14.943703+00:00",
       "close": 440.06
+    },
+    {
+      "timestamp": "2026-11-30T07:56:20.541722+00:00",
+      "close": 440.06
     }
   ],
   "events": [
     {
+      "timestamp": "2026-11-29T21:56:20+00:00",
+      "title": "RSPT: A Lot Of SMH's Upside, A Fraction Of The Pain - Upgrade",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-11-29T07:30:33+00:00",
       "title": "This Feels Like 2018 All Over Again",
       "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-11-28T15:05:00+00:00",
+      "title": "3 Leveraged ETFs Show How an 18% Chip Sell-Off Can Turn Into a Nearly 50% Loss",
+      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
