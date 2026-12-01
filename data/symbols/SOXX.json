@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-11-30T20:56:47.894541+00:00",
+  "generated_at": "2026-12-01T09:46:32.898783+00:00",
   "snapshot": {
     "symbol": "SOXX",
-    "price": 138.63,
-    "change_pct": 3.4012083240098523
+    "price": 137.91,
+    "change_pct": 2.8641754307451306
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 73,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-29T12:52:00.102076+00:00",
-      "close": 521.94
-    },
     {
       "timestamp": "2026-10-29T18:44:08.453563+00:00",
       "close": 509.38
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-11-30T20:56:47.894541+00:00",
       "close": 138.63
+    },
+    {
+      "timestamp": "2026-12-01T09:46:32.898783+00:00",
+      "close": 137.91
     }
   ],
   "events": [
@@ -517,6 +517,14 @@
       "timestamp": "2026-11-30T13:55:07+00:00",
       "title": "How We'll Know Chip Stocks Bottomed In 2027",
       "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-11-30T13:37:16+00:00",
+      "title": "Chip Stocks Haven’t Done This Since the 2008 Crash",
+      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-11-29T09:08:00+00:00",
       "title": "QQQ: Black Friday Prices On The Nasdaq, Leverage Sold Separately",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-11-29T07:30:33+00:00",
-      "title": "This Feels Like 2018 All Over Again",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
