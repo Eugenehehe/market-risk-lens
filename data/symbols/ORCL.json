@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-01T09:46:32.898783+00:00",
+  "generated_at": "2026-12-02T07:18:47.179178+00:00",
   "snapshot": {
     "symbol": "ORCL",
-    "price": 110.44,
-    "change_pct": 3.0897040978250745
+    "price": 109.23,
+    "change_pct": -1.0956175298804771
   },
   "risk": {
-    "score": 75,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 59,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ORCL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-29T18:44:08.453563+00:00",
-      "close": 138.45
-    },
     {
       "timestamp": "2026-10-29T23:00:14.729331+00:00",
       "close": 139.56
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-01T09:46:32.898783+00:00",
       "close": 110.44
+    },
+    {
+      "timestamp": "2026-12-02T07:18:47.179178+00:00",
+      "close": 109.23
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-01T01:34:00+00:00",
-      "title": "Bloom Energy Retail Bulls Smell More Deals After SpaceX Buzz: ‘We Got Conviction’",
+      "timestamp": "2026-12-02T02:20:32+00:00",
+      "title": "Bloom Energy (BE) Is Suddenly Taking Wall Street by Storm. Here’s What’s Happening",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-11-30T22:17:41+00:00",
-      "title": "BE Stock Leaps As SpaceX Reportedly Chooses Bloom Systems To Power Starbase AI Campus",
+      "timestamp": "2026-12-02T00:22:37+00:00",
+      "title": "J.P. Morgan’s AI Playbook for 2027: 5 Stocks to Watch and Why",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-11-30T19:06:28+00:00",
-      "title": "S&P 500 Most Active Stocks: Nov. 30, 2026",
-      "source": "ChartMill",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-11-30T18:39:36+00:00",
-      "title": "AI stocks face an uncomfortable reality despite Wall Street's recent rally",
+      "timestamp": "2026-12-01T21:46:00+00:00",
+      "title": "AMD’s AI Growth Could Outrun Wall Street’s Forecasts",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-11-30T18:35:46+00:00",
-      "title": "Oracle stock is crumbling as investors rush to insure against potential debt disaster",
+      "timestamp": "2026-12-01T21:45:02+00:00",
+      "title": "Oracle (ORCL) Stock Dips While Market Gains: Key Facts",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-11-30T18:13:50+00:00",
-      "title": "Oracle Stocks Climb 3.61% as Hyperscalers Bounce on Fiscal Quarter's Final Day",
+      "timestamp": "2026-12-01T21:25:11+00:00",
+      "title": "MongoDB Earnings Beat Estimates But Stock Falls Late",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-11-30T17:45:48+00:00",
-      "title": "Oracle’s $664 Billion AI Backlog Is Now Double Its Market Cap—Why I’m Buying the 57% Crash at $107",
+      "timestamp": "2026-12-01T20:56:00+00:00",
+      "title": "Oracle Stock (ORCL) Looks Cheap Ahead of Earnings for a Very Expensive Reason",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-11-30T17:04:47+00:00",
-      "title": "AMD Stock Is Positioned for a Major Rally in 2027",
+      "timestamp": "2026-12-01T20:47:37+00:00",
+      "title": "5 Best Undervalued Stocks To Buy Now",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-01T19:56:01+00:00",
+      "title": "SpaceX's AI Plans Could Be Worth Nearly 7 Times Bloom Energy's 2025 Revenue",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
