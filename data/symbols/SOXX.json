@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T07:18:47.179178+00:00",
+  "generated_at": "2026-12-03T09:12:31.968597+00:00",
   "snapshot": {
     "symbol": "SOXX",
-    "price": 144.86,
-    "change_pct": 5.039518526575315
+    "price": 141.16,
+    "change_pct": -2.554190252657751
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 71,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-29T23:00:14.729331+00:00",
-      "close": 513.86
-    },
     {
       "timestamp": "2026-10-30T02:31:46.693429+00:00",
       "close": 513.86
@@ -502,69 +498,73 @@
     {
       "timestamp": "2026-12-02T07:18:47.179178+00:00",
       "close": 144.86
+    },
+    {
+      "timestamp": "2026-12-03T09:12:31.968597+00:00",
+      "close": 141.16
     }
   ],
   "events": [
     {
+      "timestamp": "2026-12-02T19:29:22+00:00",
+      "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-02T17:42:00+00:00",
+      "title": "Intel Stock Gets Snagged in Report of Delay at Elon Musk’s Chip-Making Operation",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-02T17:03:15+00:00",
+      "title": "Chip Stocks Just Had Their Best Start to December Since 1997",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-02T16:49:00+00:00",
+      "title": "Can the Tech Sector Keep Rallying Without Nvidia?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-02T14:35:02+00:00",
+      "title": "SMH vs. SOXX: Nvidia is the Tiebreaker Right Now",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-02T08:21:02+00:00",
+      "title": "What's Going On With AMD, Intel, and Broadcom Stocks Wednesday?",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-02T07:01:27+00:00",
+      "title": "Why Is Micron Technology Stock Falling Wednesday?",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-01T22:18:00+00:00",
       "title": "Semiconductor Sector Navigates A Changing AI Outlook",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-01T14:28:00+00:00",
-      "title": "Chip Stocks Just Fell More Than 10% for a Second Straight Month, a First Since 2008",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-01T14:05:20+00:00",
-      "title": "Chip stocks rise amid Jensen Huang's appearance before Congress",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-01T09:13:09+00:00",
-      "title": "What's Going On With NVIDIA, AMD, Broadcom Stocks Tuesday?",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-11-30T21:31:36+00:00",
-      "title": "Jim Cramer Says Anthropic, Not Nvidia, Is ‘the Key to this Market’: ANT Stock Jumps Nearly 16% After Rocky IPO Start",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-11-30T15:20:00+00:00",
-      "title": "Has The Market Selloff Gone Too Far?",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-11-30T13:55:07+00:00",
-      "title": "How We'll Know Chip Stocks Bottomed In 2027",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-11-30T13:37:16+00:00",
-      "title": "Chip Stocks Haven’t Done This Since the 2008 Crash",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

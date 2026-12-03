@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-02T07:18:47.179178+00:00",
+  "generated_at": "2026-12-03T09:12:31.968597+00:00",
   "snapshot": {
     "symbol": "DELL",
-    "price": 353.01,
-    "change_pct": 7.493909866017057
+    "price": 357.15,
+    "change_pct": 1.1727713095946335
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 60,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/DELL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-29T23:00:14.729331+00:00",
-      "close": 475.51
-    },
     {
       "timestamp": "2026-10-30T02:31:46.693429+00:00",
       "close": 475.51
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-02T07:18:47.179178+00:00",
       "close": 353.01
+    },
+    {
+      "timestamp": "2026-12-03T09:12:31.968597+00:00",
+      "close": 357.15
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-02T04:30:04+00:00",
-      "title": "Michael Dell’s $6.25B Trump Accounts Giveaway Has a Problem: 90% of Accounts Remain Unclaimed — DELL CEO Urges Parents to Claim Funds",
+      "timestamp": "2026-12-02T20:23:03+00:00",
+      "title": "Forget Nvidia: Super Micro Has More to Lose After Lawmakers Cry “Willful Blindness”",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-01T22:01:02+00:00",
-      "title": "Stock Market Today, Dec. 1: Stocks Roar Back After a Brutal November. Is Wall Street Setting Up for a December Rally?",
+      "timestamp": "2026-12-02T19:29:22+00:00",
+      "title": "Berkshire could drop 99% and still beat the S&P: Buffett's lesson",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-01T21:44:35+00:00",
-      "title": "Is Jensen Huang Nvidia's biggest risk?",
+      "timestamp": "2026-12-02T18:11:44+00:00",
+      "title": "Dell Technologies (DELL) Lifted Guidance, Is The Stock Still Cheap?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-01T20:07:09+00:00",
-      "title": "Dell Technologies (DELL) Supports Texas Weather Forecasting Infrastructure",
+      "timestamp": "2026-12-02T17:03:02+00:00",
+      "title": "Supermicro Just Reported $19.9 Billion in Quarterly Sales. Its Growth Story Is Far From Over",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-01T17:36:16+00:00",
-      "title": "S&P 500 Top Movers: Today's US Session Gainers and Losers",
-      "source": "ChartMill",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-01T10:35:02+00:00",
-      "title": "Dell Stock Is Down 46%. Here's Why It's a Buy Before 2027.",
+      "timestamp": "2026-12-02T16:52:49+00:00",
+      "title": "Why Is Dell Stock Going Up?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-01T04:52:09+00:00",
-      "title": "Trump Rules Out Blackwell Chips for China Days Before Huang Testifies. Here’s What Nvidia Still Has at Stake",
+      "timestamp": "2026-12-02T15:35:39+00:00",
+      "title": "Michael Burry on Nvidia Chip Rents Falling 30% to 40%: “Prices Have Some Catching Up to Do”",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-11-30T23:15:02+00:00",
-      "title": "Nvidia Tightens Export Controls a Day Before Huang Faces Lawmakers Who Are “Together Livid” About It",
+      "timestamp": "2026-12-02T14:43:30+00:00",
+      "title": "CoreWeave Is the Real Loser as OpenAI Is “Struggling to Close” Its $20 Billion Round",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-02T14:05:37+00:00",
+      "title": "Nvidia and SpaceX Will Launch a Vera Rubin Into Orbit in 2027. Nomura Already Calls SpaceX Its Largest Customer",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
