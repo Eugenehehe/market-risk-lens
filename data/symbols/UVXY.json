@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-03T09:12:31.968597+00:00",
+  "generated_at": "2026-12-04T06:58:13.087862+00:00",
   "snapshot": {
     "symbol": "UVXY",
-    "price": 17.8,
-    "change_pct": -3.365906623235615
+    "price": 17.81,
+    "change_pct": 0.05617977528089568
   },
   "risk": {
-    "score": 60,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 37,
+    "label": "低到中風險：暫無明顯異常"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/UVXY"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-30T02:31:46.693429+00:00",
-      "close": 16.75
-    },
     {
       "timestamp": "2026-10-30T08:56:08.889968+00:00",
       "close": 16.75
@@ -502,9 +498,22 @@
     {
       "timestamp": "2026-12-03T09:12:31.968597+00:00",
       "close": 17.8
+    },
+    {
+      "timestamp": "2026-12-04T06:58:13.087862+00:00",
+      "close": 17.81
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "timestamp": "2026-12-02T12:50:53+00:00",
+      "title": "This Rare VIX Signal Has Preceded S&P 500 Gains Every Time Since 1990",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    }
+  ],
   "cross_market": [],
   "probability_distribution": {
     "p10": null,

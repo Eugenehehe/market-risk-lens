@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-03T09:12:31.968597+00:00",
+  "generated_at": "2026-12-04T06:58:13.087862+00:00",
   "snapshot": {
     "symbol": "IWM",
-    "price": 276.97,
-    "change_pct": 0.5262775842044265
+    "price": 276.71,
+    "change_pct": -0.09387298263351385
   },
   "risk": {
-    "score": 55,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 47,
+    "label": "低到中風險：暫無明顯異常"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/IWM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-30T02:31:46.693429+00:00",
-      "close": 284.01
-    },
     {
       "timestamp": "2026-10-30T08:56:08.889968+00:00",
       "close": 284.01
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-03T09:12:31.968597+00:00",
       "close": 276.97
+    },
+    {
+      "timestamp": "2026-12-04T06:58:13.087862+00:00",
+      "close": 276.71
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-03T15:45:00+00:00",
+      "title": "ETFs to Consider for Broader U.S. Market Exposure in 2027",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-02T14:37:48+00:00",
       "title": "Small Cap Dividend Stocks Built for a Choppy Market",
@@ -522,49 +530,25 @@
       "sentiment": 0
     },
     {
+      "timestamp": "2026-12-02T13:47:07+00:00",
+      "title": "Nvidia Slides 3% on Subpoenas, Health Care Rallies: Stock Market Today",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-02T12:00:27+00:00",
+      "title": "8 Of 11 Sectors Rise Wednesday As Defensives Lead",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-02T10:20:02+00:00",
       "title": "Should iShares Russell 2000 ETF (IWM) Be on Your Investing Radar?",
       "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-01T20:33:23+00:00",
-      "title": "10 Undervalued Silver Miners With Surging Operating Cash Flow",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-01T19:50:00+00:00",
-      "title": "Job Openings Jump To 2.5-Year High In October",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-01T18:55:00+00:00",
-      "title": "December Gets Off To A Much Better Start",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-01T16:39:00+00:00",
-      "title": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-01T16:25:38+00:00",
-      "title": "15 Small-Cap Stocks Trade at Less Than Half the S&P 500's Sales Multiple: 2 ETFs to Watch",
-      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
