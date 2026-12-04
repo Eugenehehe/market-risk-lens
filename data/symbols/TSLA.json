@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T06:58:13.087862+00:00",
+  "generated_at": "2026-12-04T15:48:14.644566+00:00",
   "snapshot": {
     "symbol": "TSLA",
-    "price": 424.76,
-    "change_pct": 0.04003862549755155
+    "price": 410.71,
+    "change_pct": -3.307750258969777
   },
   "risk": {
-    "score": 51,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/TSLA"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-30T08:56:08.889968+00:00",
-      "close": 403.3
-    },
     {
       "timestamp": "2026-10-30T15:40:55.337129+00:00",
       "close": 399.8
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-04T06:58:13.087862+00:00",
       "close": 424.76
+    },
+    {
+      "timestamp": "2026-12-04T15:48:14.644566+00:00",
+      "close": 410.71
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-04T05:23:20+00:00",
-      "title": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
+      "timestamp": "2026-12-04T13:48:52+00:00",
+      "title": "Tesla Readies China FSD Launch While Elon Musk Addresses Hardware 3 Gap",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-04T04:33:00+00:00",
-      "title": "SpaceX is at the center of Wall Street's wildest deal talk",
+      "timestamp": "2026-12-04T13:39:42+00:00",
+      "title": "Tesla's Elon Musk on grimy robotaxis, naps behind the wheel, and what kids should study",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-04T04:03:00+00:00",
-      "title": "Mark Cuban and Dan Held Clash Over Bitcoin Miners' Breaking Point",
+      "timestamp": "2026-12-04T13:14:24+00:00",
+      "title": "Should One Number Scare You About Tesla Stock?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-04T03:30:55+00:00",
-      "title": "Elon Musk Needles MKBHD on Head-Shaving Bet, Says Tesla Will Sell ‘a Few’ Cybercabs in December: Crypto Punters Aren’t Convinced",
+      "timestamp": "2026-12-04T13:00:02+00:00",
+      "title": "Tesla's Chair Just Said No SpaceX Deal Has Been Reached. History Says It's Pretty Clear Which Stock Wins If One Is.",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-04T03:12:15+00:00",
-      "title": "Tesla Explores Possible SpaceX Combination as Cybercab Takes Center Stage",
+      "timestamp": "2026-12-04T12:44:00+00:00",
+      "title": "OpenAI Hits a Raw Nerve for the Stock Market",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-04T03:09:02+00:00",
-      "title": "Should You Buy Tesla Stock Before a Possible SpaceX Merger?",
+      "timestamp": "2026-12-04T12:41:44+00:00",
+      "title": "Elon Musk Says There’s 'No Immediate Risk’ From Quantum Threat: Michael Saylor Calls It 'Guerrilla Marketing' For Anthropic, Cloudflare",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-04T03:08:13+00:00",
-      "title": "Tesla-SpaceX Merger: Ross Gerber Says Price Matters, Then Adds ‘It’s All Paper Anyways’",
+      "timestamp": "2026-12-04T12:30:25+00:00",
+      "title": "Morgan Stanley upgrades Ford, Visteon and Rivian in 2027 auto outlook",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-04T03:04:00+00:00",
-      "title": "Are We Heading Toward the AI Singularity? Musk Doubles Down on Its Arrival",
+      "timestamp": "2026-12-04T12:13:30+00:00",
+      "title": "Tesla’s Model 3 Was The Highest-Registered Car In The UK In November – But Chinese Automakers Keep Pressure On",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

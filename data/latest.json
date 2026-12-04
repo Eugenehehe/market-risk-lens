@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T06:58:13.087862+00:00",
+  "generated_at": "2026-12-04T15:48:14.644566+00:00",
   "snapshot": {
     "symbol": "NVDA",
-    "price": 150.57,
-    "change_pct": -0.7579752175059351
+    "price": 136.92,
+    "change_pct": -9.065550906555098
   },
   "risk": {
-    "score": 57,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 72,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/NVDA"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-30T08:56:08.889968+00:00",
-      "close": 213.66
-    },
     {
       "timestamp": "2026-10-30T15:40:55.337129+00:00",
       "close": 205.79
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-04T06:58:13.087862+00:00",
       "close": 150.57
+    },
+    {
+      "timestamp": "2026-12-04T15:48:14.644566+00:00",
+      "close": 136.92
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-04T05:36:00+00:00",
-      "title": "Asian shares fall after US stocks zigzag, while bitcoin tumbles past a 2-year low",
+      "timestamp": "2026-12-04T13:48:01+00:00",
+      "title": "Stock Market Today: Dow Rises, Nasdaq Tumbles; OpenAI News Hits Anthropic, Nvidia; Jobs Report Due (Live Coverage)",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-04T05:23:20+00:00",
-      "title": "SpaceX’s Week Brings An Nvidia Orbital Computer And Tesla Merger Talks — But RKLB, FLY And ASTS Leave It In The Dust",
+      "timestamp": "2026-12-04T13:47:10+00:00",
+      "title": "Forget Palo Alto Networks: Why Fortinet Could Be the Smarter Cybersecurity Buy",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-04T05:20:02+00:00",
-      "title": "This 1 Projection Could Be Why Micron Is the Best-Performing S&P 500 Stock of 2027",
+      "timestamp": "2026-12-04T13:45:47+00:00",
+      "title": "Salesforce vs. Nvidia—Why Traders Keep Whiplash-Rotating Between Software and AI Silicon",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-04T05:14:22+00:00",
-      "title": "NVIDIA Partnership Could Be A Game Changer For Corsair Stock (CRSR)",
+      "timestamp": "2026-12-04T13:44:16+00:00",
+      "title": "These Are the Market's Top 5 Stocks. Don't Expect an Encore.",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-04T05:00:00+00:00",
-      "title": "AP Top Financial News at 12:36 a.m. EST",
+      "timestamp": "2026-12-04T13:35:01+00:00",
+      "title": "Elon Musk Says Nvidia Fixed Its Mistake. Is Nvidia Stock a Buy Now?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-04T05:00:00+00:00",
-      "title": "AP Top Extended Financial Headlines at 12:36 a.m. EST",
+      "timestamp": "2026-12-04T13:34:39+00:00",
+      "title": "This Cybersecurity Stock Just Closed at a Record High for the First Time Since Its IPO. Is It Too Late to Buy?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-04T04:53:02+00:00",
-      "title": "Prediction: Ripple (XRP) Will Spike in 2027 for 1 Reason",
+      "timestamp": "2026-12-04T13:31:01+00:00",
+      "title": "Wall Street Analyst Says It's Time to \"Own the Leader\" in AI. He's Not Talking About NVIDIA, OpenAI, or SpaceX.",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-04T04:44:53+00:00",
-      "title": "‘Maybe We’d Like to See These Guys Broken Up’: Elizabeth Warren Targets Nvidia as Polymarket Bettors Have Eyes on Jensen Huang",
+      "timestamp": "2026-12-04T13:28:09+00:00",
+      "title": "OpenAI revenue worries rattle AI trade, chip and neocloud stocks tumble",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

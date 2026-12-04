@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-04T06:58:13.087862+00:00",
+  "generated_at": "2026-12-04T15:48:14.644566+00:00",
   "snapshot": {
     "symbol": "IWM",
-    "price": 276.71,
-    "change_pct": -0.09387298263351385
+    "price": 276.58,
+    "change_pct": -0.046980593401035886
   },
   "risk": {
-    "score": 47,
-    "label": "低到中風險：暫無明顯異常"
+    "score": 51,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/IWM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-30T08:56:08.889968+00:00",
-      "close": 284.01
-    },
     {
       "timestamp": "2026-10-30T15:40:55.337129+00:00",
       "close": 279.42
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-04T06:58:13.087862+00:00",
       "close": 276.71
+    },
+    {
+      "timestamp": "2026-12-04T15:48:14.644566+00:00",
+      "close": 276.58
     }
   ],
   "events": [
@@ -509,6 +509,22 @@
       "timestamp": "2026-12-03T15:45:00+00:00",
       "title": "ETFs to Consider for Broader U.S. Market Exposure in 2027",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-03T13:58:09+00:00",
+      "title": "Stock Market Today: Anthropic Hits Record High as Cyber Stocks Soar, Bitcoin Slides",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-03T12:00:35+00:00",
+      "title": "8 Of 11 Sectors Fall Thursday As Cyclicals Lead",
+      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
