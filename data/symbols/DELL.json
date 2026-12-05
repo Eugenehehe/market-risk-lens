@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:53:09.924069+00:00",
+  "generated_at": "2026-12-05T12:51:47.503254+00:00",
   "snapshot": {
     "symbol": "DELL",
     "price": 355.17,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/DELL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-30T23:44:29.143797+00:00",
-      "close": 424.3
-    },
     {
       "timestamp": "2026-10-31T02:46:37.840435+00:00",
       "close": 424.3
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-05T03:53:09.924069+00:00",
       "close": 355.17
+    },
+    {
+      "timestamp": "2026-12-05T12:51:47.503254+00:00",
+      "close": 355.17
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-05T01:30:50+00:00",
+      "title": "Michael Dell Says Its Infrastructure Business Is “Roughly 4 Times Larger” Than Its Nearest Rival. It Trades at 11x Earnings",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-04T23:07:00+00:00",
       "title": "Jim Cramer sends strong signal on 3 popular AI stocks",
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-04T16:40:19+00:00",
       "title": "CoreWeave Sinks 11% as OpenAI Trails Internal Revenue Target",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-04T16:21:01+00:00",
-      "title": "Did AI Server Demand Just Shift Dell Technologies' (DELL) Investment Narrative?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T03:53:09.924069+00:00",
+  "generated_at": "2026-12-05T12:51:47.503254+00:00",
   "snapshot": {
     "symbol": "SPY",
     "price": 728.08,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SPY"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-30T23:44:29.143797+00:00",
-      "close": 755.72
-    },
     {
       "timestamp": "2026-10-31T02:46:37.840435+00:00",
       "close": 755.72
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-05T03:53:09.924069+00:00",
       "close": 728.08
+    },
+    {
+      "timestamp": "2026-12-05T12:51:47.503254+00:00",
+      "close": 728.08
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-05T09:46:52+00:00",
+      "title": "‘It’s Not a Million, It’s Like 10 Million’: Dave Ramsey to Newlyweds With $85,000 in Debt",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-04T23:36:11+00:00",
       "title": "Buying SPY At Once Won 38 Of 47 Dips",
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-04T18:47:10+00:00",
       "title": "Caterpillar Turned $1,000 Into $7,725 in 10 Years. Now It’s Cashing In on the AI Boom",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-04T16:34:49+00:00",
-      "title": "Kevin Hassett Says November Jobs Report Doesn’t Signal Weakness: It’s 'What Full Employment Looks Like'",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
