@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T12:51:47.503254+00:00",
+  "generated_at": "2026-12-05T21:01:44.012531+00:00",
   "snapshot": {
     "symbol": "IWM",
     "price": 275.8,
     "change_pct": -0.328864153807229
   },
   "risk": {
-    "score": 45,
+    "score": 49,
     "label": "低到中風險：暫無明顯異常"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/IWM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-31T02:46:37.840435+00:00",
-      "close": 279.33
-    },
     {
       "timestamp": "2026-10-31T08:57:29.739296+00:00",
       "close": 279.33
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-05T12:51:47.503254+00:00",
       "close": 275.8
+    },
+    {
+      "timestamp": "2026-12-05T21:01:44.012531+00:00",
+      "close": 275.8
     }
   ],
   "events": [
@@ -509,6 +509,22 @@
       "timestamp": "2026-12-04T19:56:00+00:00",
       "title": "Autocallable ETFs: 15% Yields, But What's the Catch?",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-04T13:41:40+00:00",
+      "title": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-04T12:00:22+00:00",
+      "title": "Defensives Lead Sectors Friday As Cyclicals Trail",
+      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
