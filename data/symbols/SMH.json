@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T22:47:02.013619+00:00",
+  "generated_at": "2026-12-05T03:53:09.924069+00:00",
   "snapshot": {
     "symbol": "SMH",
     "price": 440.79,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-30T20:08:43.522365+00:00",
-      "close": 522.49
-    },
     {
       "timestamp": "2026-10-30T23:44:29.143797+00:00",
       "close": 522.49
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-04T22:47:02.013619+00:00",
       "close": 440.79
+    },
+    {
+      "timestamp": "2026-12-05T03:53:09.924069+00:00",
+      "close": 440.79
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-04T15:42:00+00:00",
+      "title": "Tech ETF Areas That Benefit From Rising Cybersecurity Demand",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-04T11:13:50+00:00",
       "title": "OpenAI, Job Outlooks Cramp Wall Street Pre-Bell; Asia, Europe Off",
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-03T11:13:13+00:00",
       "title": "Pending Huang Capitol Show Dents Wall Street Pre-Bell; Asia, Europe Up",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-03T11:03:12+00:00",
-      "title": "Nvidia Drops 3% Before Huang's Senate Hearing. Sell Now?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
