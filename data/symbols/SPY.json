@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:15:20.970863+00:00",
+  "generated_at": "2026-12-06T10:32:23.823409+00:00",
   "snapshot": {
     "symbol": "SPY",
     "price": 728.08,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SPY"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-31T15:13:26.124013+00:00",
-      "close": 755.72
-    },
     {
       "timestamp": "2026-10-31T19:20:10.543568+00:00",
       "close": 755.72
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-06T02:15:20.970863+00:00",
       "close": 728.08
+    },
+    {
+      "timestamp": "2026-12-06T10:32:23.823409+00:00",
+      "close": 728.08
     }
   ],
   "events": [
@@ -530,6 +530,14 @@
       "sentiment": 0
     },
     {
+      "timestamp": "2026-12-05T12:00:00+00:00",
+      "title": "S&P 500 Snapshot: Early Week Gains Erased",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-05T09:46:52+00:00",
       "title": "‘It’s Not a Million, It’s Like 10 Million’: Dave Ramsey to Newlyweds With $85,000 in Debt",
       "source": "Yahoo",
@@ -538,32 +546,24 @@
       "sentiment": 0
     },
     {
+      "timestamp": "2026-12-05T08:30:00+00:00",
+      "title": "Investors, Why The Long Face?",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-05T08:30:00+00:00",
+      "title": "2027 S&P 500 Outlook: We've Been Spoiled",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-04T23:36:11+00:00",
       "title": "Buying SPY At Once Won 38 Of 47 Dips",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-04T22:58:08+00:00",
-      "title": "S&P 500, Nasdaq End Lower Amid Nvidia Weakness, While Quantum Security Risks Weigh On Bitcoin —  NVDA, TSLA, IBM, ANT In Focus",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-04T22:19:12+00:00",
-      "title": "Jim Cramer Says Investors Should Take “Tons of Risk” Until Their Late 20s",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-04T20:02:56+00:00",
-      "title": "At 63, He Moves $800,000 From His 401(k) Into a Sports-Team Fund. Teams Have Beaten the S&P 500 for 20 Years. After Manager Fees, a Plain S&P 500 Fund Leaves Him $181,000 Richer in 10 Years",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

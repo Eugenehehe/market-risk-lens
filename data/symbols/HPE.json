@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:15:20.970863+00:00",
+  "generated_at": "2026-12-06T10:32:23.823409+00:00",
   "snapshot": {
     "symbol": "HPE",
     "price": 46.22,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/HPE"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-31T15:13:26.124013+00:00",
-      "close": 55.09
-    },
     {
       "timestamp": "2026-10-31T19:20:10.543568+00:00",
       "close": 55.09
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-06T02:15:20.970863+00:00",
       "close": 46.22
+    },
+    {
+      "timestamp": "2026-12-06T10:32:23.823409+00:00",
+      "close": 46.22
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-05T11:00:00+00:00",
+      "title": "Fed's Rate Decision In Focus Following Weak Jobs Data",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-05T01:30:50+00:00",
       "title": "Michael Dell Says Its Infrastructure Business Is “Roughly 4 Times Larger” Than Its Nearest Rival. It Trades at 11x Earnings",
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-04T15:03:00+00:00",
       "title": "QCOM Plummets 22% in the Past Six Months: Time to Reassess the Stock?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-04T14:12:22+00:00",
-      "title": "Hewlett Packard Enterprise Orders Surge, but Supply Constraints Threaten Revenue Growth",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

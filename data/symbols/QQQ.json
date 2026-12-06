@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T02:15:20.970863+00:00",
+  "generated_at": "2026-12-06T10:32:23.823409+00:00",
   "snapshot": {
     "symbol": "QQQ",
     "price": 654.41,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/QQQ"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-31T15:13:26.124013+00:00",
-      "close": 690.49
-    },
     {
       "timestamp": "2026-10-31T19:20:10.543568+00:00",
       "close": 690.49
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-06T02:15:20.970863+00:00",
       "close": 654.41
+    },
+    {
+      "timestamp": "2026-12-06T10:32:23.823409+00:00",
+      "close": 654.41
     }
   ],
   "events": [
@@ -509,6 +509,14 @@
       "timestamp": "2026-12-05T10:08:02+00:00",
       "title": "Billionaire Israel Englander Buys an Index Fund That Could Turn $500 Per Month Into $614,600 as the AI Boom Unfolds",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-05T08:30:00+00:00",
+      "title": "2027 S&P 500 Outlook: We've Been Spoiled",
+      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-04T18:13:48+00:00",
       "title": "Exchange-Traded Funds, US Equities Lower After Midday",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-04T15:49:35+00:00",
-      "title": "Anthropic Joins the Nasdaq-100 After a Record $93.5 Billion IPO, But the Forced Buying May Be Half What Headlines Suggest",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
