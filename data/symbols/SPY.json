@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T10:32:23.823409+00:00",
+  "generated_at": "2026-12-06T18:50:58.448405+00:00",
   "snapshot": {
     "symbol": "SPY",
     "price": 728.08,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SPY"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-31T19:20:10.543568+00:00",
-      "close": 755.72
-    },
     {
       "timestamp": "2026-10-31T22:37:09.244969+00:00",
       "close": 755.72
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-06T10:32:23.823409+00:00",
       "close": 728.08
+    },
+    {
+      "timestamp": "2026-12-06T18:50:58.448405+00:00",
+      "close": 728.08
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-06T17:33:52+00:00",
+      "title": "When Stocks Fell Nearly 20% in 2022, JEPI’s Monthly Check Rose More Than 50%. XYLD’s and LQD’s Rose Less",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-06T00:17:56+00:00",
       "title": "Jim Cramer Says Put Half Your Savings in Index Funds as a Hedge Against Your Own Mistakes",
@@ -530,6 +538,14 @@
       "sentiment": 0
     },
     {
+      "timestamp": "2026-12-05T14:00:06+00:00",
+      "title": "Should You Sell Before a 2027 Correction? 'Big Short' Investor Steve Eisman Says Keep Buying",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-05T12:00:00+00:00",
       "title": "S&P 500 Snapshot: Early Week Gains Erased",
       "source": "SeekingAlpha",
@@ -549,22 +565,6 @@
       "timestamp": "2026-12-05T08:30:00+00:00",
       "title": "Investors, Why The Long Face?",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-05T08:30:00+00:00",
-      "title": "2027 S&P 500 Outlook: We've Been Spoiled",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-04T23:36:11+00:00",
-      "title": "Buying SPY At Once Won 38 Of 47 Dips",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
