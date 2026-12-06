@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T21:01:44.012531+00:00",
+  "generated_at": "2026-12-06T02:15:20.970863+00:00",
   "snapshot": {
     "symbol": "SPY",
     "price": 728.08,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SPY"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-31T08:57:29.739296+00:00",
-      "close": 755.72
-    },
     {
       "timestamp": "2026-10-31T15:13:26.124013+00:00",
       "close": 755.72
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-05T21:01:44.012531+00:00",
       "close": 728.08
+    },
+    {
+      "timestamp": "2026-12-06T02:15:20.970863+00:00",
+      "close": 728.08
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-06T00:17:56+00:00",
+      "title": "Jim Cramer Says Put Half Your Savings in Index Funds as a Hedge Against Your Own Mistakes",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-05T15:47:34+00:00",
       "title": "A Government Shutdown Could Hit Dec. 11, the Same Week as the Fed Decision and CPI",
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-04T20:02:56+00:00",
       "title": "At 63, He Moves $800,000 From His 401(k) Into a Sports-Team Fund. Teams Have Beaten the S&P 500 for 20 Years. After Manager Fees, a Plain S&P 500 Fund Leaves Him $181,000 Richer in 10 Years",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-04T19:56:00+00:00",
-      "title": "Autocallable ETFs: 15% Yields, But What's the Catch?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

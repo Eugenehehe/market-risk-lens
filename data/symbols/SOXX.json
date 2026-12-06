@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-05T21:01:44.012531+00:00",
+  "generated_at": "2026-12-06T02:15:20.970863+00:00",
   "snapshot": {
     "symbol": "SOXX",
     "price": 137.6,
     "change_pct": -6.585200271554658
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 72,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-31T08:57:29.739296+00:00",
-      "close": 471.51
-    },
     {
       "timestamp": "2026-10-31T15:13:26.124013+00:00",
       "close": 471.51
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-05T21:01:44.012531+00:00",
       "close": 137.6
+    },
+    {
+      "timestamp": "2026-12-06T02:15:20.970863+00:00",
+      "close": 137.6
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-05T16:08:35+00:00",
+      "title": "Chip Stocks Plunge as the SOX Falls 6.4% a Day After Topping 10,000",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-04T20:08:00+00:00",
       "title": "This Is a Sci-Fi Market. Brace for Impact.",
@@ -541,30 +549,6 @@
       "timestamp": "2026-12-04T06:43:29+00:00",
       "title": "Goldman Buys the Micron Dip, Cools on Seagate's Rally",
       "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-03T23:08:27+00:00",
-      "title": "S&P 500, Nasdaq End Higher As Investors Digest Jensen Huang’s Public Testimony —  NVDA, COIN, AI, TSLA In Focus",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-03T21:08:07+00:00",
-      "title": "ETF diversification and hedging strategies to offset chip sector concentration",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-03T11:53:00+00:00",
-      "title": "Top Semiconductor ETFs to Buy Before 2026 Ends",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

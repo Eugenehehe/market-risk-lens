@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-05T21:01:44.012531+00:00",
+  "generated_at": "2026-12-06T02:15:20.970863+00:00",
   "snapshot": {
     "symbol": "IWM",
     "price": 275.8,
     "change_pct": -0.328864153807229
   },
   "risk": {
-    "score": 49,
+    "score": 45,
     "label": "低到中風險：暫無明顯異常"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/IWM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-31T08:57:29.739296+00:00",
-      "close": 279.33
-    },
     {
       "timestamp": "2026-10-31T15:13:26.124013+00:00",
       "close": 279.33
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-05T21:01:44.012531+00:00",
       "close": 275.8
+    },
+    {
+      "timestamp": "2026-12-06T02:15:20.970863+00:00",
+      "close": 275.8
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-05T17:33:52+00:00",
+      "title": "IWM Charges 0.19% for Small Caps. BNY Sells a 600-Stock Small-Cap ETF for 0.04%, and It Holds Under $100 Million",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-04T19:56:00+00:00",
       "title": "Autocallable ETFs: 15% Yields, But What's the Catch?",
@@ -524,30 +532,6 @@
     {
       "timestamp": "2026-12-04T12:00:22+00:00",
       "title": "Defensives Lead Sectors Friday As Cyclicals Trail",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-03T15:45:00+00:00",
-      "title": "ETFs to Consider for Broader U.S. Market Exposure in 2027",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-03T13:58:09+00:00",
-      "title": "Stock Market Today: Anthropic Hits Record High as Cyber Stocks Soar, Bitcoin Slides",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-03T12:00:35+00:00",
-      "title": "8 Of 11 Sectors Fall Thursday As Cyclicals Lead",
       "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
