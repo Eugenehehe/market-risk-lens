@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-06T18:50:58.448405+00:00",
+  "generated_at": "2026-12-07T00:45:06.833511+00:00",
   "snapshot": {
     "symbol": "SMH",
     "price": 440.79,
     "change_pct": -6.048980113818015
   },
   "risk": {
-    "score": 72,
+    "score": 64,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-31T22:37:09.244969+00:00",
-      "close": 522.49
-    },
     {
       "timestamp": "2026-11-01T01:27:26.070278+00:00",
       "close": 522.49
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-06T18:50:58.448405+00:00",
       "close": 440.79
+    },
+    {
+      "timestamp": "2026-12-07T00:45:06.833511+00:00",
+      "close": 440.79
     }
   ],
   "events": [
@@ -517,38 +517,6 @@
       "timestamp": "2026-12-05T08:30:00+00:00",
       "title": "2027 S&P 500 Outlook: We've Been Spoiled",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-04T15:42:00+00:00",
-      "title": "Tech ETF Areas That Benefit From Rising Cybersecurity Demand",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-04T13:41:40+00:00",
-      "title": "Nvidia Slides 7.7% on Filing Delay Report, Health Care Rallies: Stock Market Today",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-04T11:13:50+00:00",
-      "title": "OpenAI, Job Outlooks Cramp Wall Street Pre-Bell; Asia, Europe Off",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-04T11:09:07+00:00",
-      "title": "What's Next With Nvidia Stock?",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

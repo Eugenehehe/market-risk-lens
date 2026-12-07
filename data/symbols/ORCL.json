@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T18:50:58.448405+00:00",
+  "generated_at": "2026-12-07T00:45:06.833511+00:00",
   "snapshot": {
     "symbol": "ORCL",
     "price": 97.52,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ORCL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-31T22:37:09.244969+00:00",
-      "close": 130.67
-    },
     {
       "timestamp": "2026-11-01T01:27:26.070278+00:00",
       "close": 130.67
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-06T18:50:58.448405+00:00",
       "close": 97.52
+    },
+    {
+      "timestamp": "2026-12-07T00:45:06.833511+00:00",
+      "close": 97.52
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-06T20:50:26+00:00",
+      "title": "A $3.2 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-06T13:51:00+00:00",
       "title": "Jeff Bezos Sold Amazon Stock on the Day of Its 2026 High. His Stake Has Lost $26 Billion Since",
@@ -517,6 +525,14 @@
       "timestamp": "2026-12-06T13:13:56+00:00",
       "title": "Bloom Energy vs. Constellation Energy: Which Energy Stock Is a Better Buy?",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-06T09:23:43+00:00",
+      "title": "The AI Narrative Took Major Hits This Week",
+      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -548,22 +564,6 @@
     {
       "timestamp": "2026-12-05T23:10:56+00:00",
       "title": "Bank of America Stock And 2 Other Undervalued Stocks",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-05T21:57:10+00:00",
-      "title": "Anthropic, OpenAI Fast-Track Shift to Quantum-Safe Encryption After AI Tests Uncover Flaws",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-05T19:47:00+00:00",
-      "title": "Michael Burry sends a strong signal to Oracle stock investors",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

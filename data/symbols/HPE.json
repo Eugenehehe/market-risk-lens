@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-06T18:50:58.448405+00:00",
+  "generated_at": "2026-12-07T00:45:06.833511+00:00",
   "snapshot": {
     "symbol": "HPE",
     "price": 46.22,
     "change_pct": -3.7283899187669167
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 66,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/HPE"
   },
   "price_series": [
-    {
-      "timestamp": "2026-10-31T22:37:09.244969+00:00",
-      "close": 55.09
-    },
     {
       "timestamp": "2026-11-01T01:27:26.070278+00:00",
       "close": 55.09
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-06T18:50:58.448405+00:00",
       "close": 46.22
+    },
+    {
+      "timestamp": "2026-12-07T00:45:06.833511+00:00",
+      "close": 46.22
     }
   ],
   "events": [
@@ -524,46 +524,6 @@
     {
       "timestamp": "2026-12-05T01:30:50+00:00",
       "title": "Michael Dell Says Its Infrastructure Business Is “Roughly 4 Times Larger” Than Its Nearest Rival. It Trades at 11x Earnings",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-04T21:17:17+00:00",
-      "title": "This Is the Year's Top Stock -- and It's Not Even Close",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-04T19:40:37+00:00",
-      "title": "Billionaire Paul Singer’s Elliott Sold Every Synopsys Share, Added 3 Million Norwegian Cruise Line Shares, and Trimmed Hewlett Packard Enterprise 16%",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-04T16:44:50+00:00",
-      "title": "Hewlett Packard Enterprise (HPE): Can Record AI Orders and Backlog Drive Further Growth?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-04T16:41:05+00:00",
-      "title": "Ainos shares are trading lower. The company announced interim results from its ongoing multi-dose clinical trial evaluating VELDONA for the treatment of Feline Chronic Gingivostomatitis.",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-04T15:32:51+00:00",
-      "title": "How Much Could You Lose In Super Micro Stock?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
