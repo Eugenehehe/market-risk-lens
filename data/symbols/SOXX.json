@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-07T09:02:52.427446+00:00",
+  "generated_at": "2026-12-07T22:45:14.582198+00:00",
   "snapshot": {
     "symbol": "SOXX",
-    "price": 137.6,
-    "change_pct": -6.585200271554658
+    "price": 131.86,
+    "change_pct": -4.171511627906965
   },
   "risk": {
-    "score": 62,
+    "score": 72,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-01T07:59:27.348439+00:00",
-      "close": 471.51
-    },
     {
       "timestamp": "2026-11-01T14:57:32.630132+00:00",
       "close": 471.51
@@ -502,9 +498,53 @@
     {
       "timestamp": "2026-12-07T09:02:52.427446+00:00",
       "close": 137.6
+    },
+    {
+      "timestamp": "2026-12-07T22:45:14.582198+00:00",
+      "close": 131.86
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-07T15:22:59+00:00",
+      "title": "The Chip Panic Is Overdone Heading Into 2027",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-07T14:45:00+00:00",
+      "title": "Nvidia Needs AI To Close Pandora's Box, But Wall Street Isn't Waiting",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-07T14:01:55+00:00",
+      "title": "I'm Buying AI While Payrolls Fall By 6,000",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-07T13:28:23+00:00",
+      "title": "Nvidia leads chip stocks lower as Micron gets a downgrade",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-07T05:39:51+00:00",
+      "title": "Super Micro Computer: 44% Of Total Revenue Came From One Customer, Should You Worry?",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-05T16:08:35+00:00",
       "title": "Chip Stocks Plunge as the SOX Falls 6.4% a Day After Topping 10,000",

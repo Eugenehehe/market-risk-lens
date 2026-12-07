@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T09:02:52.427446+00:00",
+  "generated_at": "2026-12-07T22:45:14.582198+00:00",
   "snapshot": {
     "symbol": "FUTU",
-    "price": 89.17,
-    "change_pct": -3.5478637101135746
+    "price": 89.3,
+    "change_pct": 0.14578894246943808
   },
   "risk": {
-    "score": 60,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 40,
+    "label": "低到中風險：暫無明顯異常"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/FUTU"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-01T07:59:27.348439+00:00",
-      "close": 98.45
-    },
     {
       "timestamp": "2026-11-01T14:57:32.630132+00:00",
       "close": 98.45
@@ -502,9 +498,30 @@
     {
       "timestamp": "2026-12-07T09:02:52.427446+00:00",
       "close": 89.17
+    },
+    {
+      "timestamp": "2026-12-07T22:45:14.582198+00:00",
+      "close": 89.3
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "timestamp": "2026-12-07T13:00:00+00:00",
+      "title": "Moomoo Brings X Cashtag Partnership to Canadian Investors",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-07T12:09:37+00:00",
+      "title": "Futu Stock And Two Brokerages Gaining From Longer US Trading Hours",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    }
+  ],
   "cross_market": [],
   "probability_distribution": {
     "p10": null,

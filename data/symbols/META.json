@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T09:02:52.427446+00:00",
+  "generated_at": "2026-12-07T22:45:14.582198+00:00",
   "snapshot": {
     "symbol": "META",
-    "price": 625.7,
-    "change_pct": -0.2884416184602556
+    "price": 650.6,
+    "change_pct": 3.979542911938627
   },
   "risk": {
-    "score": 53,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/META"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-01T07:59:27.348439+00:00",
-      "close": 614.99
-    },
     {
       "timestamp": "2026-11-01T14:57:32.630132+00:00",
       "close": 614.99
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-07T09:02:52.427446+00:00",
       "close": 625.7
+    },
+    {
+      "timestamp": "2026-12-07T22:45:14.582198+00:00",
+      "close": 650.6
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-07T02:55:00+00:00",
-      "title": "Meta Platforms: Needs To Show That The AI Spending Is Paying Off",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-07T01:17:00+00:00",
-      "title": "‘I Learned Some Bad Lessons From Him,’ Bill Ackman Says of Warren Buffett. Keeping Tech Stocks Out of a $500,000 Portfolio Has Cost About $556,000 Since 2015",
+      "timestamp": "2026-12-07T21:44:08+00:00",
+      "title": "Stock Market Today: Dow Falls, Nasdaq Dives As Value Runs Ahead Of Growth; Best Buy Tests Entry (Live Coverage)",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-06T20:06:04+00:00",
-      "title": "Meta (META) Charged By EU Over Digital Services Act Scam Ads",
+      "timestamp": "2026-12-07T21:38:21+00:00",
+      "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-06T18:50:47+00:00",
-      "title": "Tracking Chase Coleman's Tiger Global Portfolio - Q3 2026 Update",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-06T17:33:59+00:00",
-      "title": "Billionaire Louis Bacon’s Moore Capital Opened a $206 Million Meta Stake and Raised Its Microsoft Shares 710.9%",
+      "timestamp": "2026-12-07T20:43:09+00:00",
+      "title": "AI Data Center Builders Tap Junk Bond Market For Nearly $7B",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-06T17:20:46+00:00",
-      "title": "Applied Digital Is “Existentially Tied” to CoreWeave, Warns Ed Zitron. It Needs $10 Billion for the Meta Build",
+      "timestamp": "2026-12-07T20:00:00+00:00",
+      "title": "Silent Push Joins Disruption Week Bangkok to Disrupt Myanmar Scam Centers",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-06T17:20:02+00:00",
-      "title": "Meta, Reddit, or AppLovin? Why Investors May Want to Pounce on 2 of These Ad Stocks Right Now but Wait on the Third.",
+      "timestamp": "2026-12-07T19:44:15+00:00",
+      "title": "Why Arm Stock Was Falling Today",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-06T16:05:32+00:00",
-      "title": "Anthropic Just Overtook Meta in Market Value. One Posted an Operating Loss. Time to Buy Meta?",
+      "timestamp": "2026-12-07T19:31:20+00:00",
+      "title": "Nvidia and Tesla Pain Is the Rest of Mag 7’s Gain",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-07T19:06:45+00:00",
+      "title": "Data center firms return to junk-bond market with $6.7B in deals",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-07T18:17:53+00:00",
+      "title": "Star Tech Investor Gavin Baker’s Top 5 Stock Picks",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

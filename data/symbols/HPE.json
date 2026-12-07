@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T09:02:52.427446+00:00",
+  "generated_at": "2026-12-07T22:45:14.582198+00:00",
   "snapshot": {
     "symbol": "HPE",
-    "price": 46.22,
-    "change_pct": -3.7283899187669167
+    "price": 43.97,
+    "change_pct": -4.868022501081781
   },
   "risk": {
-    "score": 66,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/HPE"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-01T07:59:27.348439+00:00",
-      "close": 55.09
-    },
     {
       "timestamp": "2026-11-01T14:57:32.630132+00:00",
       "close": 55.09
@@ -502,28 +498,72 @@
     {
       "timestamp": "2026-12-07T09:02:52.427446+00:00",
       "close": 46.22
+    },
+    {
+      "timestamp": "2026-12-07T22:45:14.582198+00:00",
+      "close": 43.97
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-05T12:30:09+00:00",
-      "title": "Consumer Tech (Nov 30-Dec 4): Nvidia CEO Admits Affair, Trump Wants AI Data Centers & Bitcoin To Pay More For Electricity & More",
-      "source": "Benzinga",
+      "timestamp": "2026-12-07T20:12:17+00:00",
+      "title": "Hewlett Packard Enterprise Unveils AI Expansion, Led by $1.2 Billion Vultr Order",
+      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-05T11:00:00+00:00",
-      "title": "Fed's Rate Decision In Focus Following Weak Jobs Data",
-      "source": "SeekingAlpha",
+      "timestamp": "2026-12-07T18:44:02+00:00",
+      "title": "Own Fortinet? Your Stake May Now Be Much Bigger",
+      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-05T01:30:50+00:00",
-      "title": "Michael Dell Says Its Infrastructure Business Is “Roughly 4 Times Larger” Than Its Nearest Rival. It Trades at 11x Earnings",
+      "timestamp": "2026-12-07T17:03:00+00:00",
+      "title": "Why Morgan Stanley Prefers a Little-Known AI Supplier Over ‘Wildcard’ Apple Stock",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-07T16:49:19+00:00",
+      "title": "Hewlett Packard Enterprise (HPE) Leads Fund Performance Behind Strong AI Infrastructure Spend",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-07T16:38:53+00:00",
+      "title": "Musk Says Michael Dell “Cares About Customers.” Dell Calls Musk Its Most Demanding AI Supercomputer Buyer",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-07T15:07:54+00:00",
+      "title": "Super Micro Falls 4% as Taiwan Probes AI Server Shipments to China: Ministry “Highly Concerned”",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-07T15:06:53+00:00",
+      "title": "Michael Dell Says Amazon’s Ergo Fits on “a Single Dell PowerEdge.” Open Models Are Good News for Dell",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-07T14:06:00+00:00",
+      "title": "SMCI Plunges 31% in a Year: Should You Buy, Sell or Hold the Stock?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

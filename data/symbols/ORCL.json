@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-07T09:02:52.427446+00:00",
+  "generated_at": "2026-12-07T22:45:14.582198+00:00",
   "snapshot": {
     "symbol": "ORCL",
-    "price": 97.52,
-    "change_pct": -9.443773795152755
+    "price": 94.8,
+    "change_pct": -2.789171452009842
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 73,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ORCL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-01T07:59:27.348439+00:00",
-      "close": 130.67
-    },
     {
       "timestamp": "2026-11-01T14:57:32.630132+00:00",
       "close": 130.67
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-07T09:02:52.427446+00:00",
       "close": 97.52
+    },
+    {
+      "timestamp": "2026-12-07T22:45:14.582198+00:00",
+      "close": 94.8
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-07T02:23:49+00:00",
-      "title": "ORCL Dips To Over 3-Year Low: Debt Fears Rise Ahead Of Q2 Results As OpenAI Growth Concerns Rattle Investors",
+      "timestamp": "2026-12-07T21:38:21+00:00",
+      "title": "Wall Street is getting pickier about the AI build-out. Here's how.",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-07T00:14:01+00:00",
-      "title": "3 Growth Stocks With Revenue Growth Up To 26%",
+      "timestamp": "2026-12-07T18:08:41+00:00",
+      "title": "Oracle vs. Palo Alto Networks: Which Tech Stock Is a Better Buy?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-06T20:50:26+00:00",
-      "title": "A $3.2 Billion Fund Bought These 3 Dividend Stocks Last Quarter",
+      "timestamp": "2026-12-07T17:39:20+00:00",
+      "title": "Oracle Stocks Fall 3.69% as Record CDS Spreads Shadow December 14 Results",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-06T13:51:00+00:00",
-      "title": "Jeff Bezos Sold Amazon Stock on the Day of Its 2026 High. His Stake Has Lost $26 Billion Since",
+      "timestamp": "2026-12-07T17:33:16+00:00",
+      "title": "$1,000 in Nvidia Stock vs. $1,000 in AMD: Which Could Be Worth More by 2030?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-06T13:13:56+00:00",
-      "title": "Bloom Energy vs. Constellation Energy: Which Energy Stock Is a Better Buy?",
+      "timestamp": "2026-12-07T17:22:02+00:00",
+      "title": "Oracle Stock Falls Below $100: Is It Too Cheap to Pass Up?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-06T09:23:43+00:00",
-      "title": "The AI Narrative Took Major Hits This Week",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-06T08:00:57+00:00",
-      "title": "Blue Owl Is the Real Loser in OpenAI’s Revenue Stall. Here’s the Number That Matters",
+      "timestamp": "2026-12-07T16:24:49+00:00",
+      "title": "SpaceX Just Finalized a $51 Billion AI Deal. It’s a Big, Expensive Bet That Today’s Technology Will Still Be Valuable in 5 Years",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-06T02:03:00+00:00",
-      "title": "Apple, Google and Microsoft issue a rare warning on encryption",
+      "timestamp": "2026-12-07T16:05:29+00:00",
+      "title": "Musk Says Data Center Projects Are Spread So Thin “You Can Barely Taste It.” CoreWeave and Oracle Are Building Anyway",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-07T15:58:23+00:00",
+      "title": "CoreWeave CFO Nitin Agrawal Says ‘We’ve Spent Years Developing and Proving This Model.’ The Stock Is Down 3% After a $3 Billion Share Offering, and Nebius Is Falling 5%",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
