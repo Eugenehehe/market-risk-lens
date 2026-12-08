@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T07:54:47.614238+00:00",
+  "generated_at": "2026-12-08T20:01:36.654192+00:00",
   "snapshot": {
     "symbol": "SMH",
-    "price": 423.32,
-    "change_pct": -3.9633385512375607
+    "price": 422.57,
+    "change_pct": -0.1771709345176231
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 52,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-01T19:28:15.696415+00:00",
-      "close": 522.49
-    },
     {
       "timestamp": "2026-11-01T22:59:08.264583+00:00",
       "close": 522.49
@@ -502,69 +498,73 @@
     {
       "timestamp": "2026-12-08T07:54:47.614238+00:00",
       "close": 423.32
+    },
+    {
+      "timestamp": "2026-12-08T20:01:36.654192+00:00",
+      "close": 422.57
     }
   ],
   "events": [
     {
+      "timestamp": "2026-12-08T13:00:07+00:00",
+      "title": "Market Outlook 2027: Forces Shaping The Next Frontier",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-08T12:11:26+00:00",
+      "title": "3 Funds With Semiconductor Exposure After China Approves US Gallium Shipment",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-08T11:33:02+00:00",
+      "title": "Fed, Tech Outlooks Undergird Wall Street Pre-Bell; Asia, Europe Up",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-08T07:46:10+00:00",
+      "title": "Why Is KLA Corp Stock Gaining Today Despite Weak Chart Signals?",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-08T07:07:20+00:00",
+      "title": "2027 Runs Through The Mag 7 And AI Labs",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-08T02:57:41+00:00",
+      "title": "SMH: Nvidia's Delayed 10-Q Release Could Be A Clearing Event (Rating Upgrade)",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-07T23:39:21+00:00",
+      "title": "ETF Inflows Near $2 Trillion as Investors Diversify",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-07T22:11:25+00:00",
       "title": "Update: US Equity Indexes Slide as Nvidia's Unravelling Hits Technology While Tesla's Shares Sink",
       "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-07T21:10:00+00:00",
-      "title": "Semiconductor Stocks in Focus: Keep an Eye on How Far This ETF Could Drop",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-07T20:32:51+00:00",
-      "title": "Update: US Equity Indexes Retreat as Negativity Surrounding Nvidia Hits Technology",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-07T19:20:21+00:00",
-      "title": "Update: US Equity Indexes Drop as Nvidia Mires Technology in Negative Sentiment, Tesla Plunges",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-07T15:58:02+00:00",
-      "title": "Prediction: Here's What a $5,000 Stake in the Semiconductor ETF Could Grow Into by 2030",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-07T15:22:59+00:00",
-      "title": "The Chip Panic Is Overdone Heading Into 2027",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-07T14:45:00+00:00",
-      "title": "Nvidia Needs AI To Close Pandora's Box, But Wall Street Isn't Waiting",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-07T14:01:55+00:00",
-      "title": "I'm Buying AI While Payrolls Fall By 6,000",
-      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

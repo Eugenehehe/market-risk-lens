@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T07:54:47.614238+00:00",
+  "generated_at": "2026-12-08T20:01:36.654192+00:00",
   "snapshot": {
     "symbol": "GLW",
-    "price": 107.1,
-    "change_pct": -5.162490038076695
+    "price": 106.05,
+    "change_pct": -0.9803921568627416
   },
   "risk": {
-    "score": 74,
+    "score": 58,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/GLW"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-01T19:28:15.696415+00:00",
-      "close": 123.31
-    },
     {
       "timestamp": "2026-11-01T22:59:08.264583+00:00",
       "close": 123.31
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-08T07:54:47.614238+00:00",
       "close": 107.1
+    },
+    {
+      "timestamp": "2026-12-08T20:01:36.654192+00:00",
+      "close": 106.05
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-08T16:01:22+00:00",
+      "title": "What Would Corning's CEO Say Now?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-07T15:10:00+00:00",
       "title": "Fiber Optic Data Link Market Forecast to Grow from $4.53 Billion (2025) to $7.6 Billion by 2030, Profiling Huawei, Corning, Prysmian, Sumitomo Electric & 18 Other Key Players",

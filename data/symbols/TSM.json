@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-08T07:54:47.614238+00:00",
+  "generated_at": "2026-12-08T20:01:36.654192+00:00",
   "snapshot": {
     "symbol": "TSM",
-    "price": 340.8,
-    "change_pct": -4.913367372562149
+    "price": 338.66,
+    "change_pct": -0.6279342723004677
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 56,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/TSM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-01T19:28:15.696415+00:00",
-      "close": 406.13
-    },
     {
       "timestamp": "2026-11-01T22:59:08.264583+00:00",
       "close": 406.13
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-08T07:54:47.614238+00:00",
       "close": 340.8
+    },
+    {
+      "timestamp": "2026-12-08T20:01:36.654192+00:00",
+      "close": 338.66
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-07T22:45:31+00:00",
-      "title": "Citi Just Cut Its Nvidia Target to $190 From $240. It Still Sees 45% Upside",
+      "timestamp": "2026-12-08T13:00:00+00:00",
+      "title": "InspireSemi Thunderbird Chip in Production at TSMC as SC26 Launch Doubles Customer Pipeline",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-07T22:20:02+00:00",
-      "title": "Not Nvidia. Not Broadcom. This Is the Artificial Intelligence (AI) Chip Stock Wall Street Is Underestimating for 2027.",
+      "timestamp": "2026-12-08T12:25:59+00:00",
+      "title": "TSMC breaks ground on fifth Arizona chip plant",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-07T21:10:00+00:00",
-      "title": "Semiconductor Stocks in Focus: Keep an Eye on How Far This ETF Could Drop",
+      "timestamp": "2026-12-08T12:11:26+00:00",
+      "title": "3 Funds With Semiconductor Exposure After China Approves US Gallium Shipment",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-07T21:08:47+00:00",
-      "title": "TSMC announces $265B investment plan, breaks ground on fifth Arizona fab",
+      "timestamp": "2026-12-08T11:50:51+00:00",
+      "title": "Who Gets Paid When You Buy An iPhone?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-07T20:24:25+00:00",
-      "title": "Can TSMC (TSM) Keep AI Growth Ahead of Its Rising Investment Bill?",
+      "timestamp": "2026-12-08T05:08:58+00:00",
+      "title": "Lutnick Says “50% of Our Demand” Will Be Built in America. TSMC Still Says $265 Billion, Not $365 Billion",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-07T20:13:22+00:00",
-      "title": "5 Most Popular Semiconductor Stocks Among Hedge Funds Heading Into 2027",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-07T19:54:53+00:00",
-      "title": "Tracking Prem Watsa's Fairfax Financial Holdings Portfolio - Q3 2026 Update",
+      "timestamp": "2026-12-08T03:52:58+00:00",
+      "title": "TSMC: The Risks Are Piling Up, Literally",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-07T17:48:09+00:00",
-      "title": "TSMC Stocks Fall 5.22% as Nvidia's Taiwan Shipment Review Hits Taipei",
+      "timestamp": "2026-12-08T02:57:41+00:00",
+      "title": "SMH: Nvidia's Delayed 10-Q Release Could Be A Clearing Event (Rating Upgrade)",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-08T00:50:19+00:00",
+      "title": "9 Big Funds Bought SLB Last Quarter, While 7 Sold. Who’s Right?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T07:54:47.614238+00:00",
+  "generated_at": "2026-12-08T20:01:36.654192+00:00",
   "snapshot": {
     "symbol": "ASML",
-    "price": 1333.57,
-    "change_pct": 0.7722824649563531
+    "price": 1331.33,
+    "change_pct": -0.16797018529211005
   },
   "risk": {
-    "score": 57,
+    "score": 52,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ASML"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-01T19:28:15.696415+00:00",
-      "close": 1565.9
-    },
     {
       "timestamp": "2026-11-01T22:59:08.264583+00:00",
       "close": 1565.9
@@ -502,9 +498,37 @@
     {
       "timestamp": "2026-12-08T07:54:47.614238+00:00",
       "close": 1333.57
+    },
+    {
+      "timestamp": "2026-12-08T20:01:36.654192+00:00",
+      "close": 1331.33
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-08T16:16:17+00:00",
+      "title": "$1,000 in Taiwan Semiconductor 10 Years Ago Is Worth $12,444 Today. $1,000 in the S&P 500? Just $3,324",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-08T12:15:05+00:00",
+      "title": "ASML (ENXTAM:ASML) Stock Could Be 21% Overvalued After Export Curbs Threaten China Sales",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-08T08:56:59+00:00",
+      "title": "Why Are Chip Equipment Stocks LRCX, AMAT, KLAC Rising Overnight?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-08T01:07:43+00:00",
       "title": "Memory Prices Could Fall in 2028, but These Two Chip Equipment Stocks Could Keep Growing",
@@ -540,30 +564,6 @@
     {
       "timestamp": "2026-12-07T20:23:15+00:00",
       "title": "ASML (ASML) Faces a Capacity Test as Chipmaking Demand Outruns Supply",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-07T17:33:20+00:00",
-      "title": "This International ETF Charges 0.04%, or $4 a Year on $10,000. It Owns About 1,000 Developed-Market Stocks",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-07T17:06:04+00:00",
-      "title": "European Stocks Fall Monday as EU, Euro Area GDP Growth Slows",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-07T14:15:12+00:00",
-      "title": "Dutch trade minister heads to Washington to lobby against U.S. bill targeting ASML",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
