@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T04:42:14.039186+00:00",
+  "generated_at": "2026-12-09T18:29:33.786049+00:00",
   "snapshot": {
     "symbol": "HPE",
-    "price": 47.18,
-    "change_pct": 7.300432112804178
+    "price": 47.49,
+    "change_pct": 0.6570580754557076
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 56,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/HPE"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-02T02:19:33.589623+00:00",
-      "close": 55.09
-    },
     {
       "timestamp": "2026-11-02T09:40:12.618818+00:00",
       "close": 55.09
@@ -502,69 +498,73 @@
     {
       "timestamp": "2026-12-09T04:42:14.039186+00:00",
       "close": 47.18
+    },
+    {
+      "timestamp": "2026-12-09T18:29:33.786049+00:00",
+      "close": 47.49
     }
   ],
   "events": [
     {
+      "timestamp": "2026-12-09T16:56:15+00:00",
+      "title": "Jim Cramer: Micron Is “Much Higher Quality” Than SK Hynix. Nope, I Don’t Buy It.",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-09T15:31:44+00:00",
+      "title": "Micron Soars 9% as RBC Sees DRAM Upcycle Running “Another 4-5 Quarters”",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-09T15:08:48+00:00",
+      "title": "Super Micro Soars 5% as It Pins DOJ Chip-Smuggling Case on “Three Rogue Individuals”",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-09T14:00:00+00:00",
+      "title": "HPE Research Highlights Agentic AI Deployment Is Moving Faster Than Enterprise Readiness",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-09T13:54:33+00:00",
+      "title": "Josh Brown on Dell: “$200 Billion in Revenue This Year” and Still a Down Stock. Time to Buy?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-09T12:26:46+00:00",
+      "title": "Dell Is the Real Winner as Nvidia Says It Was Able to “Block Several Super Micro Opportunities”",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-09T11:24:00+00:00",
+      "title": "Tech Mahindra Partners with HPE to Take Agentic AI From Pilot to Production Across Industries",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-08T20:05:57+00:00",
       "title": "S&P 500 Top Movers Today: Charter and AppLovin Lead Gains",
       "source": "ChartMill",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-08T17:35:54+00:00",
-      "title": "S&P 500 Top Movers: Gainers and Losers in Today's US Session",
-      "source": "ChartMill",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-08T16:29:22+00:00",
-      "title": "Super Micro Sinks 7% as Nvidia Lawyer Testifies It Was Able to “Block Several Super Micro Opportunities”",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-08T14:21:00+00:00",
-      "title": "AVGO Set to Report Q4 Earnings: Buy, Sell or Hold Broadcom Stock?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-08T14:07:00+00:00",
-      "title": "Composable Infrastructure Market Forecast to Grow from $18.57 Billion (2026) to $104.01 Billion by 2032, Profiling Cisco Systems, Dell Technologies, Hewlett Packard Enterprise & 28 Other Key Players",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-08T12:25:00+00:00",
-      "title": "Can SMCI's Modular AI Racks Fuel Growth in 2027 and Beyond?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-08T11:36:52+00:00",
-      "title": "Nvidia’s Delayed 10-Q Is Due Wednesday With the Fed. Bernstein’s Stacy Rasgon Warns Investors May “Shoot First”",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-08T11:12:27+00:00",
-      "title": "How Juniper Integration At HPE Has Changed Its Investment Story",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

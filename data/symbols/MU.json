@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T04:42:14.039186+00:00",
+  "generated_at": "2026-12-09T18:29:33.786049+00:00",
   "snapshot": {
     "symbol": "MU",
-    "price": 665.15,
-    "change_pct": -1.9126408305314757
+    "price": 731.1,
+    "change_pct": 9.915056754115614
   },
   "risk": {
-    "score": 66,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/MU"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-02T02:19:33.589623+00:00",
-      "close": 884.74
-    },
     {
       "timestamp": "2026-11-02T09:40:12.618818+00:00",
       "close": 884.74
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-09T04:42:14.039186+00:00",
       "close": 665.15
+    },
+    {
+      "timestamp": "2026-12-09T18:29:33.786049+00:00",
+      "close": 731.1
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-08T22:50:35+00:00",
-      "title": "Qualcomm’s Handset Revenue Fell 26%. Now Phones Will “Continue to Collapse in 2027”",
+      "timestamp": "2026-12-09T17:45:02+00:00",
+      "title": "Micron Is Up ~130% While Nvidia Is Down ~31%—Memory Bottlenecks Flipped the Chip Trade",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-08T22:50:01+00:00",
-      "title": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
+      "timestamp": "2026-12-09T17:36:49+00:00",
+      "title": "Stock Market Midday, Dec. 9: Investors Await Fed Rate Decision and Chewy Soars Almost 30%",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-08T21:45:02+00:00",
-      "title": "Micron (MU) Stock Declines While Market Improves: Some Information for Investors",
+      "timestamp": "2026-12-09T17:09:00+00:00",
+      "title": "Nvidia, Micron, Broadcom, Coinbase, AeroVironment, and More Stocks That Explain Today’s Market",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-08T20:56:18+00:00",
-      "title": "Measuring The AI Bubble: Why Selectivity Matters In The AI Buildout",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-08T20:46:33+00:00",
-      "title": "Billionaires Are Quietly Buying These 5 AI Stocks With a Little-Known Options Trick",
+      "timestamp": "2026-12-09T16:56:15+00:00",
+      "title": "Jim Cramer: Micron Is “Much Higher Quality” Than SK Hynix. Nope, I Don’t Buy It.",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-08T20:00:00+00:00",
-      "title": "The next big trade may have nothing to do with AI",
+      "timestamp": "2026-12-09T16:47:00+00:00",
+      "title": "Micron Stock Is Soaring but the Buyback Party Hasn’t Even Begun",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-08T18:41:50+00:00",
-      "title": "The Pullback Jim Cramer Wanted Before Micron Stock More Than Doubled",
+      "timestamp": "2026-12-09T16:43:04+00:00",
+      "title": "AMD Forecasts “A Decline” Across Every SKU in Crucial Market. In Other Words: Micron’s Pricing Has a Real Cost",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-08T18:36:31+00:00",
-      "title": "Micron Price Target Cut to $1,000 by Stifel",
+      "timestamp": "2026-12-09T16:40:51+00:00",
+      "title": "Sandisk Up 3% as RBC Says Memory Oversupply Risk Is “Limited”",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-09T16:40:00+00:00",
+      "title": "Micron shares jump 10% as CHIPS Act ban on share buybacks expires",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
