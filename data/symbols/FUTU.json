@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T20:01:36.654192+00:00",
+  "generated_at": "2026-12-09T04:42:14.039186+00:00",
   "snapshot": {
     "symbol": "FUTU",
-    "price": 91,
-    "change_pct": 1.903695408734607
+    "price": 91.5,
+    "change_pct": 2.4636058230683044
   },
   "risk": {
-    "score": 54,
+    "score": 60,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/FUTU"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-01T22:59:08.264583+00:00",
-      "close": 98.45
-    },
     {
       "timestamp": "2026-11-02T02:19:33.589623+00:00",
       "close": 98.45
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-08T20:01:36.654192+00:00",
       "close": 91
+    },
+    {
+      "timestamp": "2026-12-09T04:42:14.039186+00:00",
+      "close": 91.5
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-08T15:12:00+00:00",
+      "title": "Moomoo Brings 24/7 Trading to U.S. Stocks, Opening Up Weekend Market Access",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-07T13:00:00+00:00",
       "title": "Moomoo Brings X Cashtag Partnership to Canadian Investors",

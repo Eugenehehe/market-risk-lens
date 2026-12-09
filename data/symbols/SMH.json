@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T20:01:36.654192+00:00",
+  "generated_at": "2026-12-09T04:42:14.039186+00:00",
   "snapshot": {
     "symbol": "SMH",
-    "price": 422.57,
-    "change_pct": -0.1771709345176231
+    "price": 422.91,
+    "change_pct": -0.09685344420296005
   },
   "risk": {
-    "score": 52,
+    "score": 51,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-01T22:59:08.264583+00:00",
-      "close": 522.49
-    },
     {
       "timestamp": "2026-11-02T02:19:33.589623+00:00",
       "close": 522.49
@@ -502,9 +498,29 @@
     {
       "timestamp": "2026-12-08T20:01:36.654192+00:00",
       "close": 422.57
+    },
+    {
+      "timestamp": "2026-12-09T04:42:14.039186+00:00",
+      "close": 422.91
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-08T15:20:02+00:00",
+      "title": "Tech Stock Sell-Off: Here Are the 2 Best ETFs to Buy On the Dip",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-08T15:04:29+00:00",
+      "title": "Largest semiconductor ETFs by market cap",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-08T13:00:07+00:00",
       "title": "Market Outlook 2027: Forces Shaping The Next Frontier",
@@ -549,22 +565,6 @@
       "timestamp": "2026-12-08T02:57:41+00:00",
       "title": "SMH: Nvidia's Delayed 10-Q Release Could Be A Clearing Event (Rating Upgrade)",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-07T23:39:21+00:00",
-      "title": "ETF Inflows Near $2 Trillion as Investors Diversify",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-07T22:11:25+00:00",
-      "title": "Update: US Equity Indexes Slide as Nvidia's Unravelling Hits Technology While Tesla's Shares Sink",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

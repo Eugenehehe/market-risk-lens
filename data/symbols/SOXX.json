@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-08T20:01:36.654192+00:00",
+  "generated_at": "2026-12-09T04:42:14.039186+00:00",
   "snapshot": {
     "symbol": "SOXX",
-    "price": 130.82,
-    "change_pct": -0.7887153041104322
+    "price": 130.95,
+    "change_pct": -0.6901258910966379
   },
   "risk": {
-    "score": 57,
+    "score": 56,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-01T22:59:08.264583+00:00",
-      "close": 471.51
-    },
     {
       "timestamp": "2026-11-02T02:19:33.589623+00:00",
       "close": 471.51
@@ -502,12 +498,32 @@
     {
       "timestamp": "2026-12-08T20:01:36.654192+00:00",
       "close": 130.82
+    },
+    {
+      "timestamp": "2026-12-09T04:42:14.039186+00:00",
+      "close": 130.95
     }
   ],
   "events": [
     {
+      "timestamp": "2026-12-08T15:04:29+00:00",
+      "title": "Largest semiconductor ETFs by market cap",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-08T13:38:34+00:00",
       "title": "Nvidia stock poised to snap 4-day losing streak as Trump defends company, chip sector rises",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-08T13:00:00+00:00",
+      "title": "NVIDIA vs. AMD ETFs: Management Over Fundamentals in 2027?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
@@ -549,22 +565,6 @@
       "timestamp": "2026-12-07T15:03:05+00:00",
       "title": "Michael Burry Favors Microsoft Over Nvidia, Palantir: What AI ETF Investors Should Know",
       "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-07T14:45:00+00:00",
-      "title": "Nvidia Needs AI To Close Pandora's Box, But Wall Street Isn't Waiting",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-07T14:01:55+00:00",
-      "title": "I'm Buying AI While Payrolls Fall By 6,000",
-      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
