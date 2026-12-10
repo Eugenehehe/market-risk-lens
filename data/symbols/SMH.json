@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T18:29:33.786049+00:00",
+  "generated_at": "2026-12-10T07:51:40.807714+00:00",
   "snapshot": {
     "symbol": "SMH",
-    "price": 430.62,
-    "change_pct": 1.8230829254451297
+    "price": 435.76,
+    "change_pct": 3.0384715424085496
   },
   "risk": {
-    "score": 65,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 75,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-02T09:40:12.618818+00:00",
-      "close": 522.49
-    },
     {
       "timestamp": "2026-11-02T19:47:34.568392+00:00",
       "close": 510.37
@@ -502,9 +498,29 @@
     {
       "timestamp": "2026-12-09T18:29:33.786049+00:00",
       "close": 430.62
+    },
+    {
+      "timestamp": "2026-12-10T07:51:40.807714+00:00",
+      "close": 435.76
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-09T18:42:18+00:00",
+      "title": "The Hyperscalers Are Not Nearly As Safe As You Think",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-09T15:38:33+00:00",
+      "title": "The Fed Raises Rates: Reconsider The 60/40 Portfolio, But With A Twist",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-09T11:21:36+00:00",
       "title": "Semis And AI: This Train Wreck Has Gone Way Too Far",
@@ -549,22 +565,6 @@
       "timestamp": "2026-12-09T07:05:00+00:00",
       "title": "Everyone Is Watching AI, But I'm Betting Big On What AI Cannot Replace",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T05:22:39+00:00",
-      "title": "Reported Earlier, 'US House set to consider defense bill with new China chip restrictions; would tighten China's access to AI chips and ​write into law a ban on Chinese vehicles in the US' - Reuters",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-08T15:20:02+00:00",
-      "title": "Tech Stock Sell-Off: Here Are the 2 Best ETFs to Buy On the Dip",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

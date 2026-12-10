@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T18:29:33.786049+00:00",
+  "generated_at": "2026-12-10T07:51:40.807714+00:00",
   "snapshot": {
     "symbol": "INTC",
-    "price": 56.21,
-    "change_pct": 1.553748870822047
+    "price": 57.55,
+    "change_pct": 3.9747064137307886
   },
   "risk": {
-    "score": 63,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/INTC"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-02T09:40:12.618818+00:00",
-      "close": 65.76
-    },
     {
       "timestamp": "2026-11-02T19:47:34.568392+00:00",
       "close": 60.24
@@ -502,69 +498,73 @@
     {
       "timestamp": "2026-12-09T18:29:33.786049+00:00",
       "close": 56.21
+    },
+    {
+      "timestamp": "2026-12-10T07:51:40.807714+00:00",
+      "close": 57.55
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-09T16:59:04+00:00",
-      "title": "Google says 13 quantum computers could break a bitcoin key in 21 seconds — the trick is when those machines will exist",
+      "timestamp": "2026-12-10T03:36:01+00:00",
+      "title": "Intel Stock Has Been Cut in Half From a Record High for the 5th Time Since 1980. History Says How Long the Other 4 Comebacks Took.",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T15:33:14+00:00",
-      "title": "BC-Most Active Stocks",
+      "timestamp": "2026-12-10T01:17:45+00:00",
+      "title": "Core Scientific (CORZ) Names Brittany Miller COO For AI Data Center Push",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T15:00:00+00:00",
-      "title": "AI Engineering Market Forecast to Grow from $18.9 Billion (2025) to $140.1 Billion by 2032, Profiling Amazon Web Services, IBM, NVIDIA, Intel, Accenture & 5 Other Key Players",
+      "timestamp": "2026-12-09T23:15:29+00:00",
+      "title": "Intel Corporation (INTC) Presents at Barclays 24th Annual Global Technology Conference Transcript",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-09T22:12:35+00:00",
+      "title": "Intel Sees AI CPU Demand Surge, but Supply Constraints Threaten 2027 Growth",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T14:36:00+00:00",
-      "title": "AI Processors Market Forecast to Grow from $13.5 Billion (2025) to $35.0 Billion by 2032, Profiling AMD, Google, Amazon Web Services, Intel, Microsoft & Other Key Players",
+      "timestamp": "2026-12-09T22:05:45+00:00",
+      "title": "The Fed's rate hike puts AI's debt-fueled boom under pressure",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T14:33:39+00:00",
-      "title": "Intel Warns PC Industry Faces Its Worst 2 Years Ever as AI Drives Up Memory Prices",
+      "timestamp": "2026-12-09T20:37:46+00:00",
+      "title": "How Nvidia's chips move across the world",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T14:21:00+00:00",
-      "title": "GPU for Deep Learning Market Forecast to Grow from $10.01 Billion (2026) to $19.49 Billion by 2030, Profiling NVIDIA, AMD, Intel, Broadcom & 17 Other Key Players",
-      "source": "Yahoo",
+      "timestamp": "2026-12-09T19:10:30+00:00",
+      "title": "Broadcom: Gigantic Growth, Crazy Valuation",
+      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T13:38:00+00:00",
-      "title": "ASML vs. INTC: Which Semiconductor Stock Holds More Promise?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T13:15:00+00:00",
-      "title": "Photronics Stock Sinks as Ongoing Memory Crunch Claims Another Victim",
-      "source": "Yahoo",
+      "timestamp": "2026-12-09T19:05:53+00:00",
+      "title": "Most Active S&P 500 Stocks Today: INTC, BAC and T Lead Volume",
+      "source": "ChartMill",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

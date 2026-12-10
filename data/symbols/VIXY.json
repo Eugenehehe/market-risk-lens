@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T18:29:33.786049+00:00",
+  "generated_at": "2026-12-10T07:51:40.807714+00:00",
   "snapshot": {
     "symbol": "VIXY",
-    "price": 19.41,
-    "change_pct": -1.8209408194233667
+    "price": 19.26,
+    "change_pct": -2.5796661608497584
   },
   "risk": {
-    "score": 49,
-    "label": "低到中風險：暫無明顯異常"
+    "score": 55,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/VIXY"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-02T09:40:12.618818+00:00",
-      "close": 18.41
-    },
     {
       "timestamp": "2026-11-02T19:47:34.568392+00:00",
       "close": 18.34
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-09T18:29:33.786049+00:00",
       "close": 19.41
+    },
+    {
+      "timestamp": "2026-12-10T07:51:40.807714+00:00",
+      "close": 19.26
     }
   ],
   "events": [],

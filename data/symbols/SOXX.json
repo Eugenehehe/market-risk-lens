@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-09T18:29:33.786049+00:00",
+  "generated_at": "2026-12-10T07:51:40.807714+00:00",
   "snapshot": {
     "symbol": "SOXX",
-    "price": 133.91,
-    "change_pct": 2.260404734631538
+    "price": 135.55,
+    "change_pct": 3.5127911416571456
   },
   "risk": {
-    "score": 69,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-02T09:40:12.618818+00:00",
-      "close": 471.51
-    },
     {
       "timestamp": "2026-11-02T19:47:34.568392+00:00",
       "close": 455.59
@@ -502,9 +498,37 @@
     {
       "timestamp": "2026-12-09T18:29:33.786049+00:00",
       "close": 133.91
+    },
+    {
+      "timestamp": "2026-12-10T07:51:40.807714+00:00",
+      "close": 135.55
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-09T18:25:01+00:00",
+      "title": "Palantir Billionaire Peter Thiel Just Bought the iShares Semiconductor ETF (SOXX). Is It a Buy for 2027?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-09T15:08:41+00:00",
+      "title": "Synopsys Stock Is Still 31% Below Its Record After a Blowout Quarter. Is It a Buy?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-09T13:13:00+00:00",
+      "title": "Nvidia Stock: Hold Your Nose and Wait.",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-09T11:21:36+00:00",
       "title": "Semis And AI: This Train Wreck Has Gone Way Too Far",
@@ -530,41 +554,17 @@
       "sentiment": 0
     },
     {
+      "timestamp": "2026-12-09T09:17:41+00:00",
+      "title": "Stock market today: Dow slips, S&P 500 and Nasdaq eke out gains as Fed signals more rate hikes in 2027",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-09T09:05:34+00:00",
       "title": "Why Is AMD Stock Falling Wednesday?",
       "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T08:45:42+00:00",
-      "title": "'US Examining AWS, Microsoft Role in Enabling Chinese Access to Advanced AI Chips and Models' - Culpium Substack",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T07:43:40+00:00",
-      "title": "Play These Inverse ETFs if Markets Turn Rocky",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T05:22:39+00:00",
-      "title": "Reported Earlier, 'US House set to consider defense bill with new China chip restrictions; would tighten China's access to AI chips and ​write into law a ban on Chinese vehicles in the US' - Reuters",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-08T15:04:29+00:00",
-      "title": "Largest semiconductor ETFs by market cap",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

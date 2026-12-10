@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-09T18:29:33.786049+00:00",
+  "generated_at": "2026-12-10T07:51:40.807714+00:00",
   "snapshot": {
     "symbol": "HPE",
-    "price": 47.49,
-    "change_pct": 0.6570580754557076
+    "price": 47.15,
+    "change_pct": -0.06358626536668854
   },
   "risk": {
-    "score": 56,
+    "score": 51,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/HPE"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-02T09:40:12.618818+00:00",
-      "close": 55.09
-    },
     {
       "timestamp": "2026-11-02T19:47:34.568392+00:00",
       "close": 51.7
@@ -502,13 +498,33 @@
     {
       "timestamp": "2026-12-09T18:29:33.786049+00:00",
       "close": 47.49
+    },
+    {
+      "timestamp": "2026-12-10T07:51:40.807714+00:00",
+      "close": 47.15
     }
   ],
   "events": [
     {
+      "timestamp": "2026-12-09T20:37:46+00:00",
+      "title": "How Nvidia's chips move across the world",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-09T16:56:15+00:00",
       "title": "Jim Cramer: Micron Is “Much Higher Quality” Than SK Hynix. Nope, I Don’t Buy It.",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-09T15:36:01+00:00",
+      "title": "S&P 500 Downside Gap Stocks in Dec. 9 Session",
+      "source": "ChartMill",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -530,6 +546,14 @@
       "sentiment": 0
     },
     {
+      "timestamp": "2026-12-09T14:15:17+00:00",
+      "title": "Hewlett Packard Enterprise Company (HPE) Presents at Barclays 24th Annual Global Technology Conference Transcript",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-09T14:00:00+00:00",
       "title": "HPE Research Highlights Agentic AI Deployment Is Moving Faster Than Enterprise Readiness",
       "source": "Yahoo",
@@ -541,30 +565,6 @@
       "timestamp": "2026-12-09T13:54:33+00:00",
       "title": "Josh Brown on Dell: “$200 Billion in Revenue This Year” and Still a Down Stock. Time to Buy?",
       "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T12:26:46+00:00",
-      "title": "Dell Is the Real Winner as Nvidia Says It Was Able to “Block Several Super Micro Opportunities”",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T11:24:00+00:00",
-      "title": "Tech Mahindra Partners with HPE to Take Agentic AI From Pilot to Production Across Industries",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-08T20:05:57+00:00",
-      "title": "S&P 500 Top Movers Today: Charter and AppLovin Lead Gains",
-      "source": "ChartMill",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
