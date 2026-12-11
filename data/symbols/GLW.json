@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T07:51:40.807714+00:00",
+  "generated_at": "2026-12-11T00:53:21.936057+00:00",
   "snapshot": {
     "symbol": "GLW",
-    "price": 108.51,
-    "change_pct": 1.553579784744974
+    "price": 101.04,
+    "change_pct": -6.884158142106722
   },
   "risk": {
-    "score": 63,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/GLW"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-02T19:47:34.568392+00:00",
-      "close": 123.13
-    },
     {
       "timestamp": "2026-11-03T01:52:15.284245+00:00",
       "close": 123.2
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-10T07:51:40.807714+00:00",
       "close": 108.51
+    },
+    {
+      "timestamp": "2026-12-11T00:53:21.936057+00:00",
+      "close": 101.04
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-09T23:13:43+00:00",
-      "title": "Here is Why Investors Should Not Ignore Corning’s (GLW) Hidden Semiconductor Supply Chain Role",
+      "timestamp": "2026-12-10T21:25:00+00:00",
+      "title": "Nvidia, Broadcom, Anthropic, Micron, CoreWeave, Ciena, and More Stocks That Explain Today’s Market",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T19:03:00+00:00",
-      "title": "Corning CEO on How the Dot-Com Bust Nearly Sank the Company",
+      "timestamp": "2026-12-10T20:59:40+00:00",
+      "title": "Credo Sinks 8% as Ciena’s Earnings Miss Deepens AI Networking Selloff: Barclays Sees “Endless Pessimism”",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T18:11:27+00:00",
-      "title": "Corning (GLW) Could Be 39% Undervalued Following Its Data Economy Board Refresh",
+      "timestamp": "2026-12-10T20:05:55+00:00",
+      "title": "S&P 500 Top Movers: Gainers and Losers in Today's US Session",
+      "source": "ChartMill",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-10T18:59:00+00:00",
+      "title": "Corning Stocks Fall 4.05% as the AI Optical Trade Unwinds With the Chip Group",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T17:44:01+00:00",
-      "title": "Corning vs. Honeywell Technologies: Which Stock Is a Better Buy for 2027?",
+      "timestamp": "2026-12-10T17:36:13+00:00",
+      "title": "S&P 500 Losers in Today's Session",
+      "source": "ChartMill",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:51:00+00:00",
+      "title": "Ciena Stock Tumbles as AI Selloff Deepens. Why the CEO Isn’t Worried.",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T16:00:06+00:00",
-      "title": "Corning (GLW) Upgraded to Strong Buy: Here's Why",
+      "timestamp": "2026-12-10T16:24:20+00:00",
+      "title": "Ciena Sinks 11% on Inventory-Driven Earnings Miss: CEO Insists “AI Cannot Scale Without the Network”",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T15:10:00+00:00",
-      "title": "Viavi vs. Corning: Which Optical Networking Stock is a Better Buy?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T13:00:06+00:00",
-      "title": "Is Trending Stock Owens Corning Inc (OC) a Buy Now?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T11:00:00+00:00",
-      "title": "Big Tech AI spending on track to top $1 trillion, rivaling dot-com telecom boom: Chart of the Day",
+      "timestamp": "2026-12-10T14:51:23+00:00",
+      "title": "Verizon’s CEO Wants “the Largest High-Speed Broadband Network in the Country.” AT&T Has Competition",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

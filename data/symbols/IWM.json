@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T07:51:40.807714+00:00",
+  "generated_at": "2026-12-11T00:53:21.936057+00:00",
   "snapshot": {
     "symbol": "IWM",
-    "price": 272.44,
-    "change_pct": 0.7209138970017293
+    "price": 264.13,
+    "change_pct": -3.050212890911763
   },
   "risk": {
-    "score": 56,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 75,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/IWM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-02T19:47:34.568392+00:00",
-      "close": 279.69
-    },
     {
       "timestamp": "2026-11-03T01:52:15.284245+00:00",
       "close": 279.14
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-10T07:51:40.807714+00:00",
       "close": 272.44
+    },
+    {
+      "timestamp": "2026-12-11T00:53:21.936057+00:00",
+      "close": 264.13
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-09T22:30:00+00:00",
-      "title": "Fed's Interest Rate Decision: December 9, 2026",
+      "timestamp": "2026-12-10T19:28:19+00:00",
+      "title": "From Rotation To Liquidation",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T20:59:00+00:00",
-      "title": "No Surprise On Rate Hike, Plenty On What's Ahead",
+      "timestamp": "2026-12-10T18:05:14+00:00",
+      "title": "Why The Fed Serves The Bond Market, Not Stocks",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T19:59:45+00:00",
-      "title": "December FOMC: Another Hike, With More Tightening In View",
+      "timestamp": "2026-12-10T16:14:41+00:00",
+      "title": "2027 Outlook: A 'Prove It' Year For The AI Build-Out",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T18:42:18+00:00",
-      "title": "The Hyperscalers Are Not Nearly As Safe As You Think",
+      "timestamp": "2026-12-10T16:14:36+00:00",
+      "title": "Are We Seriously Celebrating Nvidia Filing On Time?",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T18:35:15+00:00",
-      "title": "A Dovish Fed Can Still Hike Twice",
+      "timestamp": "2026-12-10T15:48:25+00:00",
+      "title": "The Credit Markets Will Really Start To Bite In 2027",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T16:45:52+00:00",
-      "title": "December FOMC: The Fed Just Set Up Wall Street's Next Rally",
+      "timestamp": "2026-12-10T15:05:00+00:00",
+      "title": "What's Driving Market Volatility? The Role Of Machines And Leverage",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T16:35:00+00:00",
-      "title": "Fed Leans Hawkishly As It Delivers Higher Rates",
+      "timestamp": "2026-12-10T14:52:43+00:00",
+      "title": "November CPI Doesn't Change The Fed's Math",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T16:20:00+00:00",
-      "title": "ValuEngine Markets Strategy Note: What Will 23-Hour Trading Mean For Investors And Active Traders",
+      "timestamp": "2026-12-10T14:50:00+00:00",
+      "title": "A Hawkish Fed Meets A Peaking Economy?",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,

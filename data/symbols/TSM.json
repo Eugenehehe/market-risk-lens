@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T07:51:40.807714+00:00",
+  "generated_at": "2026-12-11T00:53:21.936057+00:00",
   "snapshot": {
     "symbol": "TSM",
-    "price": 341.43,
-    "change_pct": 1.1224973344390543
+    "price": 324.26,
+    "change_pct": -5.028849251676782
   },
   "risk": {
-    "score": 59,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/TSM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-02T19:47:34.568392+00:00",
-      "close": 400.51
-    },
     {
       "timestamp": "2026-11-03T01:52:15.284245+00:00",
       "close": 398.63
@@ -502,69 +498,73 @@
     {
       "timestamp": "2026-12-10T07:51:40.807714+00:00",
       "close": 341.43
+    },
+    {
+      "timestamp": "2026-12-11T00:53:21.936057+00:00",
+      "close": 324.26
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-10T01:02:02+00:00",
-      "title": "3 AI Stocks to Buy With $1,000 Right Now Before 2027 Arrives",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T23:28:02+00:00",
-      "title": "Meet My Top 5 AI Stocks for 2027",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T20:37:46+00:00",
-      "title": "How Nvidia's chips move across the world",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T20:27:42+00:00",
-      "title": "East Asian tech stocks: outlook, valuations, and risks",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T20:22:56+00:00",
-      "title": "Nvidia Has Lost “Over Two Trillion Dollars” and Trades at a Single-Digit Multiple, per Josh Brown. Time to Buy?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T20:22:34+00:00",
-      "title": "Opinion: Taiwan Semiconductor Stock Can Retake Its $486 High at 16x Earnings. Its 5-Year Average Is 20x",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T20:21:36+00:00",
-      "title": "ASML “Can’t Make the Machines Fast Enough,” Says Top Investor. Good News for the AI Trade, and Great News for Pricing Power",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T16:20:00+00:00",
-      "title": "ValuEngine Markets Strategy Note: What Will 23-Hour Trading Mean For Investors And Active Traders",
+      "timestamp": "2026-12-10T13:45:03+00:00",
+      "title": "Nvidia's 10-Q Points To New Chip Leaders In 2027",
       "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-10T12:58:32+00:00",
+      "title": "Taiwan Semiconductor Manufacturing Company Limited Reports November 2026 Net Revenue of NT$561.91 billion",
+      "source": "Fintel",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-10T11:10:47+00:00",
+      "title": "TSMC Sales Jump Nearly 64% as Nvidia and Apple Supplier Rides AI Boom",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-10T10:56:13+00:00",
+      "title": "TSMC Reports 63.5% Year-on-Year Increase in November Revenue Amid Continued AI Chip Demand",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-10T10:00:00+00:00",
+      "title": "The AI Sector Is Much More Robust Than Investors Realize, Says This Chips Expert",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-10T09:28:20+00:00",
+      "title": "Taiwan Semiconductor: Cheap With Caveats",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-10T08:30:17+00:00",
+      "title": "TSMC: What A 50% Nvidia Cut Would Really Do To The Stock",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-10T08:20:28+00:00",
+      "title": "Stock Market Today: Hawkish Fed Hike Meets a Blowout Broadcom Quarter (AVGO)",
+      "source": "ChartMill",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

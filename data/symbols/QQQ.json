@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-10T07:51:40.807714+00:00",
+  "generated_at": "2026-12-11T00:53:21.936057+00:00",
   "snapshot": {
     "symbol": "QQQ",
-    "price": 653.69,
-    "change_pct": 0.6094839394825691
+    "price": 632.6,
+    "change_pct": -3.2262999281004845
   },
   "risk": {
-    "score": 55,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/QQQ"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-02T19:47:34.568392+00:00",
-      "close": 684.09
-    },
     {
       "timestamp": "2026-11-03T01:52:15.284245+00:00",
       "close": 681.09
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-10T07:51:40.807714+00:00",
       "close": 653.69
+    },
+    {
+      "timestamp": "2026-12-11T00:53:21.936057+00:00",
+      "close": 632.6
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-09T22:30:00+00:00",
-      "title": "Fed's Interest Rate Decision: December 9, 2026",
+      "timestamp": "2026-12-10T19:28:19+00:00",
+      "title": "From Rotation To Liquidation",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T20:59:00+00:00",
-      "title": "No Surprise On Rate Hike, Plenty On What's Ahead",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T19:59:45+00:00",
-      "title": "December FOMC: Another Hike, With More Tightening In View",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T18:42:18+00:00",
-      "title": "The Hyperscalers Are Not Nearly As Safe As You Think",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T18:35:15+00:00",
-      "title": "A Dovish Fed Can Still Hike Twice",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T18:09:18+00:00",
-      "title": "Exchange-Traded Funds Mixed as US Equities Fall After Midday",
+      "timestamp": "2026-12-10T19:06:48+00:00",
+      "title": "NVIDIA Falls 5% and Is Down 30% in a Month as Bloomberg Says Nscale’s Cash Crunch Is Hitting Market Sentiment",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T16:45:52+00:00",
-      "title": "December FOMC: The Fed Just Set Up Wall Street's Next Rally",
+      "timestamp": "2026-12-10T18:16:35+00:00",
+      "title": "Exchange-Traded Funds Lower as US Equities Decline After Midday",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-10T18:13:15+00:00",
+      "title": "Own the iShares Telecom ETF? Ciena's 11% Plunge Just Hit About 2.6% of Your Fund",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-10T18:05:14+00:00",
+      "title": "Why The Fed Serves The Bond Market, Not Stocks",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-09T16:35:00+00:00",
-      "title": "Fed Leans Hawkishly As It Delivers Higher Rates",
+      "timestamp": "2026-12-10T17:28:42+00:00",
+      "title": "Chipotle Stock Just Hit Its Highest Close Since January. Time to Take Profits?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:14:41+00:00",
+      "title": "2027 Outlook: A 'Prove It' Year For The AI Build-Out",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:14:36+00:00",
+      "title": "Are We Seriously Celebrating Nvidia Filing On Time?",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
