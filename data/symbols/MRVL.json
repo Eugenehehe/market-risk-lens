@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T00:53:21.936057+00:00",
+  "generated_at": "2026-12-11T15:59:58.849425+00:00",
   "snapshot": {
     "symbol": "MRVL",
-    "price": 145.17,
-    "change_pct": -5.660254743956338
+    "price": 147.68,
+    "change_pct": 1.729007370668878
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 64,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/MRVL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-03T01:52:15.284245+00:00",
-      "close": 171.41
-    },
     {
       "timestamp": "2026-11-03T08:52:41.778591+00:00",
       "close": 171.41
@@ -502,9 +498,37 @@
     {
       "timestamp": "2026-12-11T00:53:21.936057+00:00",
       "close": 145.17
+    },
+    {
+      "timestamp": "2026-12-11T15:59:58.849425+00:00",
+      "close": 147.68
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-11T13:20:38+00:00",
+      "title": "Jim Cramer: Hyperscalers Use Broadcom and Marvell So They “Don’t Have to Buy Expensive Chips” From Nvidia",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-11T04:58:07+00:00",
+      "title": "Lumentum Is Up 51% in a Year but Half Off Its High. Should Holders Vote Yes on Marvell’s Deal?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-11T04:50:28+00:00",
+      "title": "Marvell Lost 10% in a Week. Barclays Sees 120% Upside From Here",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-10T23:02:38+00:00",
       "title": "Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance",
@@ -538,33 +562,9 @@
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-10T17:15:19+00:00",
-      "title": "Nvidia Hearing Puts Marvell Stock And Defense AI Chips In Focus",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-10T17:15:06+00:00",
-      "title": "What Ciena (CIEN) Said on Its Q4 Earnings Call",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-10T17:02:33+00:00",
-      "title": "Astera Labs Stock: The Selloff Is Silly",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-10T16:51:30+00:00",
-      "title": "Marvell Grew Data Center Sales 75%. Broadcom’s AI Chips Just Grew 245%",
-      "source": "Yahoo",
+      "timestamp": "2026-12-10T18:13:05+00:00",
+      "title": "Congresswoman Buys Magnificent 7 Stocks, Including Nvidia Before Jensen Huang’s Resignation",
+      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

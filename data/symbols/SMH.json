@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T00:53:21.936057+00:00",
+  "generated_at": "2026-12-11T15:59:58.849425+00:00",
   "snapshot": {
     "symbol": "SMH",
-    "price": 413.49,
-    "change_pct": -5.1106113456948705
+    "price": 422.36,
+    "change_pct": 2.145154659121151
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 68,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-03T01:52:15.284245+00:00",
-      "close": 508.31
-    },
     {
       "timestamp": "2026-11-03T08:52:41.778591+00:00",
       "close": 508.31
@@ -502,9 +498,53 @@
     {
       "timestamp": "2026-12-11T00:53:21.936057+00:00",
       "close": 413.49
+    },
+    {
+      "timestamp": "2026-12-11T15:59:58.849425+00:00",
+      "close": 422.36
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-11T11:11:51+00:00",
+      "title": "AI, Oil Views Undergird Wall Street Pre-Bell; Asia, Europe Down",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-11T10:37:01+00:00",
+      "title": "2027 Market Outlook: Chips Bear Market Inside A Healthy Market",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-11T09:25:56+00:00",
+      "title": "The Next AI Bottleneck Is Money",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-11T09:18:47+00:00",
+      "title": "Why I'm Preparing For Another Selloff",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-11T04:28:09+00:00",
+      "title": "AI Stock Selloff Sends Semiconductor ETF SMH Crashing 32% Since October — But This Fund Manager Sees ‘One of the Best Buying Opportunities’",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-10T17:40:45+00:00",
       "title": "S&P 500: The Fed Error And Nvidia Aftershocks Trigger Another Mini-Crash",
@@ -514,56 +554,16 @@
       "sentiment": 0
     },
     {
+      "timestamp": "2026-12-10T17:28:42+00:00",
+      "title": "Chipotle Stock Just Hit Its Highest Close Since January. Time to Take Profits?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-10T15:07:14+00:00",
       "title": "Big Challenges For The Semiconductor Industry In 2027",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-10T13:45:03+00:00",
-      "title": "Nvidia's 10-Q Points To New Chip Leaders In 2027",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-10T06:20:54+00:00",
-      "title": "TSMC's November Sales Show Strong Annual Growth, Sequential Weakness",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T18:42:18+00:00",
-      "title": "The Hyperscalers Are Not Nearly As Safe As You Think",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T15:38:33+00:00",
-      "title": "The Fed Raises Rates: Reconsider The 60/40 Portfolio, But With A Twist",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T11:21:36+00:00",
-      "title": "Semis And AI: This Train Wreck Has Gone Way Too Far",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T11:00:00+00:00",
-      "title": "Making Sense Of The AI Sell-Off",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,

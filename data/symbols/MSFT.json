@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T00:53:21.936057+00:00",
+  "generated_at": "2026-12-11T15:59:58.849425+00:00",
   "snapshot": {
     "symbol": "MSFT",
-    "price": 441.6,
-    "change_pct": -3.557623009893196
+    "price": 442.07,
+    "change_pct": 0.1064311594202838
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 51,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/MSFT"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-03T01:52:15.284245+00:00",
-      "close": 507.12
-    },
     {
       "timestamp": "2026-11-03T08:52:41.778591+00:00",
       "close": 507.12
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-11T00:53:21.936057+00:00",
       "close": 441.6
+    },
+    {
+      "timestamp": "2026-12-11T15:59:58.849425+00:00",
+      "close": 442.07
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-10T22:46:00+00:00",
-      "title": "Recession Chances for 2027 Are “Now 30%,” Double Normal, per Diane Swonk. An AI Unwind Would Hit Nvidia First",
+      "timestamp": "2026-12-11T13:54:15+00:00",
+      "title": "Dan Ives Says Bears ‘Will Rule’ In Nvidia-Led ‘Category 5 Hurricane’ Of AI Trade, Flags MSFT, AMZN, META, GOOGL Stock As Winners",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-10T22:26:15+00:00",
-      "title": "Runlayer nabs $90M from Iconiq, Satya Nadella, and Mustafa Suleyman",
+      "timestamp": "2026-12-11T13:45:41+00:00",
+      "title": "After a 70% Crash, Leopold Aschenbrenner’s 5.6% Stake Makes Nebius a Buy Under $95",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-10T22:10:45+00:00",
-      "title": "Palantir CEO Alex Karp on AI's future",
+      "timestamp": "2026-12-11T13:34:13+00:00",
+      "title": "VUG Is Down 16%. How Bad Were Past Falls?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-10T22:05:04+00:00",
-      "title": "Could Washington's AI pushback end up hindering open-weight models?",
+      "timestamp": "2026-12-11T13:32:59+00:00",
+      "title": "Dan Niles: OpenAI “Missing Their Revenue Targets by 20%” Is the Real AI Story. Bad News for Microsoft",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-10T21:27:38+00:00",
-      "title": "Palantir CEO Alex Karp's latest AI offering fuels the open vs. closed model debate",
+      "timestamp": "2026-12-11T12:37:38+00:00",
+      "title": "This Week In Cloud AI - Surge In AI Demand Benefits io.net's Flexible GPU Solutions",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-10T21:07:22+00:00",
-      "title": "Nvidia Shares Fall as Jensen Huang Faces Fresh Scrutiny Over AI Chip Smuggling to China",
+      "timestamp": "2026-12-11T12:21:47+00:00",
+      "title": "Blame “the Computer Software Line Item” for the Fed’s Hike, per Bloomberg Economics. AI Is Now Inflationary",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-10T20:33:07+00:00",
-      "title": "The Walton Family’s Walton Investment Team Reported a $6.5 Billion 13F Portfolio Across Just 23 Positions, Up 4.6% From the Prior Quarter",
+      "timestamp": "2026-12-11T12:17:13+00:00",
+      "title": "‘There will be something happening every week’: Bill Gates warns of relentless wave of cyberattacks in 2027",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-10T20:17:00+00:00",
-      "title": "I’m 58, Took Microsoft’s Buyout and Retire Dec. 31 With $400,000 of Company Stock in My 401(k). Should I Roll It Into an IRA?",
+      "timestamp": "2026-12-11T12:15:00+00:00",
+      "title": "Elon Musk raises red flag just hours after Apple, Google and Microsoft team up on joint statement: ‘No longer secure’",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

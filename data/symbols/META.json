@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T00:53:21.936057+00:00",
+  "generated_at": "2026-12-11T15:59:58.849425+00:00",
   "snapshot": {
     "symbol": "META",
-    "price": 649.34,
-    "change_pct": -0.281032602853315
+    "price": 679.17,
+    "change_pct": 4.593895339883569
   },
   "risk": {
-    "score": 53,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/META"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-03T01:52:15.284245+00:00",
-      "close": 606.73
-    },
     {
       "timestamp": "2026-11-03T08:52:41.778591+00:00",
       "close": 606.73
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-11T00:53:21.936057+00:00",
       "close": 649.34
+    },
+    {
+      "timestamp": "2026-12-11T15:59:58.849425+00:00",
+      "close": 679.17
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-10T21:56:44+00:00",
-      "title": "Nvidia as a Board Issue: Vinson & Elkins Partner Zach Swartz, Live at Nasdaq",
+      "timestamp": "2026-12-11T13:47:36+00:00",
+      "title": "Broadcom's mystery AI chip customer could be SpaceX, analysts say",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-10T21:50:01+00:00",
-      "title": "Meta's 2-for-1 Stock Split Arrives in January. Is It a Buy Before 2026 Is Over?",
+      "timestamp": "2026-12-11T13:45:41+00:00",
+      "title": "After a 70% Crash, Leopold Aschenbrenner’s 5.6% Stake Makes Nebius a Buy Under $95",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-10T21:40:59+00:00",
-      "title": "Oklo Sinks 7% as Hot Inflation and a Fed Hike Hit Rate-Sensitive Nuclear Stocks",
+      "timestamp": "2026-12-11T13:34:13+00:00",
+      "title": "VUG Is Down 16%. How Bad Were Past Falls?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-10T21:40:53+00:00",
-      "title": "Google's New Smart Glasses Are Worthy Rival to Meta's Ray-Bans",
+      "timestamp": "2026-12-11T13:20:38+00:00",
+      "title": "Jim Cramer: Hyperscalers Use Broadcom and Marvell So They “Don’t Have to Buy Expensive Chips” From Nvidia",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-10T21:31:00+00:00",
-      "title": "Reddit’s (RDDT) Human Content Could Be Its Biggest AI Advantage",
+      "timestamp": "2026-12-11T13:00:30+00:00",
+      "title": "Can Meta Bring Back The Buzz In Muse AI? Zuckerberg Eyes Expansion",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-10T21:01:58+00:00",
-      "title": "Economic Fears Stoke Vicious Selloff–and No Sector Is Safe",
+      "timestamp": "2026-12-11T12:51:42+00:00",
+      "title": "These are JPMorgan’s top internet picks for 2027",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-10T20:35:42+00:00",
-      "title": "Open-Source Models Went “From 10% of Tokens to 80% of Tokens,” per a Top Investor. Bad News for Anthropic",
+      "timestamp": "2026-12-11T12:21:18+00:00",
+      "title": "Anthropic Raises New Concerns Over AI Safety",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-10T20:16:09+00:00",
-      "title": "CoreWeave Sinks 5% as Nvidia Flags Neocloud Financing Delays: Cramer Calls Neoclouds “The Most Endangered”",
+      "timestamp": "2026-12-11T12:18:15+00:00",
+      "title": "Meta Is Closing WhatsApp to Outside AI Assistants. Who Loses and What Meta Gains.",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

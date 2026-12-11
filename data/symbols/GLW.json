@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T00:53:21.936057+00:00",
+  "generated_at": "2026-12-11T15:59:58.849425+00:00",
   "snapshot": {
     "symbol": "GLW",
-    "price": 101.04,
-    "change_pct": -6.884158142106722
+    "price": 100.79,
+    "change_pct": -0.2474267616785486
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 52,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/GLW"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-03T01:52:15.284245+00:00",
-      "close": 123.2
-    },
     {
       "timestamp": "2026-11-03T08:52:41.778591+00:00",
       "close": 123.2
@@ -502,9 +498,29 @@
     {
       "timestamp": "2026-12-11T00:53:21.936057+00:00",
       "close": 101.04
+    },
+    {
+      "timestamp": "2026-12-11T15:59:58.849425+00:00",
+      "close": 100.79
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-11T13:04:30+00:00",
+      "title": "Ciena Stock Fell On All 4 Raised Outlooks This Year. Buy Or Sell?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-11T11:00:40+00:00",
+      "title": "CoreWeave Stock Falls 6% As A Builder Pauses. Who's Next?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-10T21:25:00+00:00",
       "title": "Nvidia, Broadcom, Anthropic, Micron, CoreWeave, Ciena, and More Stocks That Explain Today’s Market",
@@ -538,33 +554,17 @@
       "sentiment": 0
     },
     {
+      "timestamp": "2026-12-10T18:13:05+00:00",
+      "title": "Congresswoman Buys Magnificent 7 Stocks, Including Nvidia Before Jensen Huang’s Resignation",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-10T17:36:13+00:00",
       "title": "S&P 500 Losers in Today's Session",
       "source": "ChartMill",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-10T16:51:00+00:00",
-      "title": "Ciena Stock Tumbles as AI Selloff Deepens. Why the CEO Isn’t Worried.",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-10T16:24:20+00:00",
-      "title": "Ciena Sinks 11% on Inventory-Driven Earnings Miss: CEO Insists “AI Cannot Scale Without the Network”",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-10T14:51:23+00:00",
-      "title": "Verizon’s CEO Wants “the Largest High-Speed Broadband Network in the Country.” AT&T Has Competition",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

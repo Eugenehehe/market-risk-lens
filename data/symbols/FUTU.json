@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-11T00:53:21.936057+00:00",
+  "generated_at": "2026-12-11T15:59:58.849425+00:00",
   "snapshot": {
     "symbol": "FUTU",
-    "price": 88.13,
-    "change_pct": -5.7231493367565385
+    "price": 90.61,
+    "change_pct": 2.8140247361851944
   },
   "risk": {
-    "score": 60,
+    "score": 59,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/FUTU"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-03T01:52:15.284245+00:00",
-      "close": 103.15
-    },
     {
       "timestamp": "2026-11-03T08:52:41.778591+00:00",
       "close": 103.15
@@ -502,9 +498,22 @@
     {
       "timestamp": "2026-12-11T00:53:21.936057+00:00",
       "close": 88.13
+    },
+    {
+      "timestamp": "2026-12-11T15:59:58.849425+00:00",
+      "close": 90.61
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "timestamp": "2026-12-10T13:36:01+00:00",
+      "title": "UPDATE: Stifel Nicolaus Initiates Buy, $20 PT on LRR Energy",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    }
+  ],
   "cross_market": [],
   "probability_distribution": {
     "p10": null,

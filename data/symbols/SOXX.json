@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T00:53:21.936057+00:00",
+  "generated_at": "2026-12-11T15:59:58.849425+00:00",
   "snapshot": {
     "symbol": "SOXX",
-    "price": 128.74,
-    "change_pct": -5.023976392475104
+    "price": 132.13,
+    "change_pct": 2.633214230231462
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 72,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-03T01:52:15.284245+00:00",
-      "close": 453.65
-    },
     {
       "timestamp": "2026-11-03T08:52:41.778591+00:00",
       "close": 453.65
@@ -502,9 +498,37 @@
     {
       "timestamp": "2026-12-11T00:53:21.936057+00:00",
       "close": 128.74
+    },
+    {
+      "timestamp": "2026-12-11T15:59:58.849425+00:00",
+      "close": 132.13
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-11T13:32:05+00:00",
+      "title": "SOXX ETF Fell Hard. What Happened After Past Drops?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-11T09:25:56+00:00",
+      "title": "The Next AI Bottleneck Is Money",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-10T16:30:13+00:00",
+      "title": "Nvidia Warns Customer Financing Struggles Could Hurt Growth: What Do Prediction Markets Say About the AI Bubble?",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-10T15:07:14+00:00",
       "title": "Big Challenges For The Semiconductor Industry In 2027",
@@ -541,30 +565,6 @@
       "timestamp": "2026-12-10T09:04:42+00:00",
       "title": "Tech Stocks May Rebound Before Another 2027 Selloff, Warns BCA's Peter Berezin — AI CapEx Bust Risks Trigger Four ‘Deadly 9s’",
       "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-10T08:45:00+00:00",
-      "title": "2027 Market Outlook: What Happens To The S&P 500 After The Market Shift Nobody Is Talking About",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-10T06:31:07+00:00",
-      "title": "MaxLinear: The Chip Selloff Is Overdone",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-10T03:05:00+00:00",
-      "title": "Asian Stocks Climb While US Futures Slide After Fed Hike: Will Chip Rally Hold?",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
