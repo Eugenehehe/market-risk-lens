@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T15:59:58.849425+00:00",
+  "generated_at": "2026-12-12T08:08:32.351600+00:00",
   "snapshot": {
     "symbol": "HPE",
-    "price": 42.53,
-    "change_pct": -2.810786106032903
+    "price": 42.14,
+    "change_pct": -3.7020109689213876
   },
   "risk": {
-    "score": 73,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/HPE"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-03T08:52:41.778591+00:00",
-      "close": 51.19
-    },
     {
       "timestamp": "2026-11-03T16:46:13.028732+00:00",
       "close": 53.82
@@ -502,9 +498,61 @@
     {
       "timestamp": "2026-12-11T15:59:58.849425+00:00",
       "close": 42.53
+    },
+    {
+      "timestamp": "2026-12-12T08:08:32.351600+00:00",
+      "close": 42.14
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-11T20:21:21+00:00",
+      "title": "Samsung Reportedly Lifted Q4 DRAM Contract Prices About 20%. Bernstein’s Memory Peak Call Looks Early",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-11T19:07:04+00:00",
+      "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-11T18:35:26+00:00",
+      "title": "Sector Update: Tech Stocks Gain Friday Afternoon",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-11T16:56:51+00:00",
+      "title": "Top Midday Stories: Dell, HPE Shares Fall on Change to Nvidia Business Model; Anthropic Says Catastrophic AI Risk Has Grown",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-11T16:08:19+00:00",
+      "title": "Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks Reel From NVIDIA’s Testimony and a Taiwan Export Probe",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-11T13:22:31+00:00",
+      "title": "Micron’s 26 Supply Deals Brought “$32 Billion of Cash and Financial Commitments Upfront”, Says Its CEO. Tough to Walk Away From",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-11T02:15:51+00:00",
       "title": "Hewlett Packard Enterprise (HPE) Targets Agentic AI Rollouts Beyond Pilot Projects",
@@ -516,54 +564,6 @@
     {
       "timestamp": "2026-12-10T20:40:39+00:00",
       "title": "Super Micro Falls 4%, Dell Down 6% as Rate-Hike Sell-Off Hits AI Server Stocks",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-10T16:14:33+00:00",
-      "title": "Hewlett Packard Enterprise Sees Networking Growth Accelerating as Supply Catches Up",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-10T14:54:00+00:00",
-      "title": "HPE Plunges 36% From Its 52-Week High: Hold or Fold the Stock?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T20:37:46+00:00",
-      "title": "How Nvidia's chips move across the world",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T16:56:15+00:00",
-      "title": "Jim Cramer: Micron Is “Much Higher Quality” Than SK Hynix. Nope, I Don’t Buy It.",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T15:36:01+00:00",
-      "title": "S&P 500 Downside Gap Stocks in Dec. 9 Session",
-      "source": "ChartMill",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-09T15:31:44+00:00",
-      "title": "Micron Soars 9% as RBC Sees DRAM Upcycle Running “Another 4-5 Quarters”",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

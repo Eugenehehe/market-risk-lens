@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-11T15:59:58.849425+00:00",
+  "generated_at": "2026-12-12T08:08:32.351600+00:00",
   "snapshot": {
     "symbol": "SMH",
-    "price": 422.36,
-    "change_pct": 2.145154659121151
+    "price": 427.03,
+    "change_pct": 3.274565285738462
   },
   "risk": {
-    "score": 68,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-03T08:52:41.778591+00:00",
-      "close": 508.31
-    },
     {
       "timestamp": "2026-11-03T16:46:13.028732+00:00",
       "close": 519.49
@@ -502,9 +498,45 @@
     {
       "timestamp": "2026-12-11T15:59:58.849425+00:00",
       "close": 422.36
+    },
+    {
+      "timestamp": "2026-12-12T08:08:32.351600+00:00",
+      "close": 427.03
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-12T00:30:00+00:00",
+      "title": "Are Investors Favoring Defensive Or Cyclical Equity Factors?",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-11T21:35:00+00:00",
+      "title": "Tech Outperforms And Other Surprises",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-11T21:12:00+00:00",
+      "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-11T13:50:00+00:00",
+      "title": "The Great Market Irony: When Safety Becomes Speculation",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-11T11:11:51+00:00",
       "title": "AI, Oil Views Undergird Wall Street Pre-Bell; Asia, Europe Down",
@@ -532,38 +564,6 @@
     {
       "timestamp": "2026-12-11T09:18:47+00:00",
       "title": "Why I'm Preparing For Another Selloff",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T04:28:09+00:00",
-      "title": "AI Stock Selloff Sends Semiconductor ETF SMH Crashing 32% Since October — But This Fund Manager Sees ‘One of the Best Buying Opportunities’",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-10T17:40:45+00:00",
-      "title": "S&P 500: The Fed Error And Nvidia Aftershocks Trigger Another Mini-Crash",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-10T17:28:42+00:00",
-      "title": "Chipotle Stock Just Hit Its Highest Close Since January. Time to Take Profits?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-10T15:07:14+00:00",
-      "title": "Big Challenges For The Semiconductor Industry In 2027",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
