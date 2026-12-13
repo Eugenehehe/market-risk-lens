@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:04:21.348398+00:00",
+  "generated_at": "2026-12-13T13:14:47.762317+00:00",
   "snapshot": {
     "symbol": "QQQ",
     "price": 640.57,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/QQQ"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-03T22:04:07.458894+00:00",
-      "close": 685.28
-    },
     {
       "timestamp": "2026-11-04T02:14:27.882361+00:00",
       "close": 685.28
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-13T00:04:21.348398+00:00",
       "close": 640.57
+    },
+    {
+      "timestamp": "2026-12-13T13:14:47.762317+00:00",
+      "close": 640.57
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-12T14:22:40+00:00",
+      "title": "CoreWeave Stock Gets Kicked Out of the Nasdaq-100 Just Six Months After Joining",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-12T11:00:44+00:00",
       "title": "The Neocloud Panic Has Chips Oversold",
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-12T08:00:00+00:00",
       "title": "Weekly Indicators: Changing Of The Guard In The Short Leading Time Frame",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-12T07:57:12+00:00",
-      "title": "The 1-Minute Market Report, December 12, 2026",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,

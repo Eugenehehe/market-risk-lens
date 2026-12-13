@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:04:21.348398+00:00",
+  "generated_at": "2026-12-13T13:14:47.762317+00:00",
   "snapshot": {
     "symbol": "SPY",
     "price": 705.29,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SPY"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-03T22:04:07.458894+00:00",
-      "close": 754.35
-    },
     {
       "timestamp": "2026-11-04T02:14:27.882361+00:00",
       "close": 754.35
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-13T00:04:21.348398+00:00",
       "close": 705.29
+    },
+    {
+      "timestamp": "2026-12-13T13:14:47.762317+00:00",
+      "close": 705.29
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-13T02:26:02+00:00",
+      "title": "SCHB: The Value Rally Is Unlikely To Last",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-12T19:49:13+00:00",
       "title": "Warren Buffett First Bought Chevron When Oil Fell Below Zero – Here’s what $5,000 Invested Then is Worth",
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-12T09:15:00+00:00",
       "title": "DIVO: The Income ETF Wall Street Overlooks",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-12T09:00:00+00:00",
-      "title": "The Staples Rotation Is Peaking",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T00:04:21.348398+00:00",
+  "generated_at": "2026-12-13T13:14:47.762317+00:00",
   "snapshot": {
     "symbol": "AMD",
     "price": 420.28,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/AMD"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-03T22:04:07.458894+00:00",
-      "close": 483.9
-    },
     {
       "timestamp": "2026-11-04T02:14:27.882361+00:00",
       "close": 483.9
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-13T00:04:21.348398+00:00",
       "close": 420.28
+    },
+    {
+      "timestamp": "2026-12-13T13:14:47.762317+00:00",
+      "close": 420.28
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-13T08:30:50+00:00",
+      "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-12T19:44:18+00:00",
       "title": "“Almost 80% or More of the Cuts” Came From GPU Volumes, per Bloomberg Intelligence. Nvidia Absorbs Most of the Downgrade",
@@ -557,14 +565,6 @@
       "timestamp": "2026-12-12T11:50:44+00:00",
       "title": "Broadcom’s AI Revenue Goes From “Something Like $125 Billion” to $230 Billion-Plus, per Stephanie Link. Can It Deliver?",
       "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-12T11:00:44+00:00",
-      "title": "The Neocloud Panic Has Chips Oversold",
-      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
