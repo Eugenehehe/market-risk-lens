@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T13:14:47.762317+00:00",
+  "generated_at": "2026-12-14T04:26:31.012904+00:00",
   "snapshot": {
     "symbol": "ASML",
     "price": 1313.11,
     "change_pct": 5.300679224705496
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 66,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ASML"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-04T02:14:27.882361+00:00",
-      "close": 1552.14
-    },
     {
       "timestamp": "2026-11-04T09:25:59.314417+00:00",
       "close": 1552.14
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-13T13:14:47.762317+00:00",
       "close": 1313.11
+    },
+    {
+      "timestamp": "2026-12-14T04:26:31.012904+00:00",
+      "close": 1313.11
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-13T09:30:00+00:00",
+      "title": "65 Dividend Contenders Ranked By Quality Scores (December 2026)",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-12T22:20:02+00:00",
       "title": "The 5 Best Dividend Stocks to Buy Right Now for 2027",
@@ -516,54 +524,6 @@
     {
       "timestamp": "2026-12-12T20:05:43+00:00",
       "title": "MATCH Act's inclusion in defense bill disquiets foreign governments worried about US oversteps",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T20:02:47+00:00",
-      "title": "Applied Materials Rises 4% After Leading Thursday’s Rate-Hike Selloff, but the Chip Equipment Maker Is Still Down 17% in a Month",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T19:15:35+00:00",
-      "title": "What Does ASML Holding (ENXTAM:ASML) Risk From New US Chip Curbs?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T15:51:54+00:00",
-      "title": "New Memory Nodes Are “Generating Less Bit Growth”, Says Micron’s CFO. Bad News for Anyone Waiting on a Glut",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T11:51:43+00:00",
-      "title": "Steve Weiss Sees “Overcapacity in Data Centers and Every Factor” of Them. That Includes Micron’s Memory",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T10:50:25+00:00",
-      "title": "Micron Is “Actually Cheap When It’s at 15 Times Earnings”, per Steve Weiss. Its Low P/E Is the Trap",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T09:04:41+00:00",
-      "title": "European chip stocks slide as Fed hike fears and AI funding worries bite",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

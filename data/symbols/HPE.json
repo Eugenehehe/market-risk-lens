@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T13:14:47.762317+00:00",
+  "generated_at": "2026-12-14T04:26:31.012904+00:00",
   "snapshot": {
     "symbol": "HPE",
     "price": 42.14,
     "change_pct": -3.7020109689213876
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 64,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/HPE"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-04T02:14:27.882361+00:00",
-      "close": 53.1
-    },
     {
       "timestamp": "2026-11-04T09:25:59.314417+00:00",
       "close": 53.1
@@ -502,69 +498,25 @@
     {
       "timestamp": "2026-12-13T13:14:47.762317+00:00",
       "close": 42.14
+    },
+    {
+      "timestamp": "2026-12-14T04:26:31.012904+00:00",
+      "close": 42.14
     }
   ],
   "events": [
     {
+      "timestamp": "2026-12-13T21:03:23+00:00",
+      "title": "Getting Positive On The Chips Trade: I Am Long Nvidia And Chip ETFs",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-12T12:00:49+00:00",
       "title": "Hewlett Packard Enterprise (NYSE:HPE) Screens Strong on High Growth and Improving Fundamentals",
       "source": "ChartMill",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T20:21:21+00:00",
-      "title": "Samsung Reportedly Lifted Q4 DRAM Contract Prices About 20%. Bernstein’s Memory Peak Call Looks Early",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T19:07:04+00:00",
-      "title": "Nvidia Makes Changes To Block China's Access To Its AI Chips",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T18:35:26+00:00",
-      "title": "Sector Update: Tech Stocks Gain Friday Afternoon",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T16:56:51+00:00",
-      "title": "Top Midday Stories: Dell, HPE Shares Fall on Change to Nvidia Business Model; Anthropic Says Catastrophic AI Risk Has Grown",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T16:08:19+00:00",
-      "title": "Super Micro Is Down 22% in a Month as Dell Sinks 8% Today and AI Server Stocks Reel From NVIDIA’s Testimony and a Taiwan Export Probe",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T13:22:31+00:00",
-      "title": "Micron’s 26 Supply Deals Brought “$32 Billion of Cash and Financial Commitments Upfront”, Says Its CEO. Tough to Walk Away From",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T12:25:01+00:00",
-      "title": "QUICK SPARK: Bitwise Launches AI Credit ETF JBAI to Tap $1 Trillion Debt Boom",
-      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

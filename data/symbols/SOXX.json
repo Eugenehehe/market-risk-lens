@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T13:14:47.762317+00:00",
+  "generated_at": "2026-12-14T04:26:31.012904+00:00",
   "snapshot": {
     "symbol": "SOXX",
     "price": 133.75,
     "change_pct": 3.8915643933509436
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 70,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-04T02:14:27.882361+00:00",
-      "close": 465
-    },
     {
       "timestamp": "2026-11-04T09:25:59.314417+00:00",
       "close": 465
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-13T13:14:47.762317+00:00",
       "close": 133.75
+    },
+    {
+      "timestamp": "2026-12-14T04:26:31.012904+00:00",
+      "close": 133.75
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-13T22:25:00+00:00",
+      "title": "AI Stocks Under Pressure: Where Do Markets Go From Here?",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-13T10:32:02+00:00",
       "title": "Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond)",
@@ -532,38 +540,6 @@
     {
       "timestamp": "2026-12-12T00:30:00+00:00",
       "title": "Are Investors Favoring Defensive Or Cyclical Equity Factors?",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T21:35:00+00:00",
-      "title": "Tech Outperforms And Other Surprises",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T16:06:04+00:00",
-      "title": "The Nasdaq Is Showing Signs of Life",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T14:32:47+00:00",
-      "title": "Nvidia Is Down 48% From Its Peak. 3% More Could Trigger Polymarket’s ‘AI Bubble Burst’ Bet",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T13:50:00+00:00",
-      "title": "The Great Market Irony: When Safety Becomes Speculation",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,

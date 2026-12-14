@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T13:14:47.762317+00:00",
+  "generated_at": "2026-12-14T04:26:31.012904+00:00",
   "snapshot": {
     "symbol": "SMH",
     "price": 427.03,
     "change_pct": 3.274565285738462
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 68,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-04T02:14:27.882361+00:00",
-      "close": 518.52
-    },
     {
       "timestamp": "2026-11-04T09:25:59.314417+00:00",
       "close": 518.52
@@ -502,9 +498,29 @@
     {
       "timestamp": "2026-12-13T13:14:47.762317+00:00",
       "close": 427.03
+    },
+    {
+      "timestamp": "2026-12-14T04:26:31.012904+00:00",
+      "close": 427.03
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-13T22:25:00+00:00",
+      "title": "AI Stocks Under Pressure: Where Do Markets Go From Here?",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-13T14:50:48+00:00",
+      "title": "SCHG Missed The Real Growth Even At The AI Peak - Here Is Why It Is Harder Now",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-12T11:00:44+00:00",
       "title": "The Neocloud Panic Has Chips Oversold",
@@ -516,54 +532,6 @@
     {
       "timestamp": "2026-12-12T00:30:00+00:00",
       "title": "Are Investors Favoring Defensive Or Cyclical Equity Factors?",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T21:35:00+00:00",
-      "title": "Tech Outperforms And Other Surprises",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T21:12:00+00:00",
-      "title": "Qualcomm (QCOM) Is Facing Headwinds, but a Bigger Opportunity Is Emerging",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T14:39:25+00:00",
-      "title": "Elon Musk Debt Crisis Warning Reveals Why the Next AI ETF Winners May Not Be About Data Centers",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T13:50:00+00:00",
-      "title": "The Great Market Irony: When Safety Becomes Speculation",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T11:11:51+00:00",
-      "title": "AI, Oil Views Undergird Wall Street Pre-Bell; Asia, Europe Down",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-11T10:37:01+00:00",
-      "title": "2027 Market Outlook: Chips Bear Market Inside A Healthy Market",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
