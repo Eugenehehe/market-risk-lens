@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T04:26:31.012904+00:00",
+  "generated_at": "2026-12-14T21:25:27.795928+00:00",
   "snapshot": {
     "symbol": "SOXX",
-    "price": 133.75,
-    "change_pct": 3.8915643933509436
+    "price": 129.36,
+    "change_pct": -3.282242990654194
   },
   "risk": {
-    "score": 70,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-04T09:25:59.314417+00:00",
-      "close": 465
-    },
     {
       "timestamp": "2026-11-04T17:25:13.646980+00:00",
       "close": 453.17
@@ -502,9 +498,61 @@
     {
       "timestamp": "2026-12-14T04:26:31.012904+00:00",
       "close": 133.75
+    },
+    {
+      "timestamp": "2026-12-14T21:25:27.795928+00:00",
+      "close": 129.36
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-14T13:52:57+00:00",
+      "title": "I'm Buying 3 AI Stocks That The OpenAI Scare Left On Sale",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-14T09:50:00+00:00",
+      "title": "Week Ahead: Oracle And Micron Test The AI Buildout",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-14T09:15:00+00:00",
+      "title": "Growth Decelerating, Margins Falling, Semiconductors Hated - We Rate Qualcomm At Accumulate Regardless",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-14T08:20:28+00:00",
+      "title": "What's Going On With AMD Stock Monday?",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-14T06:31:38+00:00",
+      "title": "Oracle, Micron And Anthropic Test AI Stocks This Week",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-14T03:23:25+00:00",
+      "title": "‘Not Crypto’: Fed’s Neel Kashkari Says AI Shows No Signs of ‘Complete Bubble’ but Expects ‘Short-Term Hiccups’",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-13T22:25:00+00:00",
       "title": "AI Stocks Under Pressure: Where Do Markets Go From Here?",
@@ -514,33 +562,9 @@
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-13T10:32:02+00:00",
-      "title": "Palantir Billionaire Peter Thiel Buys an AI Index Fund That Can Crush the S&P 500 in 2027 (and Beyond)",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-12T13:55:02+00:00",
-      "title": "Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You.",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-12T11:00:44+00:00",
-      "title": "The Neocloud Panic Has Chips Oversold",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-12T00:30:00+00:00",
-      "title": "Are Investors Favoring Defensive Or Cyclical Equity Factors?",
-      "source": "SeekingAlpha",
+      "timestamp": "2026-12-13T15:40:07+00:00",
+      "title": "SCHD ETF Leads as Value Stocks Beat Growth by the Widest Margin in 26 Years",
+      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

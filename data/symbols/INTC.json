@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T04:26:31.012904+00:00",
+  "generated_at": "2026-12-14T21:25:27.795928+00:00",
   "snapshot": {
     "symbol": "INTC",
-    "price": 54.65,
-    "change_pct": 2.571321321321318
+    "price": 51.86,
+    "change_pct": -5.105215004574559
   },
   "risk": {
-    "score": 71,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/INTC"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-04T09:25:59.314417+00:00",
-      "close": 60.55
-    },
     {
       "timestamp": "2026-11-04T17:25:13.646980+00:00",
       "close": 59.37
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-14T04:26:31.012904+00:00",
       "close": 54.65
+    },
+    {
+      "timestamp": "2026-12-14T21:25:27.795928+00:00",
+      "close": 51.86
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-14T02:06:30+00:00",
-      "title": "Apple vs. Intel: Here's What Revenue Trends Tell Investors About These Tech Giants",
+      "timestamp": "2026-12-14T18:02:49+00:00",
+      "title": "Intel Is Down 4% Today and 16% Over the Past Month, Erasing Part of Its Big 2026 Rally. What Will It Take to Get INTC Stock Back to $60?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-14T00:17:00+00:00",
-      "title": "Jim Cramer sends a strong signal to Intel stock investors",
+      "timestamp": "2026-12-14T16:10:00+00:00",
+      "title": "AMD Rises 103% in a Year: Should You Buy, Sell or Hold the Stock?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-13T22:10:59+00:00",
-      "title": "Tesla’s Semiconductor Ambitions Could Undermine Samsung’s $16.5 Billion Chip Deal",
+      "timestamp": "2026-12-14T16:05:00+00:00",
+      "title": "UMC's AI Push Gains Momentum: Can Silicon Photonics Drive Growth?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-13T17:05:36+00:00",
-      "title": "Lawmakers Target Trump’s Equity Stakes. USA Rare Earth Has $1.6 Billion Riding on One",
+      "timestamp": "2026-12-14T15:42:00+00:00",
+      "title": "AI Inference GPU Market Forecast to Grow from $14.87 Billion (2026) to $57.29 Billion by 2031, Profiling NVIDIA, AMD, Intel & 12 Other Key Players",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-13T05:05:27+00:00",
-      "title": "Bill Gates Takes Aim at Trump's Corporate Interventions: 'Very Unusual' for a Republican Government",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-12T15:12:22+00:00",
-      "title": "Cadence Design Systems Enters 2027 With Record Backlog as AI Fuels Chip Design Demand",
+      "timestamp": "2026-12-14T15:30:16+00:00",
+      "title": "BC-Most Active Stocks",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-12T13:55:02+00:00",
-      "title": "Should You Buy the iShares Semiconductor ETF After Its 38% Crash? The Answer Might Surprise You.",
+      "timestamp": "2026-12-14T14:44:00+00:00",
+      "title": "Artificial Intelligence in Neuromorphic Computing Market Forecast to Grow from $2.76 Billion (2026) to $9.28 Billion by 2030, Profiling Samsung, IBM, Intel & 18 Other Key Players",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-12T12:05:35+00:00",
-      "title": "Tesla’s Chip Fab Targets a First Test Chip “Around June.” Volume Production Still Waits for Late 2028",
+      "timestamp": "2026-12-14T14:09:00+00:00",
+      "title": "Data Center Accelerator Market Forecast to Grow from $52.08 Billion (2026) to $145.79 Billion by 2032, Profiling NVIDIA, AMD, Intel, Broadcom, Qualcomm & 22 Other Key Players",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-14T13:38:13+00:00",
+      "title": "Stock Market Today: Nasdaq, S&P 500 Jump in Early Trading as AI Stocks Soar; Micron, Oracle, Tesla Lead Tech Rally",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

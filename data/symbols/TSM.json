@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-14T04:26:31.012904+00:00",
+  "generated_at": "2026-12-14T21:25:27.795928+00:00",
   "snapshot": {
     "symbol": "TSM",
-    "price": 330.97,
-    "change_pct": 2.0693270832048416
+    "price": 323.2,
+    "change_pct": -2.347644801643667
   },
   "risk": {
-    "score": 67,
+    "score": 69,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/TSM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-04T09:25:59.314417+00:00",
-      "close": 404.8
-    },
     {
       "timestamp": "2026-11-04T17:25:13.646980+00:00",
       "close": 397.73
@@ -502,9 +498,61 @@
     {
       "timestamp": "2026-12-14T04:26:31.012904+00:00",
       "close": 330.97
+    },
+    {
+      "timestamp": "2026-12-14T21:25:27.795928+00:00",
+      "close": 323.2
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-14T08:38:32+00:00",
+      "title": "NVIDIA May Need to Deliver Bad News Before Chip Stocks Can Rally Again",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-14T08:20:28+00:00",
+      "title": "What's Going On With AMD Stock Monday?",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-14T07:17:24+00:00",
+      "title": "What's Going On With Broadcom Stock Monday?",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-14T04:08:15+00:00",
+      "title": "Asia stocks rise as chipmakers rebound; AI concerns remain",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-14T03:19:04+00:00",
+      "title": "Trump Thinks AI Could Become Too Powerful? Anthropic CEO Dario Amodei Recalls His ‘A Little Too Super’ Remark",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-14T01:50:54+00:00",
+      "title": "Nvidia Is “More Important to the Market Now Than Apple.” That’s a Big Problem as Investigations Ramp Up",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-13T22:10:59+00:00",
       "title": "Tesla’s Semiconductor Ambitions Could Undermine Samsung’s $16.5 Billion Chip Deal",
@@ -516,54 +564,6 @@
     {
       "timestamp": "2026-12-13T15:58:02+00:00",
       "title": "Prediction: These 5 Stocks Will Join the $2 Trillion Club in 2027",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-13T13:35:36+00:00",
-      "title": "Broadcom’s Mystery AI Chip Customer: “Perhaps the Fifth Is xAI,” per Susquehanna. That’s a Warning for Nvidia",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-13T13:08:04+00:00",
-      "title": "Lead Times for HBM Are “Lengthening, Not Shortening”, per Stephanie Aliaga. Bernstein’s Memory Peak Call Ignores That",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-13T08:30:50+00:00",
-      "title": "NVDA, AMD, AVGO Stocks In Focus As US Closes 3 China AI Chip Loopholes — IO Fund Flags Key Risks",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-12T21:35:46+00:00",
-      "title": "NVIDIA vs. Taiwan Semiconductor Manufacturing: Which Artificial Intelligence Stock Is a Better Buy for 2027?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-12T18:59:02+00:00",
-      "title": "Not Nvidia. Not Micron. The AI Chip Stock I'm Buying on the Dip Heading Into 2027.",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-12T15:45:37+00:00",
-      "title": "A Taiwan Crisis Means “a $10 Trillion GDP Loss,” per a Hard Fork Guest. TSMC Holders Own That Risk",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T04:26:31.012904+00:00",
+  "generated_at": "2026-12-14T21:25:27.795928+00:00",
   "snapshot": {
     "symbol": "GLW",
-    "price": 101.88,
-    "change_pct": 0.8313539192398967
+    "price": 100.25,
+    "change_pct": -1.5999214762465575
   },
   "risk": {
-    "score": 49,
-    "label": "低到中風險：暫無明顯異常"
+    "score": 57,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/GLW"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-04T09:25:59.314417+00:00",
-      "close": 126.14
-    },
     {
       "timestamp": "2026-11-04T17:25:13.646980+00:00",
       "close": 118.35
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-14T04:26:31.012904+00:00",
       "close": 101.88
+    },
+    {
+      "timestamp": "2026-12-14T21:25:27.795928+00:00",
+      "close": 100.25
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-14T14:42:00+00:00",
+      "title": "Fiber Optic Components Market Forecast to Grow from $39.96 Billion (2026) to $69.51 Billion by 2032, Profiling Corning, Prysmian, Sumitomo Electric & 27 Other Key Players",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-13T04:30:13+00:00",
       "title": "Corning CEO: Data centers can win over communities by being good neighbors",

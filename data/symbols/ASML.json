@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T04:26:31.012904+00:00",
+  "generated_at": "2026-12-14T21:25:27.795928+00:00",
   "snapshot": {
     "symbol": "ASML",
-    "price": 1313.11,
-    "change_pct": 5.300679224705496
+    "price": 1271.57,
+    "change_pct": -3.163482114978944
   },
   "risk": {
-    "score": 66,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ASML"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-04T09:25:59.314417+00:00",
-      "close": 1552.14
-    },
     {
       "timestamp": "2026-11-04T17:25:13.646980+00:00",
       "close": 1506.95
@@ -502,9 +498,53 @@
     {
       "timestamp": "2026-12-14T04:26:31.012904+00:00",
       "close": 1313.11
+    },
+    {
+      "timestamp": "2026-12-14T21:25:27.795928+00:00",
+      "close": 1271.57
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-14T15:54:51+00:00",
+      "title": "Morgan Stanley Sees Asia’s Capital Spending Hitting “$16 Trillion by 2030.” Good News for TSMC and Caterpillar",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-14T13:35:45+00:00",
+      "title": "Semiconductor Equipment’s Quality-Growth Discount Widens After 39% Six-Month Selloff",
+      "source": "ChartMill",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-14T13:11:00+00:00",
+      "title": "ASML reports transactions under its current share buyback program",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-14T13:10:48+00:00",
+      "title": "EQT And 2 Top Growth Stocks To Watch",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-14T10:38:01+00:00",
+      "title": "ASML vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Giant Is the Smarter Buy for 2027?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-13T09:30:00+00:00",
       "title": "65 Dividend Contenders Ranked By Quality Scores (December 2026)",
