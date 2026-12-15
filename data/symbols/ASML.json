@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T21:25:27.795928+00:00",
+  "generated_at": "2026-12-15T15:34:39.494139+00:00",
   "snapshot": {
     "symbol": "ASML",
-    "price": 1271.57,
-    "change_pct": -3.163482114978944
+    "price": 1289.39,
+    "change_pct": 1.4014171457332303
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 62,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ASML"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-04T17:25:13.646980+00:00",
-      "close": 1506.95
-    },
     {
       "timestamp": "2026-11-04T22:46:17.598225+00:00",
       "close": 1496.3
@@ -502,9 +498,45 @@
     {
       "timestamp": "2026-12-14T21:25:27.795928+00:00",
       "close": 1271.57
+    },
+    {
+      "timestamp": "2026-12-15T15:34:39.494139+00:00",
+      "close": 1289.39
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-15T13:07:59+00:00",
+      "title": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-15T11:52:34+00:00",
+      "title": "Priced for pain or ready to rebound? 3 EU chip stocks BofA eyes for 2027",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-14T23:21:22+00:00",
+      "title": "Micron Has Tumbled Since June: Why Rosenblatt Still Sees 157% Upside",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-14T22:05:02+00:00",
+      "title": "Taiwan Semiconductor Manufacturing vs. ASML: Which AI Stock Will Outperform in 2027?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-14T15:54:51+00:00",
       "title": "Morgan Stanley Sees Asia’s Capital Spending Hitting “$16 Trillion by 2030.” Good News for TSMC and Caterpillar",
@@ -532,38 +564,6 @@
     {
       "timestamp": "2026-12-14T13:10:48+00:00",
       "title": "EQT And 2 Top Growth Stocks To Watch",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-14T10:38:01+00:00",
-      "title": "ASML vs. Qualcomm: As AI Bubble Fears Grow, Which Semiconductor Giant Is the Smarter Buy for 2027?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-13T09:30:00+00:00",
-      "title": "65 Dividend Contenders Ranked By Quality Scores (December 2026)",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-12T22:20:02+00:00",
-      "title": "The 5 Best Dividend Stocks to Buy Right Now for 2027",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-12T20:05:43+00:00",
-      "title": "MATCH Act's inclusion in defense bill disquiets foreign governments worried about US oversteps",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

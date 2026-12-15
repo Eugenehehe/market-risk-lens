@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T21:25:27.795928+00:00",
+  "generated_at": "2026-12-15T15:34:39.494139+00:00",
   "snapshot": {
     "symbol": "TSLA",
-    "price": 362.57,
-    "change_pct": 3.837672194060193
+    "price": 370.04,
+    "change_pct": 2.0602918057202713
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 67,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/TSLA"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-04T17:25:13.646980+00:00",
-      "close": 387.82
-    },
     {
       "timestamp": "2026-11-04T22:46:17.598225+00:00",
       "close": 385.19
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-14T21:25:27.795928+00:00",
       "close": 362.57
+    },
+    {
+      "timestamp": "2026-12-15T15:34:39.494139+00:00",
+      "close": 370.04
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-14T19:46:57+00:00",
-      "title": "Tesla Soars 5% on FSD Expansion: Musk Says AI4 Cars Are “Capable of Being a Robotaxi”",
+      "timestamp": "2026-12-15T13:45:29+00:00",
+      "title": "Bill Ackman Holds Uber Through a 29% Slide—Why George Soros Just Bailed",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-14T19:36:17+00:00",
-      "title": "Musk: Owning a Car Will Be “a Choice.” JPMorgan’s $319 Billion Robotaxi Case Needs Tesla to Own the Cars",
+      "timestamp": "2026-12-15T13:35:40+00:00",
+      "title": "S&P 500 Premarket Gainers: Oracle Leads With 5.49% Rise",
+      "source": "ChartMill",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-15T13:29:40+00:00",
+      "title": "Tesla Becomes First Carmaker To Win EU Approval For Self-Driving Software",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-14T18:52:48+00:00",
-      "title": "Wells Fargo’s Ken Gawrelski Just Cut His SpaceX Target to $240. The Stock Is Up 11% in a Week Anyway as Goldman Sachs Sees Trillion-Dollar Opportunities",
+      "timestamp": "2026-12-15T13:27:52+00:00",
+      "title": "Tesla gets green light for assisted driving in all 27 EU countries",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-14T18:45:49+00:00",
-      "title": "Tesla Hikes Prices Of Model Y, While Its Rivals Cut Their EV Prices",
+      "timestamp": "2026-12-15T13:08:50+00:00",
+      "title": "Musk Says Every AI4 Tesla Is “Capable of Being a Robotaxi.” So What’s Cybercab For?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-14T18:41:53+00:00",
-      "title": "Market Chatter: Musk, Altman, Pichai to Attend Trump Dinner on Sidelines of G20",
+      "timestamp": "2026-12-15T12:59:02+00:00",
+      "title": "Tesla stock jumps after EU votes to approve Assisted Driving",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-14T18:41:05+00:00",
-      "title": "Tesla Hikes Price On Model Y L Months After Launch: Higher-End Vehicle Now Priced Near $64,000",
+      "timestamp": "2026-12-15T12:45:00+00:00",
+      "title": "‘Hundred-year flood’: Tim Cook said he has never seen a price shock like this — Elon Musk agrees. Protect your wealth",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-14T18:35:33+00:00",
-      "title": "A Small China Update Sends Tesla Stock 5% Higher After SpaceX Merger Collapse",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-14T18:22:41+00:00",
-      "title": "Musk: “Tesla Makes Great Cars.” 86% of Owners Agree. So Why Are Its Revenues Flat?",
+      "timestamp": "2026-12-15T12:30:32+00:00",
+      "title": "Tesla Says ‘Software Is Ready To Go’ After Securing Much-Awaited EU Backing For Assisted Driving Rollout",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

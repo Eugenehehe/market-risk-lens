@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-14T21:25:27.795928+00:00",
+  "generated_at": "2026-12-15T15:34:39.494139+00:00",
   "snapshot": {
     "symbol": "MRVL",
-    "price": 147.51,
-    "change_pct": -0.9068923821040076
+    "price": 151.99,
+    "change_pct": 3.0370822317131063
   },
   "risk": {
-    "score": 58,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 75,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/MRVL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-04T17:25:13.646980+00:00",
-      "close": 159.13
-    },
     {
       "timestamp": "2026-11-04T22:46:17.598225+00:00",
       "close": 159.8
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-14T21:25:27.795928+00:00",
       "close": 147.51
+    },
+    {
+      "timestamp": "2026-12-15T15:34:39.494139+00:00",
+      "close": 151.99
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-14T18:35:01+00:00",
-      "title": "Why Marvell Stock Is Gaining",
+      "timestamp": "2026-12-15T13:35:40+00:00",
+      "title": "S&P 500 Premarket Gainers: Oracle Leads With 5.49% Rise",
+      "source": "ChartMill",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-15T13:10:00+00:00",
+      "title": "5 Stocks Where Analyst Downgrades May Have Created Buying Opportunities",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-14T17:40:51+00:00",
-      "title": "Lattice Semiconductor Stocks Jump 6.01% on Bank of America Upgrade",
+      "timestamp": "2026-12-15T12:24:58+00:00",
+      "title": "8 Stocks' Growth Is About To Boom For The Next Five Years",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-14T17:37:40+00:00",
-      "title": "Coherent Stocks Surge 7.54% on a Bank of America Upgrade and a $325 Target",
+      "timestamp": "2026-12-15T12:21:03+00:00",
+      "title": "Jim Cramer: “Estimate Cuts Are Why the Multiple Keeps Shrinking.” Nvidia’s Cheap Stock Just Got Less Cheap",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-14T17:35:44+00:00",
-      "title": "Marvell Stocks Surge 6.95% After Bank of America Upgrade Lifts Target to $200",
+      "timestamp": "2026-12-15T12:20:00+00:00",
+      "title": "Micron's Q1 Results: Can DRAM, NAND & HBM Sustain the Growth Momentum?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-14T16:56:00+00:00",
-      "title": "Why BofA Loves Marvell Technology Stock After a 41% Slide",
+      "timestamp": "2026-12-15T12:11:08+00:00",
+      "title": "Should Marvell Stock Investors Worry About Its Growth Forecast?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-14T16:30:31+00:00",
-      "title": "Marvell Stock Jumps. Bank of America Delivers a Stunning Upgrade",
-      "source": "Yahoo",
+      "timestamp": "2026-12-15T10:43:06+00:00",
+      "title": "Broadcom's Custom AI Chip Sales Soar 270%, but One Analyst Calls Its Business 'Terrible'",
+      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-14T15:54:28+00:00",
-      "title": "Coherent Is the Real Loser in Nvidia’s Filing Saga. Nvidia Paid $2 Billion for Its Stock",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-14T15:54:27+00:00",
-      "title": "“Not Seeing the Impact of Data Center Slowing” on Marvell’s Business, Says Its CEO. Its Raises Back Him",
+      "timestamp": "2026-12-15T10:34:53+00:00",
+      "title": "Bank of America’s $200 Target Says Marvell’s Selloff Went Too Far",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
