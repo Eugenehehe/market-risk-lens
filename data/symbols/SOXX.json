@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-15T15:34:39.494139+00:00",
+  "generated_at": "2026-12-16T07:27:35.274202+00:00",
   "snapshot": {
     "symbol": "SOXX",
-    "price": 129.74,
-    "change_pct": 0.2937538651824223
+    "price": 128.4,
+    "change_pct": -0.7421150278293154
   },
   "risk": {
-    "score": 53,
+    "score": 56,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-04T22:46:17.598225+00:00",
-      "close": 450.41
-    },
     {
       "timestamp": "2026-11-05T02:52:52.790048+00:00",
       "close": 450.41
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-15T15:34:39.494139+00:00",
       "close": 129.74
+    },
+    {
+      "timestamp": "2026-12-16T07:27:35.274202+00:00",
+      "close": 128.4
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-15T17:13:22+00:00",
+      "title": "Qualcomm Stock Hits Its Lowest Since July",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-15T13:07:59+00:00",
       "title": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China",
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-14T17:42:48+00:00",
       "title": "2027 Tech Sector Outlook: This Is The Time To Buy AI",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-14T13:52:57+00:00",
-      "title": "I'm Buying 3 AI Stocks That The OpenAI Scare Left On Sale",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,

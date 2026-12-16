@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15T15:34:39.494139+00:00",
+  "generated_at": "2026-12-16T07:27:35.274202+00:00",
   "snapshot": {
     "symbol": "NVDA",
-    "price": 120.76,
-    "change_pct": -2.3135414981394598
+    "price": 119.22,
+    "change_pct": -3.5592946125222458
   },
   "risk": {
-    "score": 69,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 72,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/NVDA"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-04T22:46:17.598225+00:00",
-      "close": 200.13
-    },
     {
       "timestamp": "2026-11-05T02:52:52.790048+00:00",
       "close": 200.13
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-15T15:34:39.494139+00:00",
       "close": 120.76
+    },
+    {
+      "timestamp": "2026-12-16T07:27:35.274202+00:00",
+      "close": 119.22
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-15T14:00:00+00:00",
-      "title": "Procter & Gamble's 11% annualized return since 1972 now outpaces Nvidia as the AI trade struggles",
+      "timestamp": "2026-12-16T05:20:02+00:00",
+      "title": "Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T13:59:23+00:00",
-      "title": "Oracle beats revenue expectations, but debt remains a concern",
+      "timestamp": "2026-12-16T05:03:00+00:00",
+      "title": "Bank of America aggressively revamps Nvidia stock target for 2027",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T13:54:59+00:00",
-      "title": "Update: US Equity Futures Rise Pre-Bell as Traders Assess Major Inflation Report",
+      "timestamp": "2026-12-16T04:50:25+00:00",
+      "title": "Dow, S&P 500, Nasdaq Futures Climb Overnight After Steep Market Loss On Oil Plunge — SPY, NVDA, QQQ, ANT In Focus",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T13:41:00+00:00",
-      "title": "Serial founders behind Keyless launch GraceX with over €7 million pre-seed to help companies own their AI",
+      "timestamp": "2026-12-16T04:45:32+00:00",
+      "title": "Report: Nvidia CEO Jensen Huang admits to sex with more foreign nationals",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T13:37:49+00:00",
-      "title": "Google Offered to Invest in Nscale If It Bought Google’s AI Chips",
+      "timestamp": "2026-12-16T04:30:00+00:00",
+      "title": "Nvidia Stock: Hold Your Breath and Sell. The Stock Could Drop to $100.",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T13:35:51+00:00",
-      "title": "AI’s Quality Divide: Profitable Leaders Look Undervalued After a Broad Valuation Reset",
-      "source": "ChartMill",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-15T13:27:01+00:00",
-      "title": "Nvidia Just Hit a 52-Week Low. Here Are 5 Reasons to Buy It",
+      "timestamp": "2026-12-16T04:21:26+00:00",
+      "title": "Nvidia freeze hands China's AI chip market to Huawei, local rivals",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T13:18:09+00:00",
-      "title": "TSX futures edge up as gold firms ahead of U.S. producer price gauge",
+      "timestamp": "2026-12-16T04:09:47+00:00",
+      "title": "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T04:03:12+00:00",
+      "title": "Asia stocks dip as AI concerns, hawkish Fed outlook weigh",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

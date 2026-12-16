@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-15T15:34:39.494139+00:00",
+  "generated_at": "2026-12-16T07:27:35.274202+00:00",
   "snapshot": {
     "symbol": "GLW",
-    "price": 100.39,
-    "change_pct": 0.13965087281795352
+    "price": 99.16,
+    "change_pct": -1.0872817955112302
   },
   "risk": {
-    "score": 40,
-    "label": "低到中風險：暫無明顯異常"
+    "score": 51,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/GLW"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-04T22:46:17.598225+00:00",
-      "close": 118.77
-    },
     {
       "timestamp": "2026-11-05T02:52:52.790048+00:00",
       "close": 118.77
@@ -502,20 +498,40 @@
     {
       "timestamp": "2026-12-15T15:34:39.494139+00:00",
       "close": 100.39
+    },
+    {
+      "timestamp": "2026-12-16T07:27:35.274202+00:00",
+      "close": 99.16
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-14T14:42:00+00:00",
-      "title": "Fiber Optic Components Market Forecast to Grow from $39.96 Billion (2026) to $69.51 Billion by 2032, Profiling Corning, Prysmian, Sumitomo Electric & 27 Other Key Players",
+      "timestamp": "2026-12-15T20:36:42+00:00",
+      "title": "Corning Is Down 64% From Its June High. Its Gen AI Sales Doubled, “Outpacing GPU Unit Growth.” Time to Buy?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-13T04:30:13+00:00",
-      "title": "Corning CEO: Data centers can win over communities by being good neighbors",
+      "timestamp": "2026-12-15T16:03:00+00:00",
+      "title": "There Are 2 Negatives for This AI Stock in Oracle’s Earnings",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-15T14:28:00+00:00",
+      "title": "Ribbon Fiber Optic Jumper Market Forecast to Grow from $2.02 Billion (2026) to $2.74 Billion by 2030, Profiling Corning, Prysmian, Fujikura & 21 Other Key Players",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-14T14:42:00+00:00",
+      "title": "Fiber Optic Components Market Forecast to Grow from $39.96 Billion (2026) to $69.51 Billion by 2032, Profiling Corning, Prysmian, Sumitomo Electric & 27 Other Key Players",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
