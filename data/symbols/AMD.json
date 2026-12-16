@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T07:27:35.274202+00:00",
+  "generated_at": "2026-12-16T18:15:01.250970+00:00",
   "snapshot": {
     "symbol": "AMD",
-    "price": 415.79,
-    "change_pct": 1.7845777233782112
+    "price": 439.17,
+    "change_pct": 5.6230308569229726
   },
   "risk": {
-    "score": 65,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/AMD"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-05T02:52:52.790048+00:00",
-      "close": 488.78
-    },
     {
       "timestamp": "2026-11-05T10:12:25.880730+00:00",
       "close": 488.78
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-16T07:27:35.274202+00:00",
       "close": 415.79
+    },
+    {
+      "timestamp": "2026-12-16T18:15:01.250970+00:00",
+      "close": 439.17
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-15T22:11:35+00:00",
-      "title": "Stock Market Today, Dec. 15: Why Nvidia Stock Plunged Today as AMD and Broadcom Bucked the Semiconductor Sell-Off",
+      "timestamp": "2026-12-16T17:00:02+00:00",
+      "title": "Western Digital Soars 7% on Trump-Xi Chip Talks: Beijing Says US Will “Cooperate”",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T21:10:00+00:00",
-      "title": "Marvell’s (MRVL) Growth Has More Room to Run",
+      "timestamp": "2026-12-16T16:57:41+00:00",
+      "title": "Intel Stocks Climb 3.52% With Chip Rally Though Export Readout Changes Little for It",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T19:02:25+00:00",
-      "title": "AMD Is Up 97% This Year but Has Tumbled 21% in the Past Month. Can AMD Stock Climb to $500 Before the End of 2027?",
+      "timestamp": "2026-12-16T16:54:27+00:00",
+      "title": "AMD Stocks Climb 4.99% as China Readout Lifts Hopes for Wider Chip Exports",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T19:00:00+00:00",
-      "title": "2 AI Stocks That Could Be the Next NVIDIA by 2027",
+      "timestamp": "2026-12-16T16:47:00+00:00",
+      "title": "Cerebras Drops 44% in 3 Months: Should You Buy the Stock on the Dip?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T18:52:31+00:00",
-      "title": "AMD Stocks Move Lower After Bank of America Cuts Target to $550",
+      "timestamp": "2026-12-16T16:42:01+00:00",
+      "title": "Broadcom CEO Hock Tan Just Shared Bad News for Nvidia and AMD Shareholders",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T18:46:36+00:00",
-      "title": "Intel Stock Could Have a Second Chance at Becoming a Wall Street Favorite",
+      "timestamp": "2026-12-16T14:56:40+00:00",
+      "title": "AMD Rises 4% as China Says Trump Is “Willing to Export More Chips to China”",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T17:43:47+00:00",
-      "title": "AMD: Buy Before 2027",
-      "source": "SeekingAlpha",
+      "timestamp": "2026-12-16T14:54:50+00:00",
+      "title": "Intel Climbs 3% Despite Cantor Fitzgerald Cutting Its Price Target to $60 From $90 as Chip Stocks Rally on Trump’s China Talks",
+      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T17:20:41+00:00",
-      "title": "Advanced Micro Devices (AMD): Why BofA Kept Its Buy After a Cut",
+      "timestamp": "2026-12-16T14:51:26+00:00",
+      "title": "Opinion: “The Second Fat Pitch Is Here,” per Morgan Stanley’s Mike Wilson. Time to Buy Nvidia?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

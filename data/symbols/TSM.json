@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T07:27:35.274202+00:00",
+  "generated_at": "2026-12-16T18:15:01.250970+00:00",
   "snapshot": {
     "symbol": "TSM",
-    "price": 317.41,
-    "change_pct": -1.7914603960395903
+    "price": 329.07,
+    "change_pct": 3.673482246936133
   },
   "risk": {
-    "score": 65,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/TSM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-05T02:52:52.790048+00:00",
-      "close": 395.75
-    },
     {
       "timestamp": "2026-11-05T10:12:25.880730+00:00",
       "close": 395.75
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-16T07:27:35.274202+00:00",
       "close": 317.41
+    },
+    {
+      "timestamp": "2026-12-16T18:15:01.250970+00:00",
+      "close": 329.07
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-15T20:09:45+00:00",
-      "title": "Taiwan Semiconductor Manufacturing (TSM) Hits Record 74% Foundry Share On AI Demand",
+      "timestamp": "2026-12-16T12:31:46+00:00",
+      "title": "The Dow Wipes Out Its 2026 Gain as Hot Core Inflation Overshadows Oracle's Comeback",
+      "source": "ChartMill",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T12:29:52+00:00",
+      "title": "Taiwan Semiconductor Manufacturing Company Limited Shareholders’ Meeting Resolutions of TSMC Arizona Corporation, a major subsidiary of TSMC",
+      "source": "Fintel",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T11:27:07+00:00",
+      "title": "TSMC Selects Texas For $22.6B Chip Campus — CEO Wei Cites ‘Immense Market Demand’ For Advanced Silicon",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T19:52:00+00:00",
-      "title": "Beyond Big Tech: Investment Opportunities for 2027",
+      "timestamp": "2026-12-16T11:17:22+00:00",
+      "title": "TSMC Stock Rises After $22.6 Billion Texas Chipmaking Expansion Plan",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T18:57:34+00:00",
-      "title": "TSMC Stocks Fall 1.21% as Nvidia China Shipment Report Hits Taiwan Chip Shares",
+      "timestamp": "2026-12-16T11:10:48+00:00",
+      "title": "3 Semiconductor Stocks to Watch After TSMC’s $22.6b Texas Chip Campus Move",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T18:35:01+00:00",
-      "title": "Not Nvidia. Not Broadcom. If I Could Buy and Hold Only 1 Artificial Intelligence (AI) Chip Stock Through 2030, It Would Be This One.",
+      "timestamp": "2026-12-16T11:05:45+00:00",
+      "title": "TSMC Selects Brazos County in Texas for $22.6 Billion Semiconductor Manufacturing Facility",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T17:20:22+00:00",
-      "title": "GlobalFoundries Is Down 61% From Its May High. Will $34 Hold?",
+      "timestamp": "2026-12-16T09:03:45+00:00",
+      "title": "Opinion: Fast Custom Chips “Could Be Very Bad for TSMC,” per a Podcast Guest. Its Moat Rests on Slow Design",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T17:10:05+00:00",
-      "title": "Is Taiwan Semiconductor Manufacturing (TSM) Undervalued After Record November Revenue?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-15T14:47:17+00:00",
-      "title": "Intel Doesn’t Have to Beat TSMC to Make Its Foundry Business a Success",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-15T14:31:06+00:00",
-      "title": "Applied Materials Is Up 16% in 2026 but 60% Off Its June High. Is It Time to Load Up?",
+      "timestamp": "2026-12-16T08:16:52+00:00",
+      "title": "TSMC A Stronger Buy After AI Selloff, Goldman Sachs Says, As Chip Stocks Rally On US-China Cooperation Hopes",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

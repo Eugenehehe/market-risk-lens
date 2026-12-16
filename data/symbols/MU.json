@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T07:27:35.274202+00:00",
+  "generated_at": "2026-12-16T18:15:01.250970+00:00",
   "snapshot": {
     "symbol": "MU",
-    "price": 743.26,
-    "change_pct": 0.4880686811329804
+    "price": 785.35,
+    "change_pct": 5.662890509377605
   },
   "risk": {
-    "score": 54,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/MU"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-05T02:52:52.790048+00:00",
-      "close": 795.23
-    },
     {
       "timestamp": "2026-11-05T10:12:25.880730+00:00",
       "close": 795.23
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-16T07:27:35.274202+00:00",
       "close": 743.26
+    },
+    {
+      "timestamp": "2026-12-16T18:15:01.250970+00:00",
+      "close": 785.35
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-16T05:37:37+00:00",
-      "title": "Micron Results: Analysts Cut Price Targets Ahead Of Q1 Report As Memory Boom Faces Durability Test",
+      "timestamp": "2026-12-16T15:34:54+00:00",
+      "title": "Stock Market Today: Dow Wavers After Retail Report; Anthropic, Nvidia Rally (Live Coverage)",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T05:20:02+00:00",
-      "title": "Nvidia vs. Micron: Which Artificial Intelligence (AI) Stock Is the Better Buy Right Now?",
+      "timestamp": "2026-12-16T15:21:53+00:00",
+      "title": "Pfizer Stock Falls 4%. Is The 6.4% Dividend Safer Than In 2009?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T05:15:25+00:00",
-      "title": "ASML Holding (ENXTAM:ASML) Back In The Spotlight As Fair Value Debate Heats Up",
+      "timestamp": "2026-12-16T15:14:43+00:00",
+      "title": "Apple Announced a Memory Deal With Micron. The Chipmaker's Stock is Soaring.",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T02:20:02+00:00",
-      "title": "Micron Reports on Thursday. History Says What Sandisk Stock Usually Does the Day After.",
+      "timestamp": "2026-12-16T15:13:44+00:00",
+      "title": "Micon, Apple, Enter $8.5B Memory Product Partnership",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T02:08:32+00:00",
-      "title": "Micron Technology (MU) Stock Gets Fair Value Trim As Analysts Split On AI Memory Demand",
+      "timestamp": "2026-12-16T15:07:52+00:00",
+      "title": "Nvidia sheds 51% of market cap, Anthropic's massive cash burn estimates",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T00:31:54+00:00",
-      "title": "Buy Alphabet & Micron? 5 stocks to watch after the AI sell-off",
+      "timestamp": "2026-12-16T15:07:34+00:00",
+      "title": "Opinion: Stephanie Link’s Chip Stocks Have “Already Seen the Correction.” Micron Holders Can Exhale",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T23:50:02+00:00",
-      "title": "Why Sandisk Stock Fell Today",
+      "timestamp": "2026-12-16T15:01:43+00:00",
+      "title": "Checking the pulse of semiconductor ETF performances",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-15T22:38:17+00:00",
-      "title": "Stock Market Today, Dec. 15: Oracle's Gains Aren't Enough to Overcome Sticky Inflation Data",
+      "timestamp": "2026-12-16T14:58:45+00:00",
+      "title": "Seagate Soars 8% as AI Chip Stocks Rebound Ahead of Micron Earnings",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

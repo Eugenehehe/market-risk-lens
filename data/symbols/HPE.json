@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T07:27:35.274202+00:00",
+  "generated_at": "2026-12-16T18:15:01.250970+00:00",
   "snapshot": {
     "symbol": "HPE",
-    "price": 42.64,
-    "change_pct": 2.8709288299155533
+    "price": 43.64,
+    "change_pct": 2.345215759849917
   },
   "risk": {
-    "score": 73,
+    "score": 69,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/HPE"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-05T02:52:52.790048+00:00",
-      "close": 50.09
-    },
     {
       "timestamp": "2026-11-05T10:12:25.880730+00:00",
       "close": 50.09
@@ -502,9 +498,45 @@
     {
       "timestamp": "2026-12-16T07:27:35.274202+00:00",
       "close": 42.64
+    },
+    {
+      "timestamp": "2026-12-16T18:15:01.250970+00:00",
+      "close": 43.64
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-16T16:00:00+00:00",
+      "title": "I-NET Corp. Adopts HPE Morpheus Software to Build Next-Generation Cloud Services and Virtualization Platform",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T15:08:48+00:00",
+      "title": "Super Micro Soars 7%, Dell Up 5% as Jabil Sees AI Revenue “Up an Impressive 92%”",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T14:29:00+00:00",
+      "title": "AI-Enhanced High-Performance Computing (HPC) Market Forecast to Grow from $7.86 Billion (2026) to $12.95 Billion by 2030, Profiling NVIDIA, HPE, Dell & 18 Other Key Players",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T09:39:21+00:00",
+      "title": "Amazon, Tradeweb Markets, Hewlett Packard Enterprise And More: CNBC’s ‘Final Trades’",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-15T20:05:48+00:00",
       "title": "S&P 500 Top Movers for Dec. 15, 2026: Oracle Leads Gainers, Pfizer Leads Losers",
@@ -532,38 +564,6 @@
     {
       "timestamp": "2026-12-15T15:23:31+00:00",
       "title": "6 HPE Executives Just Sold $21.5 Million of Stock",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-15T15:10:13+00:00",
-      "title": "AI Leadership Shake Up Might Change The Case For Investing In AMD Stock",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-15T14:33:00+00:00",
-      "title": "Can SK hynix's HBM, DRAM & NAND Portfolio Drive Long-Term Growth?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-15T14:00:00+00:00",
-      "title": "Open Secure AI Alliance Reaches 300+ Members to Advance Open AI Security",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-15T13:52:04+00:00",
-      "title": "Servers Cost “Three Times More” to Run On-Prem Than Ever, Says AWS’s CEO. Memory Prices Are Amazon’s Sales Pitch",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

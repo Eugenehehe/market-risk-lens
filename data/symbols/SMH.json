@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T07:27:35.274202+00:00",
+  "generated_at": "2026-12-16T18:15:01.250970+00:00",
   "snapshot": {
     "symbol": "SMH",
-    "price": 409.58,
-    "change_pct": -1.2774778249132313
+    "price": 424.58,
+    "change_pct": 3.662288197665897
   },
   "risk": {
-    "score": 61,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-05T02:52:52.790048+00:00",
-      "close": 504.27
-    },
     {
       "timestamp": "2026-11-05T10:12:25.880730+00:00",
       "close": 504.27
@@ -502,9 +498,45 @@
     {
       "timestamp": "2026-12-16T07:27:35.274202+00:00",
       "close": 409.58
+    },
+    {
+      "timestamp": "2026-12-16T18:15:01.250970+00:00",
+      "close": 424.58
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-16T09:36:13+00:00",
+      "title": "The AI Bottom Is In, The Market Doesn't Know It Yet",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T04:07:20+00:00",
+      "title": "Selling AI Because Of Democrat Tax Hikes Is Absurd",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T03:20:00+00:00",
+      "title": "Different Bubble, Same Results",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T01:44:53+00:00",
+      "title": "Nvidia (NVDA) Stock in Green Overnight: Here’s Why It Is Trending",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-15T09:28:39+00:00",
       "title": "Stranded GPUs, Unfunded Buildouts: Oracle Shows AI's Scariest Risks Fading",
@@ -533,38 +565,6 @@
       "timestamp": "2026-12-14T16:50:00+00:00",
       "title": "2 Cybersecurity Stocks to Buy and 1 AI Software Stock to Avoid as Chip Stocks Slide",
       "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-14T13:52:57+00:00",
-      "title": "I'm Buying 3 AI Stocks That The OpenAI Scare Left On Sale",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-14T11:43:50+00:00",
-      "title": "3 Things To Watch This Week: Oracle's $1.61, Micron's 57% And The Yen At 160",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-14T09:50:00+00:00",
-      "title": "Week Ahead: Oracle And Micron Test The AI Buildout",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-14T08:45:45+00:00",
-      "title": "Apple, Not Nvidia, Could Trigger Nasdaq 100's 6% Drop Before Christmas, Strategist Warns: 'Eventually the Market Comes for Everyone'",
-      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

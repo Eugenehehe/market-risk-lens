@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T07:27:35.274202+00:00",
+  "generated_at": "2026-12-16T18:15:01.250970+00:00",
   "snapshot": {
     "symbol": "ORCL",
-    "price": 108.32,
-    "change_pct": 9.8580121703854
+    "price": 107.81,
+    "change_pct": -0.4708271787296825
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 54,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ORCL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-05T02:52:52.790048+00:00",
-      "close": 123.73
-    },
     {
       "timestamp": "2026-11-05T10:12:25.880730+00:00",
       "close": 123.73
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-16T07:27:35.274202+00:00",
       "close": 108.32
+    },
+    {
+      "timestamp": "2026-12-16T18:15:01.250970+00:00",
+      "close": 107.81
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-16T05:36:45+00:00",
-      "title": "Oracle (ORCL) Gets 10% Boost. What Fueled The Rally?",
+      "timestamp": "2026-12-16T15:35:02+00:00",
+      "title": "Did Oracle Just Save the AI Trade?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T05:24:19+00:00",
-      "title": "Cerebras Systems (CBRS) Soars 7%. This Tech Giant May Hold The Reason",
+      "timestamp": "2026-12-16T15:21:53+00:00",
+      "title": "Pfizer Stock Falls 4%. Is The 6.4% Dividend Safer Than In 2009?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T05:11:10+00:00",
-      "title": "What Oracle Bears Saw Before The Fall",
+      "timestamp": "2026-12-16T15:03:00+00:00",
+      "title": "Financial Automation - Capitalize on 15.1% CAGR and a $19.5 Billion Global Market Opportunity by 2032; Track Oracle, IBM, Fiserv, Coupa and Automation Anywhere",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T04:09:47+00:00",
-      "title": "Dow Jones Futures: Techs Signal Another Strong Open After Dow, Nvidia Hit New Lows",
+      "timestamp": "2026-12-16T15:01:43+00:00",
+      "title": "Checking the pulse of semiconductor ETF performances",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T03:45:51+00:00",
-      "title": "Dow Jones Futures Rise, Techs Jump After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Lead",
+      "timestamp": "2026-12-16T14:36:17+00:00",
+      "title": "Cerebras shares jump 8% as Susquehanna sees 38% upside",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T01:43:14+00:00",
-      "title": "Dow Jones Futures Fall After Dow, Nvidia Hit New Lows; Anthropic, SpaceX, Cloudflare Rise",
+      "timestamp": "2026-12-16T14:15:49+00:00",
+      "title": "Nasdaq Composite Today: What Investors Need to Know Before the Opening Bell",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T00:55:00+00:00",
-      "title": "Review & Preview: Wiped Out",
+      "timestamp": "2026-12-16T14:00:35+00:00",
+      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T00:16:32+00:00",
-      "title": "What Is Alphabet (GOOGL) Signaling With Its New AI Infrastructure Partnerships?",
+      "timestamp": "2026-12-16T14:00:00+00:00",
+      "title": "CJ Freshway Chooses Rimini Street to Improve SAP ERP Support Efficiency and Accelerate Digital Supply Chain Innovation",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

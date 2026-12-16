@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T07:27:35.274202+00:00",
+  "generated_at": "2026-12-16T18:15:01.250970+00:00",
   "snapshot": {
     "symbol": "GLW",
-    "price": 99.16,
-    "change_pct": -1.0872817955112302
+    "price": 103.45,
+    "change_pct": 4.326341266639777
   },
   "risk": {
-    "score": 51,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/GLW"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-05T02:52:52.790048+00:00",
-      "close": 118.77
-    },
     {
       "timestamp": "2026-11-05T10:12:25.880730+00:00",
       "close": 118.77
@@ -502,9 +498,37 @@
     {
       "timestamp": "2026-12-16T07:27:35.274202+00:00",
       "close": 99.16
+    },
+    {
+      "timestamp": "2026-12-16T18:15:01.250970+00:00",
+      "close": 103.45
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-16T14:33:20+00:00",
+      "title": "Corning or Nokia: Which AI Fiber Buildout Play Will Outperform the Other?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T12:59:33+00:00",
+      "title": "Beyond GPUs: Amazon's multibillion-dollar bet on laser chips",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T12:47:53+00:00",
+      "title": "What Really Drove Corning Stock's Five-Year Rise?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-15T20:36:42+00:00",
       "title": "Corning Is Down 64% From Its June High. Its Gen AI Sales Doubled, “Outpacing GPU Unit Growth.” Time to Buy?",
@@ -525,6 +549,14 @@
       "timestamp": "2026-12-15T14:28:00+00:00",
       "title": "Ribbon Fiber Optic Jumper Market Forecast to Grow from $2.02 Billion (2026) to $2.74 Billion by 2030, Profiling Corning, Prysmian, Fujikura & 21 Other Key Players",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-15T12:45:16+00:00",
+      "title": "Rep. Maria Elvira Salazar Trims Corning Holdings Again, Selling Up To $15,000 Of GLW",
+      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

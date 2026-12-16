@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T07:27:35.274202+00:00",
+  "generated_at": "2026-12-16T18:15:01.250970+00:00",
   "snapshot": {
     "symbol": "ASML",
-    "price": 1271.99,
-    "change_pct": 0.033030033737824205
+    "price": 1319.06,
+    "change_pct": 3.700500790100536
   },
   "risk": {
-    "score": 51,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ASML"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-05T02:52:52.790048+00:00",
-      "close": 1496.3
-    },
     {
       "timestamp": "2026-11-05T10:12:25.880730+00:00",
       "close": 1496.3
@@ -502,9 +498,37 @@
     {
       "timestamp": "2026-12-16T07:27:35.274202+00:00",
       "close": 1271.99
+    },
+    {
+      "timestamp": "2026-12-16T18:15:01.250970+00:00",
+      "close": 1319.06
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-16T15:36:43+00:00",
+      "title": "Netherlands Plans to Lobby Trump Against a Chip Bill. ASML Expected About 20% of Its 2026 Sales From China",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T15:29:28+00:00",
+      "title": "Why ASML Holding Stock Popped Today",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T14:07:19+00:00",
+      "title": "Applied Materials Has Tumbled Since June: Why Bank of America Still Sees 28% Upside",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-16T05:15:25+00:00",
       "title": "ASML Holding (ENXTAM:ASML) Back In The Spotlight As Fair Value Debate Heats Up",
@@ -540,30 +564,6 @@
     {
       "timestamp": "2026-12-15T14:31:00+00:00",
       "title": "SK Hynix Says DRAM and HBM Are Booked Through 2029. Micron’s Order Book Looks Short Next to That",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-15T13:07:59+00:00",
-      "title": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-15T11:52:34+00:00",
-      "title": "Priced for pain or ready to rebound? 3 EU chip stocks BofA eyes for 2027",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-14T23:21:22+00:00",
-      "title": "Micron Has Tumbled Since June: Why Rosenblatt Still Sees 157% Upside",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
