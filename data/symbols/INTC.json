@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T18:15:01.250970+00:00",
+  "generated_at": "2026-12-17T00:18:15.861885+00:00",
   "snapshot": {
     "symbol": "INTC",
-    "price": 52.16,
-    "change_pct": 1.636788776305531
+    "price": 53.65,
+    "change_pct": 4.540140296180817
   },
   "risk": {
-    "score": 64,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/INTC"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-05T10:12:25.880730+00:00",
-      "close": 58.27
-    },
     {
       "timestamp": "2026-11-05T18:04:09.540846+00:00",
       "close": 53.69
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-16T18:15:01.250970+00:00",
       "close": 52.16
+    },
+    {
+      "timestamp": "2026-12-17T00:18:15.861885+00:00",
+      "close": 53.65
     }
   ],
   "events": [
     {
+      "timestamp": "2026-12-16T20:28:08+00:00",
+      "title": "Cantor Fitzgerald releases 'fact sheet' defending its deals ahead of Lutnick's testimony",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T19:52:43+00:00",
+      "title": "S&P 500 Faces a Shocking Reality as 2026 Gains Shrink to Just 1%",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T19:05:47+00:00",
+      "title": "Most-Active S&P 500 Stocks on Dec. 16, 2026: NVIDIA, SanDisk and Intel Lead",
+      "source": "ChartMill",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T16:57:41+00:00",
+      "title": "Intel Stocks Climb 3.52% With Chip Rally Though Export Readout Changes Little for It",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T16:47:00+00:00",
+      "title": "Cerebras Drops 44% in 3 Months: Should You Buy the Stock on the Dip?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T15:50:00+00:00",
+      "title": "TSMC Commits to $22.6B Texas Chip Project. What It Means for Musk’s Terafab.",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T15:30:23+00:00",
+      "title": "BC-Most Active Stocks",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-16T15:01:43+00:00",
       "title": "Checking the pulse of semiconductor ETF performances",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T15:00:00+00:00",
-      "title": "Bechtel to Complete Intel's Arizona Chipmaking Facility",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T14:59:40+00:00",
-      "title": "Intel Corporation (INTC) Positioned to Meet Demand for Non-Taiwanese Advanced Chip Capacity",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T14:57:47+00:00",
-      "title": "‘Immense Market Demand for Advanced Silicon,’ Says TSMC CEO C.C. Wei. Taiwan Semiconductor Just Rose 3% as Goldman Sachs Lifts Its Target to $700",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T14:54:50+00:00",
-      "title": "Intel Climbs 3% Despite Cantor Fitzgerald Cutting Its Price Target to $60 From $90 as Chip Stocks Rally on Trump’s China Talks",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T14:33:37+00:00",
-      "title": "Intel Soars 5% as China Says Trump Agreed to “Cooperate in the Chip Sector”",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T14:08:17+00:00",
-      "title": "A 65-Year-Old Who Bought 1,000 AMD Shares at $139 Just Watched Trump’s Dinner With Xi Send It Up 7%. Here’s How Much His Gain Has Grown",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T13:45:37+00:00",
-      "title": "Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

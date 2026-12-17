@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T18:15:01.250970+00:00",
+  "generated_at": "2026-12-17T00:18:15.861885+00:00",
   "snapshot": {
     "symbol": "IWM",
-    "price": 257.56,
-    "change_pct": 0.38585960946331266
+    "price": 258.54,
+    "change_pct": 0.7678216471138644
   },
   "risk": {
-    "score": 54,
+    "score": 57,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/IWM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-05T10:12:25.880730+00:00",
-      "close": 284.02
-    },
     {
       "timestamp": "2026-11-05T18:04:09.540846+00:00",
       "close": 270.71
@@ -502,9 +498,37 @@
     {
       "timestamp": "2026-12-16T18:15:01.250970+00:00",
       "close": 257.56
+    },
+    {
+      "timestamp": "2026-12-17T00:18:15.861885+00:00",
+      "close": 258.54
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-16T15:41:24+00:00",
+      "title": "Wall Street Analysts Are Bullish, Their Own Investors Disagree",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T13:09:00+00:00",
+      "title": "The U.S. Stock Market Is A Bet On Eternally Extreme Deficits",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T12:50:27+00:00",
+      "title": "Markets On Thin Ice After A Hawkish PPI Print",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-16T10:29:05+00:00",
       "title": "The Credit Markets Speak The Truth",
@@ -540,30 +564,6 @@
     {
       "timestamp": "2026-12-16T09:15:00+00:00",
       "title": "Half Your Retirement Income Is Already Gone",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T08:59:19+00:00",
-      "title": "Sell Cybersecurity Before The Market Does It For You",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T07:10:00+00:00",
-      "title": "A Repeat Could Be In Store For The Global Economy In 2027",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T05:19:06+00:00",
-      "title": "Nvidia Meltdown Cratered The Recovery, But This Is Not The End",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,

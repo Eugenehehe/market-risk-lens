@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T18:15:01.250970+00:00",
+  "generated_at": "2026-12-17T00:18:15.861885+00:00",
   "snapshot": {
     "symbol": "ORCL",
-    "price": 107.81,
-    "change_pct": -0.4708271787296825
+    "price": 112.42,
+    "change_pct": 3.7850812407681067
   },
   "risk": {
-    "score": 54,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ORCL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-05T10:12:25.880730+00:00",
-      "close": 123.73
-    },
     {
       "timestamp": "2026-11-05T18:04:09.540846+00:00",
       "close": 113.52
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-16T18:15:01.250970+00:00",
       "close": 107.81
+    },
+    {
+      "timestamp": "2026-12-17T00:18:15.861885+00:00",
+      "close": 112.42
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-16T15:35:02+00:00",
-      "title": "Did Oracle Just Save the AI Trade?",
+      "timestamp": "2026-12-16T21:37:40+00:00",
+      "title": "The SEC Loosened the Rules for Data Center Bonds. More Debt Is Coming for Oracle and CoreWeave",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T15:21:53+00:00",
-      "title": "Pfizer Stock Falls 4%. Is The 6.4% Dividend Safer Than In 2009?",
+      "timestamp": "2026-12-16T21:05:44+00:00",
+      "title": "Alphabet’s AI Chip Business Could Send GOOGL Stock Back Above $400",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T15:03:00+00:00",
-      "title": "Financial Automation - Capitalize on 15.1% CAGR and a $19.5 Billion Global Market Opportunity by 2032; Track Oracle, IBM, Fiserv, Coupa and Automation Anywhere",
+      "timestamp": "2026-12-16T21:03:00+00:00",
+      "title": "Palo Alto Networks vs. Zscaler: One Cybersecurity Stock Is the Better Buy for 2027",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T15:01:43+00:00",
-      "title": "Checking the pulse of semiconductor ETF performances",
+      "timestamp": "2026-12-16T20:57:47+00:00",
+      "title": "Oracle Is Down 42% This Year Even After a 15% Rebound in the Past Week. What Will It Take to Get ORCL Stock Back to $125?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T14:36:17+00:00",
-      "title": "Cerebras shares jump 8% as Susquehanna sees 38% upside",
+      "timestamp": "2026-12-16T20:17:00+00:00",
+      "title": "Top Stock Reports for GE Aerospace, Oracle & American Express",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T14:15:49+00:00",
-      "title": "Nasdaq Composite Today: What Investors Need to Know Before the Opening Bell",
+      "timestamp": "2026-12-16T20:14:19+00:00",
+      "title": "Cerebras Is the Real Winner of OpenAI’s IPO Plans. Its Backlog Rides on One Buyer",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T14:00:35+00:00",
-      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+      "timestamp": "2026-12-16T20:10:21+00:00",
+      "title": "Microsoft’s Satya Nadella Just Poked a Hole in Wall Street’s Trillion-Dollar AI Spending Spree",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-16T14:00:00+00:00",
-      "title": "CJ Freshway Chooses Rimini Street to Improve SAP ERP Support Efficiency and Accelerate Digital Supply Chain Innovation",
+      "timestamp": "2026-12-16T19:52:43+00:00",
+      "title": "S&P 500 Faces a Shocking Reality as 2026 Gains Shrink to Just 1%",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

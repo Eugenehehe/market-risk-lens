@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T18:15:01.250970+00:00",
+  "generated_at": "2026-12-17T00:18:15.861885+00:00",
   "snapshot": {
     "symbol": "SMH",
-    "price": 424.58,
-    "change_pct": 3.662288197665897
+    "price": 432.29,
+    "change_pct": 5.5447043312661926
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 72,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-05T10:12:25.880730+00:00",
-      "close": 504.27
-    },
     {
       "timestamp": "2026-11-05T18:04:09.540846+00:00",
       "close": 452.16
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-16T18:15:01.250970+00:00",
       "close": 424.58
+    },
+    {
+      "timestamp": "2026-12-17T00:18:15.861885+00:00",
+      "close": 432.29
     }
   ],
   "events": [
@@ -549,22 +549,6 @@
       "timestamp": "2026-12-15T07:20:13+00:00",
       "title": "SanDisk Stock Has Plunged 71% From Its 2026 High — Why JPMorgan Warns NAND Will 'Crack First'",
       "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-14T17:42:48+00:00",
-      "title": "2027 Tech Sector Outlook: This Is The Time To Buy AI",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-14T16:50:00+00:00",
-      "title": "2 Cybersecurity Stocks to Buy and 1 AI Software Stock to Avoid as Chip Stocks Slide",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

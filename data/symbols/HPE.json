@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-16T18:15:01.250970+00:00",
+  "generated_at": "2026-12-17T00:18:15.861885+00:00",
   "snapshot": {
     "symbol": "HPE",
-    "price": 43.64,
-    "change_pct": 2.345215759849917
+    "price": 44.36,
+    "change_pct": 4.03377110694183
   },
   "risk": {
-    "score": 69,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/HPE"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-05T10:12:25.880730+00:00",
-      "close": 50.09
-    },
     {
       "timestamp": "2026-11-05T18:04:09.540846+00:00",
       "close": 44.55
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-16T18:15:01.250970+00:00",
       "close": 43.64
+    },
+    {
+      "timestamp": "2026-12-17T00:18:15.861885+00:00",
+      "close": 44.36
     }
   ],
   "events": [
@@ -524,6 +524,14 @@
     {
       "timestamp": "2026-12-16T14:29:00+00:00",
       "title": "AI-Enhanced High-Performance Computing (HPC) Market Forecast to Grow from $7.86 Billion (2026) to $12.95 Billion by 2030, Profiling NVIDIA, HPE, Dell & 18 Other Key Players",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-16T12:30:06+00:00",
+      "title": "Is Hewlett Packard Enterprise Stock Outperforming the S&P 500?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
@@ -557,14 +565,6 @@
       "timestamp": "2026-12-15T17:02:34+00:00",
       "title": "The AI Selloff Has Gone Too Far: 3 Top Stocks To Buy",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-15T15:23:31+00:00",
-      "title": "6 HPE Executives Just Sold $21.5 Million of Stock",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
