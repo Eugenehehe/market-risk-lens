@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-17T13:05:44.302177+00:00",
+  "generated_at": "2026-12-17T18:22:19.613544+00:00",
   "snapshot": {
     "symbol": "TSM",
-    "price": 333.4,
-    "change_pct": 5.037648467282052
+    "price": 355.2,
+    "change_pct": 6.538692261547685
   },
   "risk": {
     "score": 76,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/TSM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-06T03:38:33.182688+00:00",
-      "close": 353.1
-    },
     {
       "timestamp": "2026-11-06T11:30:03.763266+00:00",
       "close": 353.1
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-17T13:05:44.302177+00:00",
       "close": 333.4
+    },
+    {
+      "timestamp": "2026-12-17T18:22:19.613544+00:00",
+      "close": 355.2
     }
   ],
   "events": [
@@ -525,6 +525,14 @@
       "timestamp": "2026-12-17T10:15:00+00:00",
       "title": "The Chip-Equipment Monopoly That Could Become Europe’s First $1 Trillion Company",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-17T09:08:37+00:00",
+      "title": "Taiwan Semiconductor, Morgan Stanley, Viking And More On CNBC’s ‘Final Trades’",
+      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-17T04:53:55+00:00",
       "title": "AI Seen Driving “75% of 2027 Earnings Growth” at a 40% Discount to Rest of S&P, per Stephanie Aliaga",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T01:49:00+00:00",
-      "title": "Elon Musk Went All In on Nvidia, But Now SpaceX Is Reportedly Developing an AI Chip With Broadcom",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

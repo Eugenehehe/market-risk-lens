@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T13:05:44.302177+00:00",
+  "generated_at": "2026-12-17T18:22:19.613544+00:00",
   "snapshot": {
     "symbol": "FUTU",
-    "price": 87.26,
-    "change_pct": -0.08015573113476782
+    "price": 90.09,
+    "change_pct": 3.243181297272524
   },
   "risk": {
-    "score": 35,
-    "label": "低到中風險：暫無明顯異常"
+    "score": 60,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/FUTU"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-06T03:38:33.182688+00:00",
-      "close": 94.04
-    },
     {
       "timestamp": "2026-11-06T11:30:03.763266+00:00",
       "close": 94.04
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-17T13:05:44.302177+00:00",
       "close": 87.26
+    },
+    {
+      "timestamp": "2026-12-17T18:22:19.613544+00:00",
+      "close": 90.09
     }
   ],
   "events": [],

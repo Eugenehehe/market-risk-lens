@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T13:05:44.302177+00:00",
+  "generated_at": "2026-12-17T18:22:19.613544+00:00",
   "snapshot": {
     "symbol": "QQQ",
-    "price": 638.94,
-    "change_pct": 1.9807511212551754
+    "price": 664.62,
+    "change_pct": 4.019156728331286
   },
   "risk": {
-    "score": 66,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/QQQ"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-06T03:38:33.182688+00:00",
-      "close": 647.05
-    },
     {
       "timestamp": "2026-11-06T11:30:03.763266+00:00",
       "close": 647.05
@@ -502,69 +498,73 @@
     {
       "timestamp": "2026-12-17T13:05:44.302177+00:00",
       "close": 638.94
+    },
+    {
+      "timestamp": "2026-12-17T18:22:19.613544+00:00",
+      "close": 664.62
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-17T07:30:00+00:00",
-      "title": "KGLD: Gold's Selloff Has Tested The Distribution, I'm Turning Cautious",
+      "timestamp": "2026-12-17T11:30:00+00:00",
+      "title": "Macro Insights: Seeking Alpha Analysts Share Their Outlook For 2027",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-17T07:15:00+00:00",
-      "title": "2027 Market Outlook: Nobody Is Coming To Save Wall Street",
+      "timestamp": "2026-12-17T09:57:00+00:00",
+      "title": "S&P 500's 4-Month Slide Sparks a Safety Rush, But Semiconductor ETFs Have a Different Story to Tell",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-17T09:37:42+00:00",
+      "title": "Stock Market Today: Dow Jones, S&P 500, Nasdaq 100 Futures Rise as Trump Expands White House AI Accord — MU, LEN, NKE, XOM in Focus (UPDATED)",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-17T09:32:38+00:00",
+      "title": "Reported Earlier, 'China signals extension of US trade war truce; Donald Trump had said détente would be extended past January 10 deadline ahead of G20 summit' - FT",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-17T09:26:10+00:00",
+      "title": "U.S. Financials 2027 Outlook: Higher Rates, AI Tailwinds, But Risks Are Rising",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-17T06:51:27+00:00",
-      "title": "2027 Market Outlook: Technology Will Lead, But Selectivity Will Be Key",
+      "timestamp": "2026-12-17T09:15:00+00:00",
+      "title": "Covered Call ETFs In 2027: 3 Things To Know",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-17T06:20:00+00:00",
-      "title": "U.S. Flash PMI Signals Abrupt Economic Slowdown As Manufacturing Output Contracts",
+      "timestamp": "2026-12-17T09:06:35+00:00",
+      "title": "Buying AI Stocks The Right Way For 2027",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-17T03:23:00+00:00",
-      "title": "Was Last Week's Flirt With A Market Correction Just A Pause En Route To Bear Market?",
+      "timestamp": "2026-12-17T09:00:00+00:00",
+      "title": "Forget Nvidia: A Better Way To Aggressively Ride A Tech Rebound",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T02:36:00+00:00",
-      "title": "Dividend Investing: The Sweet Spot May Not Be At The Top",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T00:12:00+00:00",
-      "title": "Falling Oil, Metals And Yields After A Fed Hike Suggest Growth Fears, Not Inflation",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T20:37:48+00:00",
-      "title": "Microsoft Was the One Stock Retirees Never Worried About. It Just Fell 23% in Six Weeks",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

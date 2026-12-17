@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-17T13:05:44.302177+00:00",
+  "generated_at": "2026-12-17T18:22:19.613544+00:00",
   "snapshot": {
     "symbol": "AMZN",
-    "price": 250.29,
-    "change_pct": -0.2311954398692584
+    "price": 259.23,
+    "change_pct": 3.5718566462903167
   },
   "risk": {
-    "score": 52,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/AMZN"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-06T03:38:33.182688+00:00",
-      "close": 260.21
-    },
     {
       "timestamp": "2026-11-06T11:30:03.763266+00:00",
       "close": 260.21
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-17T13:05:44.302177+00:00",
       "close": 250.29
+    },
+    {
+      "timestamp": "2026-12-17T18:22:19.613544+00:00",
+      "close": 259.23
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-17T11:30:00+00:00",
-      "title": "/R E P E A T -- TEAMSTERS TO RALLY AT NEW YORK CITY HALL AHEAD OF DELIVERY PROTECTION ACT VOTE",
+      "timestamp": "2026-12-17T17:52:44+00:00",
+      "title": "NYC's Amazon bill could do more harm than good, fmr. Instacart president explains",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-17T11:21:40+00:00",
-      "title": "NVDA Halts China Shipments: How Much Revenue At Risk?",
+      "timestamp": "2026-12-17T17:13:00+00:00",
+      "title": "Senator calls on retailers to keep tariff refunds out of executive pay packages",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-17T11:13:04+00:00",
-      "title": "Amazon (AMZN) Stock May Be A Bargain Despite Fresh AI Chip Spending",
+      "timestamp": "2026-12-17T16:55:01+00:00",
+      "title": "Amazon Is Building Its Own AI Models. Is It Too Late for the Tech Giant to Catch Up?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-17T11:08:19+00:00",
-      "title": "AMZU vs AMZY: 2 Ways to Play Amazon, but Each Hides a Catch",
+      "timestamp": "2026-12-17T16:12:44+00:00",
+      "title": "Susquehanna Sees Cerebras Stock at $150 and Ciena at $350",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-17T10:39:40+00:00",
-      "title": "Update: Market Chatter: Amazon to Be Scrutinized Over Chicago Labor Practices",
+      "timestamp": "2026-12-17T15:47:00+00:00",
+      "title": "PQShield extends early access to PQInsight, due to unprecedented demand for enterprise post-quantum cryptographic resilience",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-17T10:30:00+00:00",
-      "title": "‘I don’t bet on the wrong horse’: Trump sticks to his decision to reinstall billionaire Jensen Huang atop Nvidia",
+      "timestamp": "2026-12-17T15:36:48+00:00",
+      "title": "If the AI Boom Holds, 2028 Capex Gets “Revised to 2 Trillion,” per Sonu Varghese. Nvidia Needs That Case",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-17T09:15:00+00:00",
-      "title": "Amazon Is Battling New York Over a Delivery Law—and Other Cities Are Watching",
+      "timestamp": "2026-12-17T15:30:45+00:00",
+      "title": "Oracle Promises Free Cash Flow of “$30 Billion Plus” in Fiscal 2029. Can It Get There?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-17T08:57:29+00:00",
-      "title": "AMZN, GOOGL, NVDA, MU In Focus: AI Capex Growth To Slow Substantially Next Year, Morningstar Says",
+      "timestamp": "2026-12-17T15:28:00+00:00",
+      "title": "Amazon CEO thinks AI will help AWS clear $1 trillion in annual revenue",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
