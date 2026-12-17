@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-17T18:22:19.613544+00:00",
+  "generated_at": "2026-12-17T22:20:39.242286+00:00",
   "snapshot": {
     "symbol": "SPY",
-    "price": 717.22,
-    "change_pct": 3.026646556058332
+    "price": 719.14,
+    "change_pct": 3.3024491848021365
   },
   "risk": {
-    "score": 75,
+    "score": 76,
     "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SPY"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-06T11:30:03.763266+00:00",
-      "close": 733
-    },
     {
       "timestamp": "2026-11-06T18:20:34.564103+00:00",
       "close": 736.85
@@ -502,9 +498,53 @@
     {
       "timestamp": "2026-12-17T18:22:19.613544+00:00",
       "close": 717.22
+    },
+    {
+      "timestamp": "2026-12-17T22:20:39.242286+00:00",
+      "close": 719.14
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-17T19:29:37+00:00",
+      "title": "S&P 500 Nears A Slide Not Seen Since 1941",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-17T19:27:30+00:00",
+      "title": "SPY Looks Cheaper, But Profits Did The Work",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-17T18:47:37+00:00",
+      "title": "This Overlooked Semiconductor Dividend Stock Turned $1,000 Into Nearly $4,700 in 10 Years",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-17T16:56:29+00:00",
+      "title": "2027 Outlook: Tech Rebound To Power S&P 500 Past 8,500",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-17T16:20:00+00:00",
+      "title": "Buy The 10-Year U.S. Treasury Now, Thank Me Later",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-17T15:16:37+00:00",
       "title": "Retirees Who Thought Three Index Funds Made Them Bulletproof Just Triple-Dipped Into Two Stocks in Free Fall",
@@ -514,56 +554,16 @@
       "sentiment": 0
     },
     {
+      "timestamp": "2026-12-17T15:15:32+00:00",
+      "title": "First AI Campus Completes 2026: Compute, Capital, And Copper",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-17T15:00:58+00:00",
       "title": "2022 Broke the Rule That Bonds Protect You When Stocks Fall. Here’s What Gold Did That Year.",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T14:47:12+00:00",
-      "title": "Jim Cramer Says There’s One Type of Stock He Won’t Recommend While the Fed Is Raising Rates",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T14:40:00+00:00",
-      "title": "Pre-Markets Up Amid Plethora of Economic Data",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T14:26:41+00:00",
-      "title": "Russell 2000 Today: What Small-Cap Investors Need to Know Before the Opening Bell",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T13:52:49+00:00",
-      "title": "RSP And Gold Seldom Fall Hard Together",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T13:52:41+00:00",
-      "title": "The S&P 500 Is on Track for Its Longest Monthly Losing Streak Since 2011",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T13:45:00+00:00",
-      "title": "SPY's Flat 2026 Isn't A Warning. Recession Risk Is",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
