@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T18:34:01.243398+00:00",
+  "generated_at": "2026-12-18T22:24:16.963658+00:00",
   "snapshot": {
     "symbol": "ASML",
-    "price": 1426.56,
-    "change_pct": 2.1744735711216157
+    "price": 1434.43,
+    "change_pct": 2.7381463973642717
   },
   "risk": {
-    "score": 68,
+    "score": 72,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ASML"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-07T15:56:03.507232+00:00",
-      "close": 1424.75
-    },
     {
       "timestamp": "2026-11-07T19:58:50.276230+00:00",
       "close": 1424.75
@@ -502,9 +498,29 @@
     {
       "timestamp": "2026-12-18T18:34:01.243398+00:00",
       "close": 1426.56
+    },
+    {
+      "timestamp": "2026-12-18T22:24:16.963658+00:00",
+      "close": 1434.43
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-18T21:15:25+00:00",
+      "title": "Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T18:20:29+00:00",
+      "title": "Lam Research Is Down 54% From Its June High. Wells Fargo Still Sees $215",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-18T13:36:25+00:00",
       "title": "Wells Fargo’s $2,200 Target Says ASML’s Selloff Went Too Far",
@@ -549,22 +565,6 @@
       "timestamp": "2026-12-17T17:57:20+00:00",
       "title": "ASML Stocks Rise 4.61% as TSMC and Samsung Unveil New Texas Fabs",
       "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T17:15:22+00:00",
-      "title": "Is ASML Holding (NasdaqGS:ASML) Undervalued Or Is Its Premium Already Priced In?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T17:05:02+00:00",
-      "title": "Chip Stocks Add $900 Billion in a Day: Nvidia Alone Just Gained an Entire Intel",
-      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
