@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:35:22.023674+00:00",
+  "generated_at": "2026-12-18T07:10:22.747830+00:00",
   "snapshot": {
     "symbol": "QQQ",
     "price": 667.39,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/QQQ"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-06T23:18:55.643765+00:00",
-      "close": 656.1
-    },
     {
       "timestamp": "2026-11-07T02:56:12.034141+00:00",
       "close": 656.1
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-18T01:35:22.023674+00:00",
       "close": 667.39
+    },
+    {
+      "timestamp": "2026-12-18T07:10:22.747830+00:00",
+      "close": 667.39
     }
   ],
   "events": [
@@ -509,6 +509,14 @@
       "timestamp": "2026-12-18T00:07:50+00:00",
       "title": "CNBC’s Scott Wapner Says the Nasdaq Just Did Something It Hasn’t Done Since 2008",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-17T21:40:00+00:00",
+      "title": "Initial Jobless Claims Down 14K, Lower Than Expected",
+      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-17T15:18:49+00:00",
       "title": "CoreWeave Joined QQQ At $118 In June. The Fund Must Sell It Around $47 On Friday",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T15:17:00+00:00",
-      "title": "2 Semiconductor ETFs to Watch for Outsized Volume in Trading",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

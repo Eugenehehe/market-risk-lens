@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T01:35:22.023674+00:00",
+  "generated_at": "2026-12-18T07:10:22.747830+00:00",
   "snapshot": {
     "symbol": "SPY",
     "price": 719.14,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SPY"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-06T23:18:55.643765+00:00",
-      "close": 735.29
-    },
     {
       "timestamp": "2026-11-07T02:56:12.034141+00:00",
       "close": 735.29
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-18T01:35:22.023674+00:00",
       "close": 719.14
+    },
+    {
+      "timestamp": "2026-12-18T07:10:22.747830+00:00",
+      "close": 719.14
     }
   ],
   "events": [
@@ -538,6 +538,14 @@
       "sentiment": 0
     },
     {
+      "timestamp": "2026-12-17T21:40:00+00:00",
+      "title": "Initial Jobless Claims Down 14K, Lower Than Expected",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-17T21:32:51+00:00",
       "title": "Ex-Cisco CEO John Chambers Sees Up to 40% Odds of a 2027 Recession",
       "source": "Yahoo",
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-17T19:27:30+00:00",
       "title": "SPY Looks Cheaper, But Profits Did The Work",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T18:47:37+00:00",
-      "title": "This Overlooked Semiconductor Dividend Stock Turned $1,000 Into Nearly $4,700 in 10 Years",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
