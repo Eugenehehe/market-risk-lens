@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T13:53:02.867675+00:00",
+  "generated_at": "2026-12-18T18:34:01.243398+00:00",
   "snapshot": {
     "symbol": "TSM",
-    "price": 357.07,
-    "change_pct": 7.099580083983215
+    "price": 357.05,
+    "change_pct": -0.0056011426330937475
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 51,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/TSM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-07T09:44:56.610687+00:00",
-      "close": 375.44
-    },
     {
       "timestamp": "2026-11-07T15:56:03.507232+00:00",
       "close": 375.44
@@ -502,9 +498,61 @@
     {
       "timestamp": "2026-12-18T13:53:02.867675+00:00",
       "close": 357.07
+    },
+    {
+      "timestamp": "2026-12-18T18:34:01.243398+00:00",
+      "close": 357.05
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-18T11:50:01+00:00",
+      "title": "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T11:12:43+00:00",
+      "title": "AMD: A $300 Billion AI Reckoning Is Coming",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T10:10:44+00:00",
+      "title": "Michael Burry Calls Nvidia “a Contrarian Value Play.” He Just Swapped His Last Puts for Calls",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T08:23:07+00:00",
+      "title": "Why Is Broadcom Stock Trading Lower Friday?",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T07:09:43+00:00",
+      "title": "Jim Cramer: Citi Sees Anthropic at “More Than a Trillion Dollars in Annual Sales” by 2031. It’s Cheaper Than Palantir",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T06:29:39+00:00",
+      "title": "Intel's 14A Production Progress 'Intact' for 2028 as Yields Improve, TSMC Has No 'Reason' to Act as Backup for TPU Packaging: Analyst",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-18T06:06:17+00:00",
       "title": "Japan-Taiwan pact sharpens the chip supply-chain contest for South Korea",
@@ -516,54 +564,6 @@
     {
       "timestamp": "2026-12-18T05:54:50+00:00",
       "title": "Chip Stocks Enter Bull Market – CRDO, LSCC, COHR, MRVL Lead Year-End Rebound",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T01:35:08+00:00",
-      "title": "Top 5 Debt Free Stocks to Buy for 2027",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T22:09:24+00:00",
-      "title": "Tech Stocks Gain Footing, Micron Earnings, Howard Lutnick's Senate Hearing",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T20:30:01+00:00",
-      "title": "Prediction: Taiwan Semiconductor's Stock Will Be Worth This Much by 2030",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T19:34:19+00:00",
-      "title": "Taiwan Semi Locks in on Texas County For $22.6 Billion Project",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T18:59:03+00:00",
-      "title": "Lam Research Stocks Climb 5.48% as Texas Mega-Fabs Lift Equipment Outlook",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T18:58:59+00:00",
-      "title": "Applied Materials Stocks Rise 4.73% as U.S. Fab Wave Builds in Texas",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

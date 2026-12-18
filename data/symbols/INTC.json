@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T13:53:02.867675+00:00",
+  "generated_at": "2026-12-18T18:34:01.243398+00:00",
   "snapshot": {
     "symbol": "INTC",
-    "price": 58.59,
-    "change_pct": 9.207828518173343
+    "price": 58.4,
+    "change_pct": -0.3242874210616198
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 53,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/INTC"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-07T09:44:56.610687+00:00",
-      "close": 56.28
-    },
     {
       "timestamp": "2026-11-07T15:56:03.507232+00:00",
       "close": 56.28
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-18T13:53:02.867675+00:00",
       "close": 58.59
+    },
+    {
+      "timestamp": "2026-12-18T18:34:01.243398+00:00",
+      "close": 58.4
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-18T13:35:57+00:00",
-      "title": "S&P 500 Premarket Losers Led by Micron, Sandisk and Coinbase",
-      "source": "ChartMill",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T12:32:04+00:00",
-      "title": "Micron, Nike, crypto-exposed stocks slip premarket; Accenture rises",
+      "timestamp": "2026-12-18T16:54:38+00:00",
+      "title": "A 65-Year-Old Who Bought 1,000 Intel Shares at $36 Has Watched a Six-Month Slide Send It Down 57%. Here’s What’s Left of His $98,000 Gain",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-18T12:18:00+00:00",
-      "title": "Micron, Nike, Sandisk and More Stocks That Explain Today’s Markets",
+      "timestamp": "2026-12-18T16:47:05+00:00",
+      "title": "AMD Could Be Headed for a Different Kind of Rally. Here’s What Investors Should Watch",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-18T11:50:01+00:00",
-      "title": "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
+      "timestamp": "2026-12-18T16:35:17+00:00",
+      "title": "Is Intel Stock Still Telling You The Same Thing?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-18T11:40:02+00:00",
-      "title": "Nvidia vs. Broadcom vs. Micron: Which Is the Best Chip Stock to Buy for 2027?",
+      "timestamp": "2026-12-18T15:56:50+00:00",
+      "title": "Why Did Intel Stock Move?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-18T10:30:00+00:00",
-      "title": "UTM vs Parallels on Apple Silicon (2026): Comparing x86 App Compatibility, Windows Setup and File Sharing by Software Experts",
+      "timestamp": "2026-12-18T15:37:52+00:00",
+      "title": "Most of the Market Is Climbing. Chip Stocks Aren't.",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-18T09:40:58+00:00",
-      "title": "Wells Fargo Just Cut Its Intel Target From $80 to $50",
+      "timestamp": "2026-12-18T15:30:48+00:00",
+      "title": "What Moved AMD Stock?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-18T08:13:55+00:00",
-      "title": "German semiconductor stocks fall after Micron’s post-earnings slump",
+      "timestamp": "2026-12-18T15:30:18+00:00",
+      "title": "BC-Most Active Stocks",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T15:19:00+00:00",
+      "title": "Micron, Sandisk, Nvidia, Palo Alto, Nike, Carnival, and More Stocks That Explain Today’s Market",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

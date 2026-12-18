@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T13:53:02.867675+00:00",
+  "generated_at": "2026-12-18T18:34:01.243398+00:00",
   "snapshot": {
     "symbol": "ASML",
-    "price": 1396.2,
-    "change_pct": 5.0200833421088165
+    "price": 1426.56,
+    "change_pct": 2.1744735711216157
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 68,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ASML"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-07T09:44:56.610687+00:00",
-      "close": 1424.75
-    },
     {
       "timestamp": "2026-11-07T15:56:03.507232+00:00",
       "close": 1424.75
@@ -502,9 +498,29 @@
     {
       "timestamp": "2026-12-18T13:53:02.867675+00:00",
       "close": 1396.2
+    },
+    {
+      "timestamp": "2026-12-18T18:34:01.243398+00:00",
+      "close": 1426.56
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-18T13:36:25+00:00",
+      "title": "Wells Fargo’s $2,200 Target Says ASML’s Selloff Went Too Far",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T12:20:19+00:00",
+      "title": "Wells Fargo Cut Its Applied Materials Target to $380 From $500. It Still Sees 25% Upside",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-18T11:50:01+00:00",
       "title": "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
@@ -546,25 +562,9 @@
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-17T16:56:01+00:00",
-      "title": "ASML Holding N. V’s (ASML) Edge Lithography Monopoly Continues to Drive Growth",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T16:42:37+00:00",
-      "title": "New Supply Deals Run to “2031 and Beyond”, Says Micron’s CEO. Western Digital Is Hearing 2031 Too",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T16:07:44+00:00",
-      "title": "ASML (NasdaqGS:ASML) Stock Could Be 27% Overvalued After China Sales Curbs",
-      "source": "Yahoo",
+      "timestamp": "2026-12-17T17:05:02+00:00",
+      "title": "Chip Stocks Add $900 Billion in a Day: Nvidia Alone Just Gained an Entire Intel",
+      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T13:53:02.867675+00:00",
+  "generated_at": "2026-12-18T18:34:01.243398+00:00",
   "snapshot": {
     "symbol": "IWM",
-    "price": 264.92,
-    "change_pct": 2.4677032567494317
+    "price": 266.95,
+    "change_pct": 0.7662690623584378
   },
   "risk": {
-    "score": 70,
+    "score": 57,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/IWM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-07T09:44:56.610687+00:00",
-      "close": 273.67
-    },
     {
       "timestamp": "2026-11-07T15:56:03.507232+00:00",
       "close": 273.67
@@ -502,9 +498,37 @@
     {
       "timestamp": "2026-12-18T13:53:02.867675+00:00",
       "close": 264.92
+    },
+    {
+      "timestamp": "2026-12-18T18:34:01.243398+00:00",
+      "close": 266.95
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-18T09:30:00+00:00",
+      "title": "S&P 500 Outlook 2027: Macros And Market Multiples Support, But Risks Can't Be Overlooked",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T09:09:12+00:00",
+      "title": "I Am Still Leery Of The Tech Sector",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T08:45:02+00:00",
+      "title": "S&P 500 Sector Outlook 2027: Stay Defensive In Staples And Health Care, Sell Energy",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-18T07:34:43+00:00",
       "title": "2027 S&P 500 Outlook: It's 2018/2019 Déjà Vu All Over Again",
@@ -540,30 +564,6 @@
     {
       "timestamp": "2026-12-17T21:40:00+00:00",
       "title": "Initial Jobless Claims Down 14K, Lower Than Expected",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T16:56:29+00:00",
-      "title": "2027 Outlook: Tech Rebound To Power S&P 500 Past 8,500",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T16:20:00+00:00",
-      "title": "Buy The 10-Year U.S. Treasury Now, Thank Me Later",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T15:15:32+00:00",
-      "title": "First AI Campus Completes 2026: Compute, Capital, And Copper",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T13:53:02.867675+00:00",
+  "generated_at": "2026-12-18T18:34:01.243398+00:00",
   "snapshot": {
     "symbol": "HPE",
-    "price": 47.15,
-    "change_pct": 6.289449954914339
+    "price": 48.18,
+    "change_pct": 2.1845174973488923
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 68,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/HPE"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-07T09:44:56.610687+00:00",
-      "close": 44.77
-    },
     {
       "timestamp": "2026-11-07T15:56:03.507232+00:00",
       "close": 44.77
@@ -502,9 +498,29 @@
     {
       "timestamp": "2026-12-18T13:53:02.867675+00:00",
       "close": 47.15
+    },
+    {
+      "timestamp": "2026-12-18T18:34:01.243398+00:00",
+      "close": 48.18
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-18T15:01:08+00:00",
+      "title": "Is Cisco Stock A Buy Today At This Price?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-17T16:43:13+00:00",
+      "title": "Sharp, Panasonic to Sell LCD TV Plants in Mexico -DigiTimes",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-17T15:31:25+00:00",
       "title": "Super Micro Soars 7%, Dell Up 7% as Anthropic Eyes $17 Billion for Nvidia Chips",
@@ -548,22 +564,6 @@
     {
       "timestamp": "2026-12-16T15:08:48+00:00",
       "title": "Super Micro Soars 7%, Dell Up 5% as Jabil Sees AI Revenue “Up an Impressive 92%”",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T14:29:00+00:00",
-      "title": "AI-Enhanced High-Performance Computing (HPC) Market Forecast to Grow from $7.86 Billion (2026) to $12.95 Billion by 2030, Profiling NVIDIA, HPE, Dell & 18 Other Key Players",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T12:30:06+00:00",
-      "title": "Is Hewlett Packard Enterprise Stock Outperforming the S&P 500?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

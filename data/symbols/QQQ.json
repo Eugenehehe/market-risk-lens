@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T13:53:02.867675+00:00",
+  "generated_at": "2026-12-18T18:34:01.243398+00:00",
   "snapshot": {
     "symbol": "QQQ",
-    "price": 667.39,
-    "change_pct": 4.4526872632797865
+    "price": 676,
+    "change_pct": 1.2901002412382567
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 61,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/QQQ"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-07T09:44:56.610687+00:00",
-      "close": 656.1
-    },
     {
       "timestamp": "2026-11-07T15:56:03.507232+00:00",
       "close": 656.1
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-18T13:53:02.867675+00:00",
       "close": 667.39
+    },
+    {
+      "timestamp": "2026-12-18T18:34:01.243398+00:00",
+      "close": 676
     }
   ],
   "events": [
@@ -538,33 +538,33 @@
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-18T07:34:43+00:00",
-      "title": "2027 S&P 500 Outlook: It's 2018/2019 Déjà Vu All Over Again",
+      "timestamp": "2026-12-18T10:35:43+00:00",
+      "title": "Berkshire Hathaway Vs. The S&P 500: Five Years Later",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-18T07:00:00+00:00",
-      "title": "Think Emerging Markets Is Just Asia? Think Again",
+      "timestamp": "2026-12-18T09:40:00+00:00",
+      "title": "Invesco QQQ Monthly Review",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-18T06:19:15+00:00",
-      "title": "TQQQ: 3x The Nasdaq, Minus A Lot",
+      "timestamp": "2026-12-18T09:30:00+00:00",
+      "title": "S&P 500 Outlook 2027: Macros And Market Multiples Support, But Risks Can't Be Overlooked",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-18T06:00:00+00:00",
-      "title": "Balchunas Likens Bitcoin ETF Slump to QQQ in 2002 as Fed Rattles Stocks",
-      "source": "Yahoo",
+      "timestamp": "2026-12-18T09:25:00+00:00",
+      "title": "Stock Market Today: Dow, S&P 500, Nasdaq 100 Futures Mixed After Howard Lutnick Faces Scrutiny at Nvidia Hearing — MU, SKE, NVO in Focus (UPDATED)",
+      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T13:53:02.867675+00:00",
+  "generated_at": "2026-12-18T18:34:01.243398+00:00",
   "snapshot": {
     "symbol": "SPY",
-    "price": 719.14,
-    "change_pct": 3.3024491848021365
+    "price": 726.37,
+    "change_pct": 1.0053675223183234
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 59,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SPY"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-07T09:44:56.610687+00:00",
-      "close": 735.29
-    },
     {
       "timestamp": "2026-11-07T15:56:03.507232+00:00",
       "close": 735.29
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-18T13:53:02.867675+00:00",
       "close": 719.14
+    },
+    {
+      "timestamp": "2026-12-18T18:34:01.243398+00:00",
+      "close": 726.37
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-18T12:07:07+00:00",
-      "title": "The S&P 500 Is 2% Away From Snapping Its Monthly Losing Streak",
+      "timestamp": "2026-12-18T17:43:09+00:00",
+      "title": "The Fed’s Hammack Sees “a Few More” Rate Hikes in 2027",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-18T12:00:25+00:00",
-      "title": "$100,000 In IBIT Became About $98,000; Gold Beat It",
+      "timestamp": "2026-12-18T16:34:00+00:00",
+      "title": "Defined Outcome ETF (TAPR) Hits New 52-Week High",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-18T07:34:43+00:00",
-      "title": "2027 S&P 500 Outlook: It's 2018/2019 Déjà Vu All Over Again",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T07:00:00+00:00",
-      "title": "Think Emerging Markets Is Just Asia? Think Again",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T02:50:00+00:00",
-      "title": "Developed Economy Growth Slowdown Deepens In December",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T02:35:00+00:00",
-      "title": "Global Economic Outlook: December 2026",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T00:29:22+00:00",
-      "title": "Nasdaq Futures Ease After Micron Earnings Fail To Impress Following Strong AI Bounce — NVDA, MU, MRNA, GOOG In Focus",
+      "timestamp": "2026-12-18T15:50:19+00:00",
+      "title": "There's a 750% Reason You Should Check Which S&P 500 ETF You're Invested In",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-17T22:33:07+00:00",
-      "title": "The Dow’s ETF Pays Monthly. Its Checks Range From $0.11 to $1.41 a Share, and That Matters for Retirees",
+      "timestamp": "2026-12-18T15:09:52+00:00",
+      "title": "S&P 500 Today: What Investors Need to Know at the Stock Market’s Open",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T15:08:07+00:00",
+      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T14:25:00+00:00",
+      "title": "Glancing Back at a Busy Week of Market Data",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T14:12:38+00:00",
+      "title": "Exchange-Traded Funds Lower, Equity Futures Mixed Pre-Bell Friday as Chip Stocks Retreat",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T13:38:46+00:00",
+      "title": "Recession Followed 5 Times: S&P 500 After Global Hikes",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T13:53:02.867675+00:00",
+  "generated_at": "2026-12-18T18:34:01.243398+00:00",
   "snapshot": {
     "symbol": "SOXX",
-    "price": 148.78,
-    "change_pct": 8.725518854136215
+    "price": 148.44,
+    "change_pct": -0.22852533942734343
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 52,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-07T09:44:56.610687+00:00",
-      "close": 136.53
-    },
     {
       "timestamp": "2026-11-07T15:56:03.507232+00:00",
       "close": 136.53
@@ -502,13 +498,57 @@
     {
       "timestamp": "2026-12-18T13:53:02.867675+00:00",
       "close": 148.78
+    },
+    {
+      "timestamp": "2026-12-18T18:34:01.243398+00:00",
+      "close": 148.44
     }
   ],
   "events": [
     {
+      "timestamp": "2026-12-18T09:00:00+00:00",
+      "title": "Chart Of The Day: For Semis, It's A Start",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T02:59:11+00:00",
+      "title": "Dow Jumps Over 1,000 Points, Nasdaq Jumps 4%; Investor Sentiment Improves, But Greed Index Remains In ‘Fear’ Zone",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-17T21:20:00+00:00",
       "title": "Tech's Historic Round Trip",
       "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-17T17:10:46+00:00",
+      "title": "EXCLUSIVE: AI Stocks Face a New Threat as Debt Exposes Infrastructure Risks, Direxion Strategist Warns. ETFs in Focus",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-17T17:05:02+00:00",
+      "title": "Chip Stocks Add $900 Billion in a Day: Nvidia Alone Just Gained an Entire Intel",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-17T14:10:58+00:00",
+      "title": "Nvidia Jumps 10% on Trump's China Chip Comments, S&P 500 Rallies 2.9%: Stock Market Today",
+      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -525,46 +565,6 @@
       "timestamp": "2026-12-17T11:00:00+00:00",
       "title": "Equity Market Outlook Q1 2027",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T10:02:01+00:00",
-      "title": "AMD Stock Is Gaining Thursday: What's Going On?",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T09:57:00+00:00",
-      "title": "S&P 500's 4-Month Slide Sparks a Safety Rush, But Semiconductor ETFs Have a Different Story to Tell",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T07:09:46+00:00",
-      "title": "What's Going On With Marvell Technology Stock Thursday?",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T02:45:20+00:00",
-      "title": "Micron (MU) Stock Trending Higher Overnight Ahead of Q1 Earnings",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T23:18:02+00:00",
-      "title": "Lisa Su Files for $16.3 Million Stock Sale as AMD Extends 9% Rally Overnight: What You Should Know",
-      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T13:53:02.867675+00:00",
+  "generated_at": "2026-12-18T18:34:01.243398+00:00",
   "snapshot": {
     "symbol": "DELL",
-    "price": 349.76,
-    "change_pct": 8.385497365974581
+    "price": 354.25,
+    "change_pct": 1.2837374199450968
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 61,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/DELL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-07T09:44:56.610687+00:00",
-      "close": 328.53
-    },
     {
       "timestamp": "2026-11-07T15:56:03.507232+00:00",
       "close": 328.53
@@ -502,9 +498,45 @@
     {
       "timestamp": "2026-12-18T13:53:02.867675+00:00",
       "close": 349.76
+    },
+    {
+      "timestamp": "2026-12-18T18:34:01.243398+00:00",
+      "close": 354.25
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-18T16:58:36+00:00",
+      "title": "Credo Falls 5%, Applied Optoelectronics Down 6% as Micron’s $68 Billion Outlook Cools AI Chip Rally",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T15:28:27+00:00",
+      "title": "Can Super Micro Computer Stock Hit $38?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T14:57:25+00:00",
+      "title": "SK Hynix Sinks 6% as Micron CEO Cites “Factors Impacting Our Demand Outlook”",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T13:36:27+00:00",
+      "title": "Wells Fargo Just Cut Its Sandisk Target From $163 to $100",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-18T13:35:57+00:00",
       "title": "S&P 500 Premarket Losers Led by Micron, Sandisk and Coinbase",
@@ -514,56 +546,24 @@
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-18T11:50:01+00:00",
-      "title": "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
+      "timestamp": "2026-12-18T13:08:24+00:00",
+      "title": "Micron Warning Sends Dell and Super Micro Stocks Tumbling",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-18T02:44:04+00:00",
-      "title": "Micron ‘Needed A Much Bigger Number, Buyback’, Jim Cramer Says As MU Stock Slides After Q1 Report And Drags NVDA, SNDK, DELL",
+      "timestamp": "2026-12-18T12:36:00+00:00",
+      "title": "Micron vs. Dell: Big Tech’s $700B Capex Bill Just Picked a Clear 181% Winner",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-17T22:13:07+00:00",
-      "title": "Dell Technologies (DELL) Senate Testimony Exposed AI Server Export Channels And Looming Indictments",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T22:05:38+00:00",
-      "title": "S&P 500 After-Hours Losers: Micron, SanDisk and Dell Decline",
-      "source": "ChartMill",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T21:47:00+00:00",
-      "title": "Tech Stocks Rebound: Here Are 5 Top-Ranked Names to Watch",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T21:10:32+00:00",
-      "title": "The Call Dell Technologies (DELL) Bulls Got Right Before A 155% Rally",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-17T19:16:54+00:00",
-      "title": "Applied Materials Soars 6%, Lam Research Up 7% as Chip Rally Extends on Easing China Trade Fears",
+      "timestamp": "2026-12-18T12:11:09+00:00",
+      "title": "Dell vs. Bloom Energy: A 159% AI Server Surge vs. 121% Power Gains—The Real Bottleneck Pick",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
