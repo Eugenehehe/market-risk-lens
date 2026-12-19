@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T20:26:37.596011+00:00",
+  "generated_at": "2026-12-19T23:19:41.081047+00:00",
   "snapshot": {
     "symbol": "GOOGL",
     "price": 282.49,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/GOOGL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-08T16:14:43.179377+00:00",
-      "close": 284.78
-    },
     {
       "timestamp": "2026-11-08T20:33:52.077243+00:00",
       "close": 284.78
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-19T20:26:37.596011+00:00",
       "close": 282.49
+    },
+    {
+      "timestamp": "2026-12-19T23:19:41.081047+00:00",
+      "close": 282.49
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-19T20:07:25+00:00",
+      "title": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-19T17:35:01+00:00",
       "title": "Berkshire Hathaway Owns $700 Million of SpaceX -- but It's Not What You Think",
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-19T13:06:39+00:00",
       "title": "Alphabet and Anthropic Could Face “a Strict Liability Standard” for AI Cyberattacks Under a Senate Bill",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-19T13:06:37+00:00",
-      "title": "Meta’s 2027 Plan Is to Train a Model “in the Same Class as Today’s Leaders.” Meta’s Capex Isn’t Done",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
