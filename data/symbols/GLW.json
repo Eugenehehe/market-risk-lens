@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-18T22:24:16.963658+00:00",
+  "generated_at": "2026-12-19T01:29:24.387634+00:00",
   "snapshot": {
     "symbol": "GLW",
     "price": 111.62,
     "change_pct": -0.33038664166442633
   },
   "risk": {
-    "score": 53,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 49,
+    "label": "低到中風險：暫無明顯異常"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/GLW"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-07T19:58:50.276230+00:00",
-      "close": 106.13
-    },
     {
       "timestamp": "2026-11-07T23:34:50.907262+00:00",
       "close": 106.13
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-18T22:24:16.963658+00:00",
       "close": 111.62
+    },
+    {
+      "timestamp": "2026-12-19T01:29:24.387634+00:00",
+      "close": 111.62
     }
   ],
   "events": [
@@ -548,22 +548,6 @@
     {
       "timestamp": "2026-12-17T13:40:28+00:00",
       "title": "Micron's 2005 Apple Deal Preceded An 87% Fall",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T23:03:02+00:00",
-      "title": "Is Corning Stock a Buy After Giving Back Nearly All of Its 2026 Rally?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T22:08:46+00:00",
-      "title": "Corning Stock Has The Bull Case Changed After Fiber Demand Surged",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

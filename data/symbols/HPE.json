@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-18T22:24:16.963658+00:00",
+  "generated_at": "2026-12-19T01:29:24.387634+00:00",
   "snapshot": {
     "symbol": "HPE",
     "price": 48.32,
     "change_pct": 2.481442205726414
   },
   "risk": {
-    "score": 70,
+    "score": 64,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/HPE"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-07T19:58:50.276230+00:00",
-      "close": 44.77
-    },
     {
       "timestamp": "2026-11-07T23:34:50.907262+00:00",
       "close": 44.77
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-18T22:24:16.963658+00:00",
       "close": 48.32
+    },
+    {
+      "timestamp": "2026-12-19T01:29:24.387634+00:00",
+      "close": 48.32
     }
   ],
   "events": [
@@ -540,30 +540,6 @@
     {
       "timestamp": "2026-12-17T12:17:08+00:00",
       "title": "Prediction: SMCI Could Be a Major Beneficiary of the Next AI Spending Wave",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T16:22:15+00:00",
-      "title": "HP shares are trading lower after a CNBC correspondent posted on social media that an earlier report that Nvidia was interested in acquiring a PC maker was false.",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T16:00:00+00:00",
-      "title": "I-NET Corp. Adopts HPE Morpheus Software to Build Next-Generation Cloud Services and Virtualization Platform",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-16T15:08:48+00:00",
-      "title": "Super Micro Soars 7%, Dell Up 5% as Jabil Sees AI Revenue “Up an Impressive 92%”",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

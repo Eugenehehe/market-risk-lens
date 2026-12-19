@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:24:16.963658+00:00",
+  "generated_at": "2026-12-19T01:29:24.387634+00:00",
   "snapshot": {
     "symbol": "SPY",
     "price": 727.39,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SPY"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-07T19:58:50.276230+00:00",
-      "close": 735.29
-    },
     {
       "timestamp": "2026-11-07T23:34:50.907262+00:00",
       "close": 735.29
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-18T22:24:16.963658+00:00",
       "close": 727.39
+    },
+    {
+      "timestamp": "2026-12-19T01:29:24.387634+00:00",
+      "close": 727.39
     }
   ],
   "events": [
@@ -509,6 +509,14 @@
       "timestamp": "2026-12-18T21:32:16+00:00",
       "title": "$140 Billion of Stock Buying Could Be Coming Before Year-End, JPMorgan Says",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T19:55:00+00:00",
+      "title": "Margin Debt Down 6.1% In November",
+      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -525,6 +533,14 @@
       "timestamp": "2026-12-18T18:31:51+00:00",
       "title": "QQQ Beat SPY In Five Years Despite 35% Fall",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-18T17:49:20+00:00",
+      "title": "I'm Betting Big On A Major Market Rotation: 2027 S&P 500 Sector Outlook",
+      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -548,22 +564,6 @@
     {
       "timestamp": "2026-12-18T15:50:19+00:00",
       "title": "There's a 750% Reason You Should Check Which S&P 500 ETF You're Invested In",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T15:09:52+00:00",
-      "title": "S&P 500 Today: What Investors Need to Know at the Stock Market’s Open",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T15:08:07+00:00",
-      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
