@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:53:53.354920+00:00",
+  "generated_at": "2026-12-19T17:26:37.485265+00:00",
   "snapshot": {
     "symbol": "AMD",
     "price": 512.84,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/AMD"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-08T09:29:50.968336+00:00",
-      "close": 449.04
-    },
     {
       "timestamp": "2026-11-08T16:14:43.179377+00:00",
       "close": 449.04
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-19T12:53:53.354920+00:00",
       "close": 512.84
+    },
+    {
+      "timestamp": "2026-12-19T17:26:37.485265+00:00",
+      "close": 512.84
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-19T12:50:02+00:00",
+      "title": "Breakfast News: Two Fools Duel Over AMD",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-19T11:29:33+00:00",
       "title": "Taiwan to investigate U.S.-blacklisted firms over alleged AI chip smuggling",
@@ -514,9 +522,25 @@
       "sentiment": 0
     },
     {
+      "timestamp": "2026-12-19T11:06:59+00:00",
+      "title": "Opinion: “The Entire Market Right Now Is the AI Trade.” Index Fund Holders Own Nvidia’s Risk Either Way",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-19T09:59:35+00:00",
       "title": "OpenAI’s IPO Plans Are Good News for AMD. Here’s the Number That Matters",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-19T09:00:06+00:00",
+      "title": "Benzinga Bulls and Bears: Micron, Nike, Iridium",
+      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -540,30 +564,6 @@
     {
       "timestamp": "2026-12-18T21:15:25+00:00",
       "title": "Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T20:05:17+00:00",
-      "title": "“22% of Communist Chinese Compute Is Our Chips,” Says Sen. Ricketts. Nvidia’s Export Fight Just Got Harder",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T19:28:07+00:00",
-      "title": "GOP Lawmakers Thinking About Lutnick Replacement, Says Allen",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T18:38:32+00:00",
-      "title": "Wall Street isn't buying Micron's earnings, Anthropic setting pace for AI model revenues",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

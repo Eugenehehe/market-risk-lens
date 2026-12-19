@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:53:53.354920+00:00",
+  "generated_at": "2026-12-19T17:26:37.485265+00:00",
   "snapshot": {
     "symbol": "MRVL",
     "price": 175.2,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/MRVL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-08T09:29:50.968336+00:00",
-      "close": 141.2
-    },
     {
       "timestamp": "2026-11-08T16:14:43.179377+00:00",
       "close": 141.2
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-19T12:53:53.354920+00:00",
       "close": 175.2
+    },
+    {
+      "timestamp": "2026-12-19T17:26:37.485265+00:00",
+      "close": 175.2
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-19T08:57:46+00:00",
+      "title": "Lumentum Soars 20% in a Week, Marvell Up 18%, as China Says Trump Is “Willing to Export More Chips”",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-18T23:24:08+00:00",
       "title": "Micron vs. Marvell: One AI Stock Is for Buying the Dip, One Is for Holding Fire, Says Top Analyst",
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-18T17:59:00+00:00",
       "title": "Micron, Sandisk, Nvidia, CrowdStrike, Tesla, and More Stocks That Explain Today’s Market",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T16:17:25+00:00",
-      "title": "This Little-Known AI Chip Company Could Be Sitting on a Gold Mine",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

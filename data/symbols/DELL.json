@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:53:53.354920+00:00",
+  "generated_at": "2026-12-19T17:26:37.485265+00:00",
   "snapshot": {
     "symbol": "DELL",
     "price": 354.25,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/DELL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-08T09:29:50.968336+00:00",
-      "close": 328.53
-    },
     {
       "timestamp": "2026-11-08T16:14:43.179377+00:00",
       "close": 328.53
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-19T12:53:53.354920+00:00",
       "close": 354.25
+    },
+    {
+      "timestamp": "2026-12-19T17:26:37.485265+00:00",
+      "close": 354.25
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-19T15:37:00+00:00",
+      "title": "Elon Musk’s SpaceX stock giveaway just hit a new twist",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-19T00:25:47+00:00",
       "title": "Does AI Server Demand Change The Bull Case For Dell (DELL)?",
@@ -557,14 +565,6 @@
       "timestamp": "2026-12-18T13:35:57+00:00",
       "title": "S&P 500 Premarket Losers Led by Micron, Sandisk and Coinbase",
       "source": "ChartMill",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T13:08:24+00:00",
-      "title": "Micron Warning Sends Dell and Super Micro Stocks Tumbling",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
