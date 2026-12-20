@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T18:18:28.785521+00:00",
+  "generated_at": "2026-12-20T21:46:48.168403+00:00",
   "snapshot": {
     "symbol": "ASML",
     "price": 1434.43,
     "change_pct": 2.7381463973642717
   },
   "risk": {
-    "score": 72,
+    "score": 56,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ASML"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-10T07:10:03.203227+00:00",
-      "close": 1513.25
-    },
     {
       "timestamp": "2026-11-10T15:35:33.040739+00:00",
       "close": 1529.3
@@ -502,74 +498,13 @@
     {
       "timestamp": "2026-12-20T18:18:28.785521+00:00",
       "close": 1434.43
+    },
+    {
+      "timestamp": "2026-12-20T21:46:48.168403+00:00",
+      "close": 1434.43
     }
   ],
-  "events": [
-    {
-      "timestamp": "2026-12-20T08:07:39+00:00",
-      "title": "Micron Is “Trying to Keep It Scarce,” per Andrew Ross Sorkin. Its $25 Billion Plant Says Otherwise. Who’s Right?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-19T10:40:18+00:00",
-      "title": "Micron Is Paying in Advance “to Secure EUV Capacity” Through the End of the Decade. That’s Great News for ASML",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T22:20:42+00:00",
-      "title": "Samsung Will Spend Up to $133 Billion on US Chip Plants. That’s Great News for Applied Materials and Lam Research",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T21:15:25+00:00",
-      "title": "Wells Fargo Names 8 Semiconductor “Top Picks” for 2027, Expects 42% Industry Growth",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T18:20:29+00:00",
-      "title": "Lam Research Is Down 54% From Its June High. Wells Fargo Still Sees $215",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T13:36:25+00:00",
-      "title": "Wells Fargo’s $2,200 Target Says ASML’s Selloff Went Too Far",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T12:20:19+00:00",
-      "title": "Wells Fargo Cut Its Applied Materials Target to $380 From $500. It Still Sees 25% Upside",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T11:50:01+00:00",
-      "title": "ASML Holding vs. Dell Technologies: Which AI-Driven Company Is Seeing Stronger Revenue Trends?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    }
-  ],
+  "events": [],
   "cross_market": [],
   "probability_distribution": {
     "p10": null,

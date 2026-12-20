@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T18:18:28.785521+00:00",
+  "generated_at": "2026-12-20T21:46:48.168403+00:00",
   "snapshot": {
     "symbol": "TSLA",
     "price": 393.33,
     "change_pct": 4.600696752918654
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 60,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/TSLA"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-10T07:10:03.203227+00:00",
-      "close": 378.05
-    },
     {
       "timestamp": "2026-11-10T15:35:33.040739+00:00",
       "close": 377.49
@@ -502,74 +498,13 @@
     {
       "timestamp": "2026-12-20T18:18:28.785521+00:00",
       "close": 393.33
+    },
+    {
+      "timestamp": "2026-12-20T21:46:48.168403+00:00",
+      "close": 393.33
     }
   ],
-  "events": [
-    {
-      "timestamp": "2026-12-20T17:28:27+00:00",
-      "title": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T16:43:01+00:00",
-      "title": "Forget Robotaxis: Rivian's AI Ambitions Are Much Bigger Than You Think",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T15:08:41+00:00",
-      "title": "Why Sunrun (RUN) Fell 58% Even As Profit Rose",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T14:52:39+00:00",
-      "title": "Tesla Stock Jumped 13% in a Week. At 432 Times Earnings, Time to Take Profits?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T14:38:02+00:00",
-      "title": "\"Moats Are Lame\"? Musk's $1.8 Trillion SpaceX IPO Puts Warren Buffett's Favorite Idea to the Test.",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T13:51:42+00:00",
-      "title": "Tesla Just Gained 13% in a Week on Self-Driving Wins in Europe and South America: Take Profits, or Buy More?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T12:47:35+00:00",
-      "title": "Dow Jones Futures Due After Market's Best 3 Days Since April 2025; CrowdStrike, Tesla, SpaceX Among 17 Buys",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T10:50:30+00:00",
-      "title": "SpaceX-Tesla Merger Has a “Strong Likelihood” of Returning in 2027, per Gary Black. SpaceX Holders Would Foot the Bill",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    }
-  ],
+  "events": [],
   "cross_market": [],
   "probability_distribution": {
     "p10": null,

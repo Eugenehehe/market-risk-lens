@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T18:18:28.785521+00:00",
+  "generated_at": "2026-12-20T21:46:48.168403+00:00",
   "snapshot": {
     "symbol": "MSFT",
     "price": 452.15,
     "change_pct": 2.948542805100174
   },
   "risk": {
-    "score": 74,
+    "score": 58,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/MSFT"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-10T07:10:03.203227+00:00",
-      "close": 545.18
-    },
     {
       "timestamp": "2026-11-10T15:35:33.040739+00:00",
       "close": 543.61
@@ -502,74 +498,13 @@
     {
       "timestamp": "2026-12-20T18:18:28.785521+00:00",
       "close": 452.15
+    },
+    {
+      "timestamp": "2026-12-20T21:46:48.168403+00:00",
+      "close": 452.15
     }
   ],
-  "events": [
-    {
-      "timestamp": "2026-12-20T17:35:02+00:00",
-      "title": "Constellation at $242 or Vistra at $129: Which Power Stock Could Turn $1,000 Into More Money by 2036?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T17:13:12+00:00",
-      "title": "Cloudflare CFO Says Its Network Will Have Post-Quantum Encryption by March 2027. AI Is Accelerating the Race Against the Clock.",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T17:03:01+00:00",
-      "title": "A 63-Year-Old Will Put $400,000 Into Goldman’s Nasdaq-100 Premium Income ETF. Here’s Her Monthly Check at Its Latest Payout",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T15:06:26+00:00",
-      "title": "63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T14:20:02+00:00",
-      "title": "Prediction: This Will Be the Largest Cloud Computing Company in the World by the End of 2027",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T14:00:00+00:00",
-      "title": "A 160-year-old paradox behind the AI boom may be breaking: Chart of the Day",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T13:53:12+00:00",
-      "title": "Bill Ackman Calls Stocks “Stupid Cheap” Yet Passed on Nvidia. So Are Its Margins Safe?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T13:37:23+00:00",
-      "title": "The Street Has Lowballed AI Capex by “50% a Year,” per Goldman’s Tony Pasquarello. That’s Great News for Nvidia",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    }
-  ],
+  "events": [],
   "cross_market": [],
   "probability_distribution": {
     "p10": null,

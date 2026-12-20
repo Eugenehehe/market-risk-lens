@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T18:18:28.785521+00:00",
+  "generated_at": "2026-12-20T21:46:48.168403+00:00",
   "snapshot": {
     "symbol": "AMZN",
     "price": 264.38,
     "change_pct": 1.908029140808698
   },
   "risk": {
-    "score": 66,
+    "score": 50,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/AMZN"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-10T07:10:03.203227+00:00",
-      "close": 266.93
-    },
     {
       "timestamp": "2026-11-10T15:35:33.040739+00:00",
       "close": 272.09
@@ -502,74 +498,13 @@
     {
       "timestamp": "2026-12-20T18:18:28.785521+00:00",
       "close": 264.38
+    },
+    {
+      "timestamp": "2026-12-20T21:46:48.168403+00:00",
+      "close": 264.38
     }
   ],
-  "events": [
-    {
-      "timestamp": "2026-12-20T17:35:02+00:00",
-      "title": "Constellation at $242 or Vistra at $129: Which Power Stock Could Turn $1,000 Into More Money by 2036?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T15:38:30+00:00",
-      "title": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T15:23:03+00:00",
-      "title": "JPMorgan Sees $19 Billion of Index Buying as Anthropic Stock Joins the Nasdaq-100 Monday",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T15:06:26+00:00",
-      "title": "63% of Businesses Expect Anthropic to Take the Biggest Share of New AI Spend. That’s Great News for Amazon",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T14:20:02+00:00",
-      "title": "Prediction: This Will Be the Largest Cloud Computing Company in the World by the End of 2027",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T14:00:00+00:00",
-      "title": "A 160-year-old paradox behind the AI boom may be breaking: Chart of the Day",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T13:37:23+00:00",
-      "title": "The Street Has Lowballed AI Capex by “50% a Year,” per Goldman’s Tony Pasquarello. That’s Great News for Nvidia",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T12:47:32+00:00",
-      "title": "Amazon Plans to Back 12 Small Nuclear Reactors at a Vistra Plant",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    }
-  ],
+  "events": [],
   "cross_market": [],
   "probability_distribution": {
     "p10": null,

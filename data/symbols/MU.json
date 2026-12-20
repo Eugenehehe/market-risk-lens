@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-20T18:18:28.785521+00:00",
+  "generated_at": "2026-12-20T21:46:48.168403+00:00",
   "snapshot": {
     "symbol": "MU",
     "price": 806.37,
     "change_pct": -6.215326641932517
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 60,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/MU"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-10T07:10:03.203227+00:00",
-      "close": 733.15
-    },
     {
       "timestamp": "2026-11-10T15:35:33.040739+00:00",
       "close": 727.52
@@ -502,74 +498,13 @@
     {
       "timestamp": "2026-12-20T18:18:28.785521+00:00",
       "close": 806.37
+    },
+    {
+      "timestamp": "2026-12-20T21:46:48.168403+00:00",
+      "close": 806.37
     }
   ],
-  "events": [
-    {
-      "timestamp": "2026-12-20T16:57:25+00:00",
-      "title": "Micron Stock Is Down 34% From Its Record. Time to Buy the Dip?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T16:51:15+00:00",
-      "title": "“80% of Our Volume” for Fiscal 2027 Is Already Committed, Says Micron’s CEO. Bears Are Fighting Over the Last 20%",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T16:51:04+00:00",
-      "title": "HBM in Data Centers Is “So Constrained” AI Designers Are Working Around It. Micron’s Scarcity Cuts Both Ways",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T16:26:01+00:00",
-      "title": "Micron Investors Don't Need To Fear the Memory Cycle. Here's Why.",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T16:20:29+00:00",
-      "title": "Opinion: “Smart CEOs Guide Low.” Micron’s Record $68 Billion Outlook Probably Leaves Room to Beat",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T16:07:00+00:00",
-      "title": "5-star analyst resets SanDisk stock price target with blunt warning",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T15:08:29+00:00",
-      "title": "3 AI Infrastructure Stocks With Data Center Demand in Focus",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T15:06:21+00:00",
-      "title": "“$16.5 Billion in Customer Guarantees” Back Sandisk’s $88.9 Billion of Floor-Price Contracts. Micron’s NAND Warning Hits Softer Here",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    }
-  ],
+  "events": [],
   "cross_market": [],
   "probability_distribution": {
     "p10": null,
