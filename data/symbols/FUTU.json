@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-20T02:00:54.911418+00:00",
+  "generated_at": "2026-12-20T07:55:19.132177+00:00",
   "snapshot": {
     "symbol": "FUTU",
     "price": 89.92,
     "change_pct": 0.12248079278476265
   },
   "risk": {
-    "score": 35,
+    "score": 37,
     "label": "低到中風險：暫無明顯異常"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/FUTU"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-09T05:58:43.596965+00:00",
-      "close": 98.06
-    },
     {
       "timestamp": "2026-11-09T15:58:27.129536+00:00",
       "close": 100.04
@@ -502,9 +498,22 @@
     {
       "timestamp": "2026-12-20T02:00:54.911418+00:00",
       "close": 89.92
+    },
+    {
+      "timestamp": "2026-12-20T07:55:19.132177+00:00",
+      "close": 89.92
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "timestamp": "2026-12-19T18:09:54+00:00",
+      "title": "Higher Rates Are Reshaping Charles Schwab Stock And Other Cash Parking Plays",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    }
+  ],
   "cross_market": [],
   "probability_distribution": {
     "p10": null,

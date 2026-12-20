@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T02:00:54.911418+00:00",
+  "generated_at": "2026-12-20T07:55:19.132177+00:00",
   "snapshot": {
     "symbol": "INTC",
     "price": 58.8,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/INTC"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-09T05:58:43.596965+00:00",
-      "close": 56.28
-    },
     {
       "timestamp": "2026-11-09T15:58:27.129536+00:00",
       "close": 59
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-20T02:00:54.911418+00:00",
       "close": 58.8
+    },
+    {
+      "timestamp": "2026-12-20T07:55:19.132177+00:00",
+      "close": 58.8
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-20T00:01:01+00:00",
+      "title": "Intel Stock Has Rallied About 15% in 3 Days. Here's Where I Stand on It Now.",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-19T13:00:00+00:00",
       "title": "Former SEC branch chief: Who regulates the government when it buys stocks?",
@@ -557,14 +565,6 @@
       "timestamp": "2026-12-18T19:41:02+00:00",
       "title": "America Is “On Track to Manufacture 40-50%” of Its Advanced Chips, Says Trump’s Commerce Chief. TSMC Is Footing $288 Billion",
       "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-18T19:05:41+00:00",
-      "title": "Most Active S&P 500 Stocks on December 18: Semiconductor and Consumer Names Lead Trading",
-      "source": "ChartMill",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
