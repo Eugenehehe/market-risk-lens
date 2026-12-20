@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T07:55:19.132177+00:00",
+  "generated_at": "2026-12-20T14:06:46.364491+00:00",
   "snapshot": {
     "symbol": "AVGO",
     "price": 391.05,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/AVGO"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-09T15:58:27.129536+00:00",
-      "close": 319.77
-    },
     {
       "timestamp": "2026-11-10T00:06:26.116625+00:00",
       "close": 319.48
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-20T07:55:19.132177+00:00",
       "close": 391.05
+    },
+    {
+      "timestamp": "2026-12-20T14:06:46.364491+00:00",
+      "close": 391.05
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-20T10:30:00+00:00",
+      "title": "Investors need to stop chasing the next hot stock in 2027",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-20T02:03:00+00:00",
       "title": "Broadcom CEO sends a strong warning to Nvidia investors",
@@ -557,14 +565,6 @@
       "timestamp": "2026-12-19T10:50:46+00:00",
       "title": "Nvidia Could Cover Up to 25% of Losses on Anthropic’s $17 Billion Chip Loan. Its Financing Role Isn’t Over",
       "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-19T10:45:28+00:00",
-      "title": "The 1-Minute Market Report, December 19, 2026",
-      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
