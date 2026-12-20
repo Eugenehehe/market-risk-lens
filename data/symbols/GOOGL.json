@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T23:19:41.081047+00:00",
+  "generated_at": "2026-12-20T02:00:54.911418+00:00",
   "snapshot": {
     "symbol": "GOOGL",
     "price": 282.49,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/GOOGL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-08T20:33:52.077243+00:00",
-      "close": 284.78
-    },
     {
       "timestamp": "2026-11-08T23:58:33.670817+00:00",
       "close": 284.78
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-19T23:19:41.081047+00:00",
       "close": 282.49
+    },
+    {
+      "timestamp": "2026-12-20T02:00:54.911418+00:00",
+      "close": 282.49
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-19T23:07:00+00:00",
+      "title": "Cramer’s OpenAI warning sends a signal to Oracle stock investors",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-19T20:07:25+00:00",
       "title": "Bill Ackman Owns 30 Million Uber Shares. Jim Cramer Says Avoid the Stock as Waymo and Tesla Robotaxis Close In",
@@ -516,6 +524,14 @@
     {
       "timestamp": "2026-12-19T17:35:01+00:00",
       "title": "Berkshire Hathaway Owns $700 Million of SpaceX -- but It's Not What You Think",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-19T16:00:03+00:00",
+      "title": "Google Stock Has a $515 Target in Sight as Investors Begin to Recognize Alphabet’s AI Potential",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
@@ -548,22 +564,6 @@
     {
       "timestamp": "2026-12-19T14:01:51+00:00",
       "title": "Can Bitcoin Get Back Above $58,000 Before Year-End? Gemini Responds to Fidelity’s Jurrien Timmer",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-19T13:50:51+00:00",
-      "title": "Tesla Earns 9X Waymo’s Profit Per Ride, Says Wells Fargo. Alphabet Has a Robotaxi Problem",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-19T13:06:39+00:00",
-      "title": "Alphabet and Anthropic Could Face “a Strict Liability Standard” for AI Cyberattacks Under a Senate Bill",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
