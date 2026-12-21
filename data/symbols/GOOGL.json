@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T06:28:14.985250+00:00",
+  "generated_at": "2026-12-21T16:01:12.285111+00:00",
   "snapshot": {
     "symbol": "GOOGL",
-    "price": 282.49,
-    "change_pct": 0.9181194627036371
+    "price": 295.86,
+    "change_pct": 4.732910899500875
   },
   "risk": {
-    "score": 58,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/GOOGL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-10T21:24:50.116833+00:00",
-      "close": 287.38
-    },
     {
       "timestamp": "2026-11-11T01:22:28.450490+00:00",
       "close": 287.38
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-21T06:28:14.985250+00:00",
       "close": 282.49
+    },
+    {
+      "timestamp": "2026-12-21T16:01:12.285111+00:00",
+      "close": 295.86
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-21T04:01:33+00:00",
-      "title": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
+      "timestamp": "2026-12-21T13:55:43+00:00",
+      "title": "Futures rise as Nvidia and Alphabet fuel Tech rally",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-20T21:41:44+00:00",
-      "title": "Last Week's Nvidia Trade Post-Mortem, And My Approach For This Week",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T21:04:55+00:00",
-      "title": "Musk: “All Signs Suggest” Grok 4.9 “Will Be Strong,” Due in About a Month. Anthropic Should Watch January",
+      "timestamp": "2026-12-21T13:47:46+00:00",
+      "title": "Google’s Cloud Business Could Change How Investors Value Alphabet",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-20T20:21:15+00:00",
-      "title": "Alphabet: Neon, Nano Banana, A Test Of Conviction, And A Price Too Attractive (Rating Upgrade)",
-      "source": "SeekingAlpha",
+      "timestamp": "2026-12-21T13:36:01+00:00",
+      "title": "S&P 500 Premarket Gainers on December 21, 2026: Vistra, Oracle and Alphabet",
+      "source": "ChartMill",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-20T17:28:27+00:00",
-      "title": "Waymo Wants Robotaxis in New York. What It Means for Uber Stock",
+      "timestamp": "2026-12-21T13:30:11+00:00",
+      "title": "Nvidia's $952 billion day leads the year that rewrote the record book for one-day stock swings: Chart of the Day",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-20T15:50:21+00:00",
-      "title": "Opinion: “What YouTube Did to Netflix, Meta May Do to YouTube,” per Scott Galloway. That’s a Big Risk for Alphabet",
+      "timestamp": "2026-12-21T12:47:21+00:00",
+      "title": "Amazon’s Retail Business Could Be Hiding a Much More Valuable Stock Story",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-20T15:38:30+00:00",
-      "title": "Amazon and Google Now Own About $575 Billion of Anthropic Stock",
+      "timestamp": "2026-12-21T12:37:00+00:00",
+      "title": "Buy 4 Tech Stocks Under $10 With Solid Growth Potential for 2027",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-20T15:29:00+00:00",
-      "title": "Berkshire Hathaway’s Delta Air Lines Stake Now Tops 10%",
+      "timestamp": "2026-12-21T12:35:02+00:00",
+      "title": "Alphabet Stock Has Had a Volatile Ride in 2026. Here Are 3 Takeaways Before 2027.",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-21T12:30:00+00:00",
+      "title": "NowVertical Partners with Google Cloud to Launch Atalaya, an AI-Powered Fraud and Collusion Intelligence Solution",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

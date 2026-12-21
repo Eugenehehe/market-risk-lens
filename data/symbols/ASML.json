@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T06:28:14.985250+00:00",
+  "generated_at": "2026-12-21T16:01:12.285111+00:00",
   "snapshot": {
     "symbol": "ASML",
-    "price": 1434.43,
-    "change_pct": 2.7381463973642717
+    "price": 1393.72,
+    "change_pct": -2.8380611113822285
   },
   "risk": {
-    "score": 62,
+    "score": 69,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ASML"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-11T01:22:28.450490+00:00",
-      "close": 1507.85
-    },
     {
       "timestamp": "2026-11-11T07:56:59.725227+00:00",
       "close": 1507.85
@@ -502,13 +498,41 @@
     {
       "timestamp": "2026-12-21T06:28:14.985250+00:00",
       "close": 1434.43
+    },
+    {
+      "timestamp": "2026-12-21T16:01:12.285111+00:00",
+      "close": 1393.72
     }
   ],
   "events": [
     {
+      "timestamp": "2026-12-21T13:00:00+00:00",
+      "title": "ASML reports transactions and completion of its current share buyback program",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-21T05:08:23+00:00",
       "title": "What ASML (ENXTAM:ASML) Holders Got Right",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T22:10:08+00:00",
+      "title": "Jensen Huang, Nvidia Should Put 'American Security' Before Profits, Says Chuck Schumer as House Moves to Block China Chip Access",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T21:46:18+00:00",
+      "title": "Wall Street Stretches Its Rally to Three Days as Washington Tightens the Screws on AI Chips",
+      "source": "ChartMill",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

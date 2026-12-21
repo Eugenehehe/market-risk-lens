@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T06:28:14.985250+00:00",
+  "generated_at": "2026-12-21T16:01:12.285111+00:00",
   "snapshot": {
     "symbol": "MRVL",
-    "price": 175.2,
-    "change_pct": -0.8404788182358458
+    "price": 172.08,
+    "change_pct": -1.7808219178082063
   },
   "risk": {
-    "score": 47,
-    "label": "低到中風險：暫無明顯異常"
+    "score": 61,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/MRVL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-11T01:22:28.450490+00:00",
-      "close": 154.39
-    },
     {
       "timestamp": "2026-11-11T07:56:59.725227+00:00",
       "close": 154.39
@@ -502,9 +498,37 @@
     {
       "timestamp": "2026-12-21T06:28:14.985250+00:00",
       "close": 175.2
+    },
+    {
+      "timestamp": "2026-12-21T16:01:12.285111+00:00",
+      "close": 172.08
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-21T12:00:00+00:00",
+      "title": "Marvel Biosciences Advances MB-204 Phase 1 Clinical Development Strategy with Establishment of Australian Subsidiary",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T17:20:05+00:00",
+      "title": "Elon Musk's Net Worth Nears $1 Trillion Again as Investors Move Past the Tesla and SpaceX Merger",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T11:54:28+00:00",
+      "title": "Tesla, Broadcom, Palantir: The 2027 Tech Bets Analysts Expect To Scale",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-20T10:30:10+00:00",
       "title": "Street Calls of the Week",

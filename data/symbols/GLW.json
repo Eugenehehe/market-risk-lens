@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T06:28:14.985250+00:00",
+  "generated_at": "2026-12-21T16:01:12.285111+00:00",
   "snapshot": {
     "symbol": "GLW",
-    "price": 111.62,
-    "change_pct": -0.33038664166442633
+    "price": 109.91,
+    "change_pct": -1.5319835154990247
   },
   "risk": {
-    "score": 41,
-    "label": "低到中風險：暫無明顯異常"
+    "score": 53,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/GLW"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-11T01:22:28.450490+00:00",
-      "close": 112.13
-    },
     {
       "timestamp": "2026-11-11T07:56:59.725227+00:00",
       "close": 112.13
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-21T06:28:14.985250+00:00",
       "close": 111.62
+    },
+    {
+      "timestamp": "2026-12-21T16:01:12.285111+00:00",
+      "close": 109.91
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-20T21:03:59+00:00",
+      "title": "Musk Is Moving Toward “U.S. Solar Supremacy” With Tesla and SpaceX Solar Fabs, per SemiAnalysis. Tesla’s Capex Shows the Cost",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-20T16:43:53+00:00",
       "title": "5 Stocks Jim Cramer Changed His Mind About in 2026",
