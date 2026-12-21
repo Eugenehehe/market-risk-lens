@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T00:46:03.177652+00:00",
+  "generated_at": "2026-12-21T06:28:14.985250+00:00",
   "snapshot": {
     "symbol": "TSM",
     "price": 355.06,
     "change_pct": -0.5629148346262602
   },
   "risk": {
-    "score": 39,
-    "label": "低到中風險：暫無明顯異常"
+    "score": 55,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/TSM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-10T21:24:50.116833+00:00",
-      "close": 396.48
-    },
     {
       "timestamp": "2026-11-11T01:22:28.450490+00:00",
       "close": 396.48
@@ -502,9 +498,78 @@
     {
       "timestamp": "2026-12-21T00:46:03.177652+00:00",
       "close": 355.06
+    },
+    {
+      "timestamp": "2026-12-21T06:28:14.985250+00:00",
+      "close": 355.06
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "timestamp": "2026-12-20T22:22:32+00:00",
+      "title": "Tracking Philippe Laffont's Coatue Management Portfolio - Q3 2026 Update",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T15:30:00+00:00",
+      "title": "TSMC's $22.6 Billion Texas Bet Could Reshape America's Chipmaking Landscape",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T14:37:47+00:00",
+      "title": "Chip Stocks’ Squeeze “Smacks of a Bear Market Rally,” per Goldman’s Trading Desk. So Where Does That Leave Nvidia?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T14:37:05+00:00",
+      "title": "Trump Calls TSMC’s Taiwan Chips “Made in China”",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-19T20:33:02+00:00",
+      "title": "Is Taiwan Semiconductor Stock a Buy After It Picked Texas for a New Chip Plant?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-19T19:47:00+00:00",
+      "title": "TSMC makes another massive US investment with $22.6 billion move",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-19T19:15:07+00:00",
+      "title": "How TSMC is turning Phoenix into nation's microchip capital",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-19T16:36:38+00:00",
+      "title": "HBM Will “Triple Year-Over-Year” in 2027, Says Micron’s CEO. Sold Out, Micron Leaves the Overflow to SK Hynix",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    }
+  ],
   "cross_market": [],
   "probability_distribution": {
     "p10": null,

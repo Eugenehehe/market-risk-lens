@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T00:46:03.177652+00:00",
+  "generated_at": "2026-12-21T06:28:14.985250+00:00",
   "snapshot": {
     "symbol": "DELL",
     "price": 354.25,
     "change_pct": 1.2837374199450968
   },
   "risk": {
-    "score": 45,
-    "label": "低到中風險：暫無明顯異常"
+    "score": 61,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/DELL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-10T21:24:50.116833+00:00",
-      "close": 334.38
-    },
     {
       "timestamp": "2026-11-11T01:22:28.450490+00:00",
       "close": 334.38
@@ -502,9 +498,78 @@
     {
       "timestamp": "2026-12-21T00:46:03.177652+00:00",
       "close": 354.25
+    },
+    {
+      "timestamp": "2026-12-21T06:28:14.985250+00:00",
+      "close": 354.25
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "timestamp": "2026-12-20T23:11:15+00:00",
+      "title": "Dell Technologies (DELL) Expands Its UAE Industrial AI Footprint",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T16:51:15+00:00",
+      "title": "“80% of Our Volume” for Fiscal 2027 Is Already Committed, Says Micron’s CEO. Bears Are Fighting Over the Last 20%",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T16:30:03+00:00",
+      "title": "$1,000 in IREN Stock at Its Peak Is Now Worth About $174. Its $9.7 Billion Microsoft Deal Explains Why Bulls Haven’t Given Up.",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T16:20:29+00:00",
+      "title": "Opinion: “Smart CEOs Guide Low.” Micron’s Record $68 Billion Outlook Probably Leaves Room to Beat",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T14:36:45+00:00",
+      "title": "Micron’s CEO Still Doesn’t “See When Supply Catches Up With Demand.” The Post-Earnings Selloff Looks Early",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T12:59:38+00:00",
+      "title": "Micron Is “in the Gouging Business,” per Andrew Ross Sorkin. That’s a Political Risk With Memory Driving Inflation",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T08:07:39+00:00",
+      "title": "Micron Is “Trying to Keep It Scarce,” per Andrew Ross Sorkin. Its $25 Billion Plant Says Otherwise. Who’s Right?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T08:02:00+00:00",
+      "title": "Nvidia Is Trading “Closer to Meme Stocks” Than a Megacap. Its Earnings Estimates Aren’t",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    }
+  ],
   "cross_market": [],
   "probability_distribution": {
     "p10": null,

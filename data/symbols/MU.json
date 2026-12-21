@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T00:46:03.177652+00:00",
+  "generated_at": "2026-12-21T06:28:14.985250+00:00",
   "snapshot": {
     "symbol": "MU",
     "price": 806.37,
     "change_pct": -6.215326641932517
   },
   "risk": {
-    "score": 60,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/MU"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-10T21:24:50.116833+00:00",
-      "close": 725.11
-    },
     {
       "timestamp": "2026-11-11T01:22:28.450490+00:00",
       "close": 725.11
@@ -502,9 +498,78 @@
     {
       "timestamp": "2026-12-21T00:46:03.177652+00:00",
       "close": 806.37
+    },
+    {
+      "timestamp": "2026-12-21T06:28:14.985250+00:00",
+      "close": 806.37
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "timestamp": "2026-12-21T03:42:04+00:00",
+      "title": "Asian stocks rise as AI optimism offsets fresh U.S. chip-export curbs",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-21T02:38:47+00:00",
+      "title": "Asian stocks start week on front foot to extend rebound",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-21T02:23:01+00:00",
+      "title": "Tom Lee Calls Tesla A ‘Granny Shot’ As Musk Sees Used Model S And X Outpricing New Ones",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-21T02:20:58+00:00",
+      "title": "SPCX, NVDA, TSLA, MU, ORCL: Why Retail Traders Couldn't Take Their Eyes Off These Stocks Last Week",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T23:10:36+00:00",
+      "title": "Sandisk (SNDK) Stock Falls As Weak NAND Outlook Hits Chip Sector",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T21:40:56+00:00",
+      "title": "Micron CEO drops a bombshell after Micron’s huge earnings beat",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T20:00:00+00:00",
+      "title": "Micron: Money Printer With A Floor",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T19:21:41+00:00",
+      "title": "AI Has “Just Elongated the Cycle” for Memory, per Bloomberg Intelligence. Micron Hasn’t Escaped the Boom and Bust",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    }
+  ],
   "cross_market": [],
   "probability_distribution": {
     "p10": null,

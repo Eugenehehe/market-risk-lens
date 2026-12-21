@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-21T00:46:03.177652+00:00",
+  "generated_at": "2026-12-21T06:28:14.985250+00:00",
   "snapshot": {
     "symbol": "META",
     "price": 712.46,
     "change_pct": 1.230463199772669
   },
   "risk": {
-    "score": 44,
-    "label": "低到中風險：暫無明顯異常"
+    "score": 60,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/META"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-10T21:24:50.116833+00:00",
-      "close": 641.39
-    },
     {
       "timestamp": "2026-11-11T01:22:28.450490+00:00",
       "close": 641.39
@@ -502,9 +498,78 @@
     {
       "timestamp": "2026-12-21T00:46:03.177652+00:00",
       "close": 712.46
+    },
+    {
+      "timestamp": "2026-12-21T06:28:14.985250+00:00",
+      "close": 712.46
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "timestamp": "2026-12-21T04:01:33+00:00",
+      "title": "Dow Futures Slip, S&P 500, Nasdaq Futures Climb Overnight After Winning Week On Wall Street — ANT, META, GOOGL, AMZN Stocks In Focus",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T22:22:32+00:00",
+      "title": "Tracking Philippe Laffont's Coatue Management Portfolio - Q3 2026 Update",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T21:41:44+00:00",
+      "title": "Last Week's Nvidia Trade Post-Mortem, And My Approach For This Week",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T19:21:03+00:00",
+      "title": "“Close to a Trillion Dollars” of AI Debt Is Coming. Oracle and CoreWeave Will Pay Up to Get Theirs",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T18:14:17+00:00",
+      "title": "A Retiree Who Puts $300,000 Into Three Preferred Stock Funds Gets Paid Before Common Shareholders. The Catch Is How Hard Rates Can Hit the Price",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T15:50:21+00:00",
+      "title": "Opinion: “What YouTube Did to Netflix, Meta May Do to YouTube,” per Scott Galloway. That’s a Big Risk for Alphabet",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T14:00:00+00:00",
+      "title": "A 160-year-old paradox behind the AI boom may be breaking: Chart of the Day",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T13:37:23+00:00",
+      "title": "The Street Has Lowballed AI Capex by “50% a Year,” per Goldman’s Tony Pasquarello. That’s Great News for Nvidia",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    }
+  ],
   "cross_market": [],
   "probability_distribution": {
     "p10": null,

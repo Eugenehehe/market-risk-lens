@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T00:46:03.177652+00:00",
+  "generated_at": "2026-12-21T06:28:14.985250+00:00",
   "snapshot": {
     "symbol": "GLW",
     "price": 111.62,
     "change_pct": -0.33038664166442633
   },
   "risk": {
-    "score": 37,
+    "score": 41,
     "label": "低到中風險：暫無明顯異常"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/GLW"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-10T21:24:50.116833+00:00",
-      "close": 112.13
-    },
     {
       "timestamp": "2026-11-11T01:22:28.450490+00:00",
       "close": 112.13
@@ -502,9 +498,30 @@
     {
       "timestamp": "2026-12-21T00:46:03.177652+00:00",
       "close": 111.62
+    },
+    {
+      "timestamp": "2026-12-21T06:28:14.985250+00:00",
+      "close": 111.62
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "timestamp": "2026-12-20T16:43:53+00:00",
+      "title": "5 Stocks Jim Cramer Changed His Mind About in 2026",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T14:39:10+00:00",
+      "title": "Corning Is Up 31% in a Year but Down 56% From Its June High. Time to Load Up?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    }
+  ],
   "cross_market": [],
   "probability_distribution": {
     "p10": null,

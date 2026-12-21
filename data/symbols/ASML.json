@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T00:46:03.177652+00:00",
+  "generated_at": "2026-12-21T06:28:14.985250+00:00",
   "snapshot": {
     "symbol": "ASML",
     "price": 1434.43,
     "change_pct": 2.7381463973642717
   },
   "risk": {
-    "score": 56,
+    "score": 62,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ASML"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-10T21:24:50.116833+00:00",
-      "close": 1507.85
-    },
     {
       "timestamp": "2026-11-11T01:22:28.450490+00:00",
       "close": 1507.85
@@ -502,9 +498,38 @@
     {
       "timestamp": "2026-12-21T00:46:03.177652+00:00",
       "close": 1434.43
+    },
+    {
+      "timestamp": "2026-12-21T06:28:14.985250+00:00",
+      "close": 1434.43
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "timestamp": "2026-12-21T05:08:23+00:00",
+      "title": "What ASML (ENXTAM:ASML) Holders Got Right",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T08:07:39+00:00",
+      "title": "Micron Is “Trying to Keep It Scarce,” per Andrew Ross Sorkin. Its $25 Billion Plant Says Otherwise. Who’s Right?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-19T10:40:18+00:00",
+      "title": "Micron Is Paying in Advance “to Secure EUV Capacity” Through the End of the Decade. That’s Great News for ASML",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    }
+  ],
   "cross_market": [],
   "probability_distribution": {
     "p10": null,

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-21T00:46:03.177652+00:00",
+  "generated_at": "2026-12-21T06:28:14.985250+00:00",
   "snapshot": {
     "symbol": "MRVL",
     "price": 175.2,
     "change_pct": -0.8404788182358458
   },
   "risk": {
-    "score": 41,
+    "score": 47,
     "label": "低到中風險：暫無明顯異常"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/MRVL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-10T21:24:50.116833+00:00",
-      "close": 154.39
-    },
     {
       "timestamp": "2026-11-11T01:22:28.450490+00:00",
       "close": 154.39
@@ -502,9 +498,38 @@
     {
       "timestamp": "2026-12-21T00:46:03.177652+00:00",
       "close": 175.2
+    },
+    {
+      "timestamp": "2026-12-21T06:28:14.985250+00:00",
+      "close": 175.2
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "timestamp": "2026-12-20T10:30:10+00:00",
+      "title": "Street Calls of the Week",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-20T05:04:52+00:00",
+      "title": "Marvell And Lumentum: Why The Plunge Opened Up 40%+ Upside Potential",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-19T08:57:46+00:00",
+      "title": "Lumentum Soars 20% in a Week, Marvell Up 18%, as China Says Trump Is “Willing to Export More Chips”",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    }
+  ],
   "cross_market": [],
   "probability_distribution": {
     "p10": null,
