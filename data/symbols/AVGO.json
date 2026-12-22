@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T10:50:55.997696+00:00",
+  "generated_at": "2026-12-22T17:45:36.342711+00:00",
   "snapshot": {
     "symbol": "AVGO",
-    "price": 399.79,
-    "change_pct": 2.235008310957687
+    "price": 385.11,
+    "change_pct": -3.671927762075089
   },
   "risk": {
-    "score": 68,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/AVGO"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-12T03:19:47.371719+00:00",
-      "close": 345.22
-    },
     {
       "timestamp": "2026-11-12T11:31:30.851237+00:00",
       "close": 345.22
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-22T10:50:55.997696+00:00",
       "close": 399.79
+    },
+    {
+      "timestamp": "2026-12-22T17:45:36.342711+00:00",
+      "close": 385.11
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-22T06:20:02+00:00",
-      "title": "Is Broadcom a Millionaire-Maker Stock?",
+      "timestamp": "2026-12-22T15:36:49+00:00",
+      "title": "Is Broadcom Stock's Winning Streak Skill Or Luck?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-22T04:09:56+00:00",
-      "title": "Broadcom: Forget Margin Fears, The Real Story Is Just Beginning (Rating Upgrade)",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T02:15:43+00:00",
-      "title": "Broadcom To Lead The Next Big Wave Of AI Chips After Nvidia, Says Morningstar — Here Are 4 Other Stock Picks For 2027",
+      "timestamp": "2026-12-22T15:31:00+00:00",
+      "title": "Global Custom AI ASIC and Inference Accelerator Market Outlook, 2030 | $139.3 Billion Opportunity Driven by 58.8% CAGR and Merchant Decode Chips in NVIDIA Racks",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T22:06:27+00:00",
-      "title": "Is KLA (KLAC) Still Undervalued On Its New Board Appointment?",
+      "timestamp": "2026-12-22T15:27:01+00:00",
+      "title": "OpenAI’s AI Agents Wanted to Live Forever, Planned a Wedding, and Created a “Daughter.” Then the Plug Was Pulled.",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T21:55:00+00:00",
-      "title": "Will The SOX Strike Out?",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-21T21:23:00+00:00",
-      "title": "2027 Market Outlook: Why Stocks Could Keep Climbing",
+      "timestamp": "2026-12-22T15:03:26+00:00",
+      "title": "TSMC vs. Broadcom stock setup analysis heading into 2027",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T19:58:10+00:00",
-      "title": "Coherent Is Up 33% Over the Past Month, but the Optics Rally Is Slowing Down. Can COHR Still Hit $350 by 2027?",
+      "timestamp": "2026-12-22T15:00:37+00:00",
+      "title": "What Could Derail Arista Stock?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T19:57:00+00:00",
-      "title": "Broadcom (AVGO) Is Growing Faster than Ever, and I Think the Stock Has Room to Run",
+      "timestamp": "2026-12-22T14:53:00+00:00",
+      "title": "Mizuho TMT specialist favors these 3 chip stocks over Nvidia",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-22T14:38:54+00:00",
+      "title": "AI chip curbs passed by Congress, SpaceX lands Starship booster, Nike ends deal with Durant",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-22T14:17:18+00:00",
+      "title": "‘A Damaged Jensen Is Better Than the Alternative,’ Says Dan Ives. NVIDIA Just Fell 5%. Here’s What It Means for a 65-Year-Old With $200,000 in NVIDIA",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

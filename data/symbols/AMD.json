@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T10:50:55.997696+00:00",
+  "generated_at": "2026-12-22T17:45:36.342711+00:00",
   "snapshot": {
     "symbol": "AMD",
-    "price": 504.94,
-    "change_pct": -1.5404414632244068
+    "price": 467.55,
+    "change_pct": -7.404840179031169
   },
   "risk": {
-    "score": 63,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/AMD"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-12T03:19:47.371719+00:00",
-      "close": 552.9
-    },
     {
       "timestamp": "2026-11-12T11:31:30.851237+00:00",
       "close": 552.9
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-22T10:50:55.997696+00:00",
       "close": 504.94
+    },
+    {
+      "timestamp": "2026-12-22T17:45:36.342711+00:00",
+      "close": 467.55
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-22T09:43:02+00:00",
-      "title": "Market Chatter: Nvidia Supplier Ibiden's AI Chip-Related Capacity Nearly Fully Booked Through 2035",
+      "timestamp": "2026-12-22T15:17:02+00:00",
+      "title": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-22T09:26:01+00:00",
-      "title": "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027",
+      "timestamp": "2026-12-22T15:06:54+00:00",
+      "title": "Intel Slides 6% as Congress Sends Sweeping China Chip Curbs to Trump, Cooling a Rally That Has Lifted the Stock 54% This Year",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-22T07:33:32+00:00",
-      "title": "MU, NVDA, AMD In Spotlight As Beth Kindig Warns Next-Gen AI Memory Could Worsen DRAM Shortage",
+      "timestamp": "2026-12-22T15:05:13+00:00",
+      "title": "3 things pushing Alphabet higher, potential for a 2026 Santa Claus rally, Huang interview takeaways",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T21:55:00+00:00",
-      "title": "Will The SOX Strike Out?",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-21T19:32:01+00:00",
-      "title": "28 of 30 Chip Stocks Are Now Beating Nvidia",
+      "timestamp": "2026-12-22T15:03:58+00:00",
+      "title": "Arm Holdings Is Building Toward Its Next Big Stock Market Moment",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T19:30:08+00:00",
-      "title": "OpenAI Unveils GPT-Ada as AI Access Battle With Anthropic Intensifies",
+      "timestamp": "2026-12-22T14:53:00+00:00",
+      "title": "Mizuho TMT specialist favors these 3 chip stocks over Nvidia",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T19:25:39+00:00",
-      "title": "AMD Stock Falls 2.4% on China Chip Curbs Despite 'Not Material' China GPU Sales",
+      "timestamp": "2026-12-22T14:52:04+00:00",
+      "title": "Jim Cramer: Nvidia “Doesn’t Need China.” The House Just Voted 331-0 to Find Out",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T18:26:20+00:00",
-      "title": "Is Marvell Stock Priced Right Against Its Chip Peers?",
+      "timestamp": "2026-12-22T14:48:11+00:00",
+      "title": "OpenAI Has Bypassed “Most of Nvidia’s Software Moat,” per SemiAnalysis. That’s Great News for AMD",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-22T14:24:35+00:00",
+      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

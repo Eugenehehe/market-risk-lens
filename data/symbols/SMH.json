@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T10:50:55.997696+00:00",
+  "generated_at": "2026-12-22T17:45:36.342711+00:00",
   "snapshot": {
     "symbol": "SMH",
-    "price": 465.93,
-    "change_pct": -0.994454006502199
+    "price": 439.53,
+    "change_pct": -5.6660871804777635
   },
   "risk": {
-    "score": 58,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-12T03:19:47.371719+00:00",
-      "close": 506.96
-    },
     {
       "timestamp": "2026-11-12T11:31:30.851237+00:00",
       "close": 506.96
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-22T10:50:55.997696+00:00",
       "close": 465.93
+    },
+    {
+      "timestamp": "2026-12-22T17:45:36.342711+00:00",
+      "close": 439.53
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-22T08:30:00+00:00",
+      "title": "3 Signals Pointing To A Potential Stock Market Rebound In 2027",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-21T22:07:01+00:00",
       "title": "Update: US Equity Indexes Advance as Communication Services Offsets Declines in Chipmakers While Treasury Yields Rise",
@@ -557,14 +565,6 @@
       "timestamp": "2026-12-21T11:09:03+00:00",
       "title": "Tech on Deck to Lift Wall Street Pre-Bell; Asia, Europe Up",
       "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-21T07:27:00+00:00",
-      "title": "The Stocks In This Industry Will Thrive In 2027",
-      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

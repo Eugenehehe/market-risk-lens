@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T10:50:55.997696+00:00",
+  "generated_at": "2026-12-22T17:45:36.342711+00:00",
   "snapshot": {
     "symbol": "INTC",
-    "price": 59.2,
-    "change_pct": 0.6802721088435382
+    "price": 55.76,
+    "change_pct": -5.810810810810818
   },
   "risk": {
-    "score": 56,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/INTC"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-12T03:19:47.371719+00:00",
-      "close": 62.5
-    },
     {
       "timestamp": "2026-11-12T11:31:30.851237+00:00",
       "close": 62.5
@@ -502,69 +498,73 @@
     {
       "timestamp": "2026-12-22T10:50:55.997696+00:00",
       "close": 59.2
+    },
+    {
+      "timestamp": "2026-12-22T17:45:36.342711+00:00",
+      "close": 55.76
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-22T09:43:02+00:00",
-      "title": "Market Chatter: Nvidia Supplier Ibiden's AI Chip-Related Capacity Nearly Fully Booked Through 2035",
+      "timestamp": "2026-12-22T15:06:54+00:00",
+      "title": "Intel Slides 6% as Congress Sends Sweeping China Chip Curbs to Trump, Cooling a Rally That Has Lifted the Stock 54% This Year",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-22T09:28:57+00:00",
-      "title": "Market Chatter: Intel Secures Major China AI Chip Commitments From Tech Giants",
+      "timestamp": "2026-12-22T14:58:00+00:00",
+      "title": "3D XPoint Technology Market Forecast to Grow from $1.96 Billion (2026) to $3.63 Billion by 2030, Profiling Intel, Micron Technology, Dell Technologies & Hewlett Packard Enterprise",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-22T09:27:25+00:00",
-      "title": "INTC, NVDA Stocks In Focus: Nvidia’s China Setback Reportedly Opens A $20B Door For Intel",
+      "timestamp": "2026-12-22T14:57:08+00:00",
+      "title": "Chip stocks slide as surprising winners emerge",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-22T09:26:01+00:00",
-      "title": "Micron Just Delivered Incredible News for AMD and Intel Stock Investors for 2027",
+      "timestamp": "2026-12-22T14:38:54+00:00",
+      "title": "AI chip curbs passed by Congress, SpaceX lands Starship booster, Nike ends deal with Durant",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T21:55:00+00:00",
-      "title": "Will The SOX Strike Out?",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-21T21:10:50+00:00",
-      "title": "3 Intel ETFs That Hold It Very Differently",
+      "timestamp": "2026-12-22T14:15:06+00:00",
+      "title": "Nvidia's China Troubles Could Hand Intel A $22 Billion Opportunity. Trump Could Still Stand In Its Way.",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T20:18:00+00:00",
-      "title": "Glass Materials for Advanced Semiconductor Packaging Report 2027-2037: AI and HPC Demand Drives Shift to Glass Core Substrates and Interposers, Profiling Corning, Intel, AGC & 77 Other Key Players",
+      "timestamp": "2026-12-22T14:11:48+00:00",
+      "title": "Chinese Companies May Soon Buy Intel AI Chips Instead of Nvidia's",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T19:05:38+00:00",
-      "title": "Most-Active S&P 500 Stocks: NVIDIA Leads Dec. 21, 2026 Session",
-      "source": "ChartMill",
+      "timestamp": "2026-12-22T14:10:40+00:00",
+      "title": "Nvidia and 2 AI Chip Stocks in Focus After Intel China Orders",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-22T14:04:00+00:00",
+      "title": "Intel secures up to $22 billion in China AI chip commitments as Nvidia falters",
+      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

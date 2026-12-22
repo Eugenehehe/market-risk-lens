@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T10:50:55.997696+00:00",
+  "generated_at": "2026-12-22T17:45:36.342711+00:00",
   "snapshot": {
     "symbol": "HPE",
-    "price": 48.46,
-    "change_pct": 0.2897350993377401
+    "price": 47.83,
+    "change_pct": -1.3000412711514753
   },
   "risk": {
-    "score": 49,
-    "label": "低到中風險：暫無明顯異常"
+    "score": 61,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/HPE"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-12T03:19:47.371719+00:00",
-      "close": 50.25
-    },
     {
       "timestamp": "2026-11-12T11:31:30.851237+00:00",
       "close": 50.25
@@ -502,9 +498,37 @@
     {
       "timestamp": "2026-12-22T10:50:55.997696+00:00",
       "close": 48.46
+    },
+    {
+      "timestamp": "2026-12-22T17:45:36.342711+00:00",
+      "close": 47.83
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-22T15:21:05+00:00",
+      "title": "“Without the Network, Your GPUs Are Useless”: Cisco Is Up 11% in a Week to a New 52-Week High",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-22T15:06:31+00:00",
+      "title": "6 Big Funds Bought Hewlett Packard Enterprise Last Quarter. It’s Down 24% Since. Time to Buy?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-22T14:58:00+00:00",
+      "title": "3D XPoint Technology Market Forecast to Grow from $1.96 Billion (2026) to $3.63 Billion by 2030, Profiling Intel, Micron Technology, Dell Technologies & Hewlett Packard Enterprise",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-22T05:11:08+00:00",
       "title": "3 AI Infrastructure Stocks Facing A Critical Test In Cloud And Data Centers",
@@ -538,17 +562,9 @@
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T11:00:18+00:00",
-      "title": "How Far Could HPE Stock Fall In A Year?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-20T05:50:53+00:00",
-      "title": "IBM vs. ServiceNow: What Revenue Trends Tell Investors About These Tech Stocks",
-      "source": "Yahoo",
+      "timestamp": "2026-12-21T11:18:36+00:00",
+      "title": "US House To Vote Monday On Export Controls Modernization Act Targeting Chinese Access To AI Chips And Chipmaking Equipment",
+      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T10:50:55.997696+00:00",
+  "generated_at": "2026-12-22T17:45:36.342711+00:00",
   "snapshot": {
     "symbol": "ASML",
-    "price": 1408.56,
-    "change_pct": -1.8035038307899431
+    "price": 1339.68,
+    "change_pct": -4.890100528199004
   },
   "risk": {
-    "score": 65,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ASML"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-12T03:19:47.371719+00:00",
-      "close": 1534.42
-    },
     {
       "timestamp": "2026-11-12T11:31:30.851237+00:00",
       "close": 1534.42
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-22T10:50:55.997696+00:00",
       "close": 1408.56
+    },
+    {
+      "timestamp": "2026-12-22T17:45:36.342711+00:00",
+      "close": 1339.68
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-22T09:27:30+00:00",
-      "title": "European chip stocks slide after U.S. House passes sweeping export-control bill",
+      "timestamp": "2026-12-22T15:45:31+00:00",
+      "title": "Senate Passes “the Most Sweeping Export Control Legislation in History.” ASML’s China Sales Face a House Vote Today",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-22T09:09:42+00:00",
-      "title": "Meta Stock and 2 AI Infrastructure Leaders Backed by Data Center Spending",
+      "timestamp": "2026-12-22T15:18:00+00:00",
+      "title": "Chip Export Package Clears Congress 331-0 and Heads to the White House",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-22T08:26:43+00:00",
-      "title": "Stock Market Today: Congress Clears the AI Chip Export Bill 331-0, and Wall Street Rallies for a Fourth Day Anyway",
-      "source": "ChartMill",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T02:49:37+00:00",
-      "title": "Chip Equipment Stocks Are Falling On New China Export Rules But Retail Traders Are Turning Bullish On AMAT, LRCX – EU Pushes Back Over Potential ASML Impact",
+      "timestamp": "2026-12-22T15:17:02+00:00",
+      "title": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-22T02:07:42+00:00",
-      "title": "Congress Unanimously Passes Sweeping China Chip Crackdown, Drawing Europe’s Ire: ‘Unnecessary And Ill-Advised’",
+      "timestamp": "2026-12-22T14:38:54+00:00",
+      "title": "AI chip curbs passed by Congress, SpaceX lands Starship booster, Nike ends deal with Durant",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T22:43:11+00:00",
-      "title": "Congress passes sweeping AI chip and tool export curbs, sending bill to Trump",
+      "timestamp": "2026-12-22T14:36:00+00:00",
+      "title": "Semiconductor Metrology Equipment Market Forecast to Grow from $7.1 Billion (2025) to $13.4 Billion by 2032, Profiling KLA, Applied Materials, ASML & Other Key Players",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T22:21:08+00:00",
-      "title": "Congress Passes Bills to Curb China's Access to AI Chips",
+      "timestamp": "2026-12-22T14:12:52+00:00",
+      "title": "‘We Need More Info,’ Says Jim Cramer. Applied Materials Just Slid 7% as Congress Sends China Chip-Equipment Curbs to Trump",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T19:26:11+00:00",
-      "title": "ASML Stock Falls 2.7% as House Weighs Curbs on Its China DUV Sales",
+      "timestamp": "2026-12-22T13:37:27+00:00",
+      "title": "Nvidia, ASML ADRs drop premarket; Gilead Sciences jumps",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-22T13:23:32+00:00",
+      "title": "ASML vs SK Hynix: which holds up better amid sector volatility",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T10:50:55.997696+00:00",
+  "generated_at": "2026-12-22T17:45:36.342711+00:00",
   "snapshot": {
     "symbol": "ORCL",
-    "price": 120.98,
-    "change_pct": 0.43167856549892747
+    "price": 116.54,
+    "change_pct": -3.670028103818812
   },
   "risk": {
-    "score": 54,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ORCL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-12T03:19:47.371719+00:00",
-      "close": 128.38
-    },
     {
       "timestamp": "2026-11-12T11:31:30.851237+00:00",
       "close": 128.38
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-22T10:50:55.997696+00:00",
       "close": 120.98
+    },
+    {
+      "timestamp": "2026-12-22T17:45:36.342711+00:00",
+      "close": 116.54
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-22T07:25:51+00:00",
-      "title": "Dan Ives Sees A March 2027 Tech Recovery, But 3 Things Need To Go Right First — Jim Cramer Says NVDA, ORCL Are Already Turning The Tide",
+      "timestamp": "2026-12-22T15:10:18+00:00",
+      "title": "Michael Burry: “The AI Bubble Has Popped.” He’s Shorting Palantir Again and Circling Anthropic",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-22T07:15:01+00:00",
-      "title": "Cognizant introduces agentic AI offering for Oracle enterprise finance",
+      "timestamp": "2026-12-22T14:50:42+00:00",
+      "title": "Goldman Values SpaceX’s AI Business at $3 Trillion. Jim Chanos Asks “How Much Capital Will It Take”",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-22T00:17:00+00:00",
-      "title": "Oracle Commodity Announces Amendment to Outstanding Warrants",
+      "timestamp": "2026-12-22T13:51:44+00:00",
+      "title": "Goldman Sees 5 Tech Giants Selling $440 Billion of Bonds in 2027. That Could Cost Amazon and Alphabet More",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T20:50:02+00:00",
-      "title": "Another Pipeline Delay Just Hit the AI Project Bloom Energy Is Counting On. Is BE Stock at Risk?",
+      "timestamp": "2026-12-22T13:37:06+00:00",
+      "title": "Cloudflare Soars 21% in a Week on $8.6 Billion AI Deal as Its CEO Warns of “Y2K Every Single Day”",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T20:42:27+00:00",
-      "title": "Some Oracle executives want to shrink workforce below 100,000, report says",
+      "timestamp": "2026-12-22T13:29:01+00:00",
+      "title": "Oracle’s AI Business Is Booming. But Is It Creating Shareholder Value?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T20:40:16+00:00",
-      "title": "Oracle's Off-Book Promises Equal 6.9 Years Of Cash",
+      "timestamp": "2026-12-22T13:03:30+00:00",
+      "title": "A New Manufacturing Customer Could Change the Way Investors Look at Intel",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T20:30:04+00:00",
-      "title": "Anthropic, Inflation And Santa: 3 Things To Watch",
+      "timestamp": "2026-12-22T12:53:59+00:00",
+      "title": "Nvidia Stock: Bargain or Governance Trap?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-21T20:30:04+00:00",
-      "title": "Can Fed Hikes Stop Amazon's AI Build-Out?",
+      "timestamp": "2026-12-22T12:50:32+00:00",
+      "title": "How Far Could Oracle Stock Fall If Cash Arrives Late?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
