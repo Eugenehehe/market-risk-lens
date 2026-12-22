@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-22T17:45:36.342711+00:00",
+  "generated_at": "2026-12-22T22:30:47.578733+00:00",
   "snapshot": {
     "symbol": "UVXY",
-    "price": 17.76,
-    "change_pct": 2.718334297281677
+    "price": 17.59,
+    "change_pct": 1.7351069982648903
   },
   "risk": {
-    "score": 56,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 48,
+    "label": "低到中風險：暫無明顯異常"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/UVXY"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-12T11:31:30.851237+00:00",
-      "close": 16.62
-    },
     {
       "timestamp": "2026-11-12T19:05:00.599201+00:00",
       "close": 17.27
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-22T17:45:36.342711+00:00",
       "close": 17.76
+    },
+    {
+      "timestamp": "2026-12-22T22:30:47.578733+00:00",
+      "close": 17.59
     }
   ],
   "events": [],

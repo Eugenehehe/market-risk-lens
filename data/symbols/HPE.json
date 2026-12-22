@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-22T17:45:36.342711+00:00",
+  "generated_at": "2026-12-22T22:30:47.578733+00:00",
   "snapshot": {
     "symbol": "HPE",
-    "price": 47.83,
-    "change_pct": -1.3000412711514753
+    "price": 48.53,
+    "change_pct": 0.14444903012793553
   },
   "risk": {
-    "score": 61,
+    "score": 52,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/HPE"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-12T11:31:30.851237+00:00",
-      "close": 50.25
-    },
     {
       "timestamp": "2026-11-12T19:05:00.599201+00:00",
       "close": 50.22
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-22T17:45:36.342711+00:00",
       "close": 47.83
+    },
+    {
+      "timestamp": "2026-12-22T22:30:47.578733+00:00",
+      "close": 48.53
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-22T17:03:52+00:00",
+      "title": "The AI Boom Could Put Cisco Back in the Spotlight",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-22T15:21:05+00:00",
       "title": "“Without the Network, Your GPUs Are Useless”: Cisco Is Up 11% in a Week to a New 52-Week High",
@@ -516,6 +524,14 @@
     {
       "timestamp": "2026-12-22T15:06:31+00:00",
       "title": "6 Big Funds Bought Hewlett Packard Enterprise Last Quarter. It’s Down 24% Since. Time to Buy?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-22T15:06:00+00:00",
+      "title": "DELL's AI Momentum Accelerates: Can HPE and SMCI Slow Its Growth?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
@@ -549,22 +565,6 @@
       "timestamp": "2026-12-21T14:25:00+00:00",
       "title": "HPE vs. CSCO: Which AI Networking Stock Has an Edge Right Now?",
       "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-21T12:13:07+00:00",
-      "title": "Dell Stock Is Up 181% and Still Trades at 10 Times Forward Earnings. Buy or Take Profits?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-21T11:18:36+00:00",
-      "title": "US House To Vote Monday On Export Controls Modernization Act Targeting Chinese Access To AI Chips And Chipmaking Equipment",
-      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
