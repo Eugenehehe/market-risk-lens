@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T22:56:57.760884+00:00",
+  "generated_at": "2026-12-22T03:43:59.873780+00:00",
   "snapshot": {
     "symbol": "ORCL",
     "price": 120.98,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ORCL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-11T15:58:40.103537+00:00",
-      "close": 127.97
-    },
     {
       "timestamp": "2026-11-11T22:35:54.315755+00:00",
       "close": 128.38
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-21T22:56:57.760884+00:00",
       "close": 120.98
+    },
+    {
+      "timestamp": "2026-12-22T03:43:59.873780+00:00",
+      "close": 120.98
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-22T00:17:00+00:00",
+      "title": "Oracle Commodity Announces Amendment to Outstanding Warrants",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-21T20:50:02+00:00",
       "title": "Another Pipeline Delay Just Hit the AI Project Bloom Energy Is Counting On. Is BE Stock at Risk?",
@@ -546,24 +554,16 @@
       "sentiment": 0
     },
     {
+      "timestamp": "2026-12-21T18:36:17+00:00",
+      "title": "Oracle: Why I'm Turning Bullish",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-21T17:59:42+00:00",
       "title": "Anthropic's AI Hiring Spree Sends Signal to Stock Investors",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-21T17:14:17+00:00",
-      "title": "Bloom Energy (BE) Sees Key Fuel Cell Project Delayed Three Months",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-21T16:36:32+00:00",
-      "title": "Bloom Energy Is Up 116% in 2026 and Oracle Is Fully Funded: Take Profits, or Buy More?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
