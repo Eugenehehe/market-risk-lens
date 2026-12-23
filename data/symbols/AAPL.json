@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:50:58.879608+00:00",
+  "generated_at": "2026-12-23T09:18:58.192210+00:00",
   "snapshot": {
     "symbol": "AAPL",
     "price": 341.54,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/AAPL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-12T19:05:00.599201+00:00",
-      "close": 355.66
-    },
     {
       "timestamp": "2026-11-13T00:14:55.115110+00:00",
       "close": 354.88
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-23T02:50:58.879608+00:00",
       "close": 341.54
+    },
+    {
+      "timestamp": "2026-12-23T09:18:58.192210+00:00",
+      "close": 341.54
     }
   ],
   "events": [
@@ -509,6 +509,14 @@
       "timestamp": "2026-12-23T01:27:22+00:00",
       "title": "From SpaceX To Apple: Jim Cramer Names 5 Stocks Worth Gifting Your Kids This Christmas",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-23T01:25:00+00:00",
+      "title": "Apple: The Memory Crisis Is Handing It The Smartphone Market",
+      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-22T21:33:21+00:00",
       "title": "The Firm Behind American Funds Runs a $38 Billion Dividend ETF. It Has Beaten the S&P 500 Since Its 2022 Launch.",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T20:40:04+00:00",
-      "title": "Is 65 Too Late For A Roth Conversion?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

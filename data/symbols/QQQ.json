@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T02:50:58.879608+00:00",
+  "generated_at": "2026-12-23T09:18:58.192210+00:00",
   "snapshot": {
     "symbol": "QQQ",
     "price": 669.19,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/QQQ"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-13T00:14:55.115110+00:00",
-      "close": 688.17
-    },
     {
       "timestamp": "2026-11-13T06:55:10.173916+00:00",
       "close": 688.17
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-23T02:50:58.879608+00:00",
       "close": 669.19
+    },
+    {
+      "timestamp": "2026-12-23T09:18:58.192210+00:00",
+      "close": 669.19
     }
   ],
   "events": [
@@ -509,6 +509,22 @@
       "timestamp": "2026-12-23T00:30:20+00:00",
       "title": "S&P 500, Nasdaq Drop On Chip Export Jitters, While Futures Gain Ahead Of PCE Data — NVDA, SPCX, BAC, INFQ, COHR In Focus",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-22T23:50:00+00:00",
+      "title": "GDPNow Validates Our 1.5% 2027 GDP Growth Forecast",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-22T22:50:00+00:00",
+      "title": "Two Measures Of Consumer Attitudes: December 2026",
+      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -548,22 +564,6 @@
     {
       "timestamp": "2026-12-22T18:10:21+00:00",
       "title": "Exchange-Traded Funds Lower as US Equities Drop After Midday",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T16:47:24+00:00",
-      "title": "Avoiding A Potential Rug Pull In The AI Boom",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T15:57:00+00:00",
-      "title": "I/O Fund’s Beth Kindig Flagged a Roughly 200-Fold Jump in Anthropic’s Agent Work. Today It’s Dropping 7% as Its Nasdaq-100 Slide Continues",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
