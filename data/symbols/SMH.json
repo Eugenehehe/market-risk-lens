@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T09:18:58.192210+00:00",
+  "generated_at": "2026-12-23T16:45:10.759096+00:00",
   "snapshot": {
     "symbol": "SMH",
-    "price": 443.85,
-    "change_pct": -4.738909278217751
+    "price": 442.9,
+    "change_pct": -0.21403627351583854
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 52,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-13T06:55:10.173916+00:00",
-      "close": 501.73
-    },
     {
       "timestamp": "2026-11-13T15:08:05.973412+00:00",
       "close": 484.15
@@ -502,9 +498,53 @@
     {
       "timestamp": "2026-12-23T09:18:58.192210+00:00",
       "close": 443.85
+    },
+    {
+      "timestamp": "2026-12-23T16:45:10.759096+00:00",
+      "close": 442.9
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-23T10:41:30+00:00",
+      "title": "2 Chip Stocks To Ride AI's Storm",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-23T09:48:45+00:00",
+      "title": "The New AI Chip Bill Just Saved The Memory Bulls' Christmas",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-23T07:30:41+00:00",
+      "title": "The U.S.-China Chip War Is Back",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-23T05:48:59+00:00",
+      "title": "S&P 500: The Crash To Resume In January",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-23T04:06:41+00:00",
+      "title": "Nasdaq Snaps Four-Session Rally as Chip Stocks Fall: Greed Index Remains in ‘Fear’ Zone",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-22T20:18:53+00:00",
       "title": "Oppenheimer Warns Chip Stock Selling May Not Be Over",
@@ -525,46 +565,6 @@
       "timestamp": "2026-12-22T16:10:51+00:00",
       "title": "3 ETFs For Owning AMD Without Making The Same Bet",
       "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T15:10:02+00:00",
-      "title": "3 ETFs That Hold Micron In Very Different Ways",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T14:04:36+00:00",
-      "title": "Congress Passed The Chip Bill, Now The U.S., China, And Europe Are Locked In A Lose-Lose War",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T13:00:56+00:00",
-      "title": "Chip Export Bill: The Market Is Wrong To Sell All Chip Stocks Equally",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T12:21:09+00:00",
-      "title": "Do new U.S. chip export controls create a buy setup or more risk?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T08:30:00+00:00",
-      "title": "3 Signals Pointing To A Potential Stock Market Rebound In 2027",
-      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

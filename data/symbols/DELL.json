@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T09:18:58.192210+00:00",
+  "generated_at": "2026-12-23T16:45:10.759096+00:00",
   "snapshot": {
     "symbol": "DELL",
-    "price": 348.72,
-    "change_pct": -1.9568151147098423
+    "price": 352.32,
+    "change_pct": 1.0323468685478288
   },
   "risk": {
-    "score": 66,
+    "score": 59,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/DELL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-13T06:55:10.173916+00:00",
-      "close": 371.17
-    },
     {
       "timestamp": "2026-11-13T15:08:05.973412+00:00",
       "close": 344.86
@@ -502,13 +498,33 @@
     {
       "timestamp": "2026-12-23T09:18:58.192210+00:00",
       "close": 348.72
+    },
+    {
+      "timestamp": "2026-12-23T16:45:10.759096+00:00",
+      "close": 352.32
     }
   ],
   "events": [
     {
+      "timestamp": "2026-12-23T08:05:24+00:00",
+      "title": "What's Going On With Dell Stock on Wednesday?",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-23T06:17:25+00:00",
       "title": "Jim Cramer Weighs In On 2027 AI Trade: Why Micron Beats SanDisk And Neoclouds Remain Risky",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-23T05:15:06+00:00",
+      "title": "Dell: The Selloff Changed My Mind",
+      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -530,6 +546,14 @@
       "sentiment": 0
     },
     {
+      "timestamp": "2026-12-23T00:42:14+00:00",
+      "title": "Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla’s 743% Rally in 2020, Says Market Commentator: Here’s What’s Driving It",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-22T20:08:49+00:00",
       "title": "Can Dell Technologies (DELL) Justify Its Price On Cash Flow?",
       "source": "Yahoo",
@@ -540,30 +564,6 @@
     {
       "timestamp": "2026-12-22T19:10:04+00:00",
       "title": "Apple Stock At $337.76: Own More Than You Think?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T18:02:55+00:00",
-      "title": "The Best Stock in the S&P 500 This Year Is Up 733%, and It Isn’t an AI Stock",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T18:01:11+00:00",
-      "title": "Super Micro Falls 2% on “Most Comprehensive” Chip Export Curbs",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T17:30:04+00:00",
-      "title": "What Must Be True To Buy IBM Stock Now?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

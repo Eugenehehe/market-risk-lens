@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T09:18:58.192210+00:00",
+  "generated_at": "2026-12-23T16:45:10.759096+00:00",
   "snapshot": {
     "symbol": "TSM",
-    "price": 347.09,
-    "change_pct": -3.05831750642388
+    "price": 344.91,
+    "change_pct": -0.6280791725488899
   },
   "risk": {
-    "score": 75,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 56,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/TSM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-13T06:55:10.173916+00:00",
-      "close": 405.49
-    },
     {
       "timestamp": "2026-11-13T15:08:05.973412+00:00",
       "close": 397.49
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-23T09:18:58.192210+00:00",
       "close": 347.09
+    },
+    {
+      "timestamp": "2026-12-23T16:45:10.759096+00:00",
+      "close": 344.91
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-23T02:40:47+00:00",
-      "title": "TSMC: A Strong Buy As The 2nm Ramp Defies Margin Pressure",
+      "timestamp": "2026-12-23T11:40:11+00:00",
+      "title": "Taiwan Semiconductor Manufacturing Company Limited Reports Monthly Operational and Corporate Updates for November 2026",
+      "source": "Fintel",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-23T11:20:45+00:00",
+      "title": "Elon Musk sends strong signal to SpaceX stock investors",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-23T11:20:09+00:00",
+      "title": "Cathie Wood Dumps Nearly $49 Million in Nvidia Stock",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-23T10:24:35+00:00",
+      "title": "‘So Laughable’: Bill Gates Says US Policy Let China Have ‘Massive Access’ to Nvidia Chips Despite Official Restrictions",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-23T08:35:07+00:00",
+      "title": "The “Hellish Scenario” Is a Bad Earnings Report From Anthropic, per the FT’s Robert Armstrong",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-23T07:30:41+00:00",
+      "title": "The U.S.-China Chip War Is Back",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-23T00:12:57+00:00",
-      "title": "Taiwan Semiconductor Manufacturing (TSM) Stock Looks Fairly Valued Despite Its Texas Chip Campus",
-      "source": "Yahoo",
+      "timestamp": "2026-12-23T04:08:58+00:00",
+      "title": "Trump to Veto Chip Export Restrictions Bill? President Warns Curbs Could Hurt Semiconductor Stocks 'Very Substantially'",
+      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-23T00:03:39+00:00",
-      "title": "TSMC’s Stock Market Dominance is Getting Hard to Ignore",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T23:31:42+00:00",
-      "title": "Trump signals skepticism on chip export bill in WSJ interview",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T21:45:05+00:00",
-      "title": "TSMC (TSM) Suffers a Larger Drop Than the General Market: Key Insights",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T20:37:35+00:00",
-      "title": "Tracking Lone Pine Capital Portfolio - Q3 2026 Update",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T20:12:35+00:00",
-      "title": "China Is 9% of TSMC's Sales. Its Forecast Is the Bigger Test",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T16:54:45+00:00",
-      "title": "Michael Burry Ditched His NVIDIA Calls in Less Than a Week. Today It’s Sliding 4% as Congress Sends China Chip Curbs to Trump",
+      "timestamp": "2026-12-23T03:38:29+00:00",
+      "title": "Asia stocks mixed as traders weigh U.S. chip curbs, await PCE inflation",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
