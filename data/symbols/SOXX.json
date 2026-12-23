@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T16:45:10.759096+00:00",
+  "generated_at": "2026-12-23T21:38:12.720768+00:00",
   "snapshot": {
     "symbol": "SOXX",
-    "price": 140.4,
-    "change_pct": -0.1493492639214944
+    "price": 143.13,
+    "change_pct": 1.7921911670577995
   },
   "risk": {
-    "score": 52,
+    "score": 65,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-13T15:08:05.973412+00:00",
-      "close": 148.57
-    },
     {
       "timestamp": "2026-11-13T21:24:51.949799+00:00",
       "close": 149.3
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-23T16:45:10.759096+00:00",
       "close": 140.4
+    },
+    {
+      "timestamp": "2026-12-23T21:38:12.720768+00:00",
+      "close": 143.13
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-23T11:39:31+00:00",
+      "title": "Here's How Low The AI Trade Could Go",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-23T11:12:00+00:00",
       "title": "Trump says chip export bill will likely cause trade war: WSJ",
@@ -557,14 +565,6 @@
       "timestamp": "2026-12-22T16:40:00+00:00",
       "title": "The Biggest Investment Themes Of 2026 And What Comes Next In 2027",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T16:12:49+00:00",
-      "title": "Stocks Decline as US Export Restrictions Weigh on Chipmakers",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

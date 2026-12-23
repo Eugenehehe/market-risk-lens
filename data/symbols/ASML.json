@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-23T16:45:10.759096+00:00",
+  "generated_at": "2026-12-23T21:38:12.720768+00:00",
   "snapshot": {
     "symbol": "ASML",
-    "price": 1347,
-    "change_pct": -0.22222222222222365
+    "price": 1365.01,
+    "change_pct": 1.1118518518518528
   },
   "risk": {
-    "score": 52,
+    "score": 59,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ASML"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-13T15:08:05.973412+00:00",
-      "close": 1484.07
-    },
     {
       "timestamp": "2026-11-13T21:24:51.949799+00:00",
       "close": 1495.16
@@ -502,9 +498,29 @@
     {
       "timestamp": "2026-12-23T16:45:10.759096+00:00",
       "close": 1347
+    },
+    {
+      "timestamp": "2026-12-23T21:38:12.720768+00:00",
+      "close": 1365.01
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-23T19:58:12+00:00",
+      "title": "Oppenheimer Warns Chip Investors Are Overlooking Big Risk",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-23T18:39:51+00:00",
+      "title": "ASML Reportedly Lobbying Congress To Soften MATCH Act Enforcement After Chip Bill Passes",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-23T15:56:02+00:00",
       "title": "ASML Bears Have Cramer’s Ear, Yet I’m Still Buying the Pullback",
@@ -538,33 +554,17 @@
       "sentiment": 0
     },
     {
+      "timestamp": "2026-12-23T11:39:31+00:00",
+      "title": "Here's How Low The AI Trade Could Go",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-23T11:10:41+00:00",
       "title": "Nvidia and AMD Lead Chip Stocks Sell-Off as Congress Targets China Chip Exports",
       "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T10:51:56+00:00",
-      "title": "European stocks inch higher as oil price slide lifts travel stocks",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T10:35:45+00:00",
-      "title": "Why Is Sandisk Stock Falling Wednesday?",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T10:27:57+00:00",
-      "title": "What's Going On With Hut 8 Stock on Wednesday?",
-      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

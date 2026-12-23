@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T16:45:10.759096+00:00",
+  "generated_at": "2026-12-23T21:38:12.720768+00:00",
   "snapshot": {
     "symbol": "DELL",
-    "price": 352.32,
-    "change_pct": 1.0323468685478288
+    "price": 360.77,
+    "change_pct": 3.4554943794448123
   },
   "risk": {
-    "score": 59,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 76,
+    "label": "高風險：價格波動、事件或期權結構偏緊"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/DELL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-13T15:08:05.973412+00:00",
-      "close": 344.86
-    },
     {
       "timestamp": "2026-11-13T21:24:51.949799+00:00",
       "close": 344.53
@@ -502,9 +498,29 @@
     {
       "timestamp": "2026-12-23T16:45:10.759096+00:00",
       "close": 352.32
+    },
+    {
+      "timestamp": "2026-12-23T21:38:12.720768+00:00",
+      "close": 360.77
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-23T18:20:25+00:00",
+      "title": "Dell Is Up 173% in 2026 but 41% Off Its High: Take Profits, or Buy More?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-23T15:04:00+00:00",
+      "title": "DELL's PC Growth Faces Pressure From Apple and HP: What's Ahead?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-23T08:05:24+00:00",
       "title": "What's Going On With Dell Stock on Wednesday?",
@@ -549,22 +565,6 @@
       "timestamp": "2026-12-23T00:42:14+00:00",
       "title": "Moderna Is on Track for the Biggest S&P 500 Stock Gain Since Tesla’s 743% Rally in 2020, Says Market Commentator: Here’s What’s Driving It",
       "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T20:08:49+00:00",
-      "title": "Can Dell Technologies (DELL) Justify Its Price On Cash Flow?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-22T19:10:04+00:00",
-      "title": "Apple Stock At $337.76: Own More Than You Think?",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
