@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T15:47:19.820784+00:00",
+  "generated_at": "2026-12-24T20:54:18.585338+00:00",
   "snapshot": {
     "symbol": "ORCL",
-    "price": 119.72,
-    "change_pct": 1.61262943473095
+    "price": 120.07,
+    "change_pct": 1.9096927516550677
   },
   "risk": {
-    "score": 63,
+    "score": 66,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ORCL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-14T14:56:43.842449+00:00",
-      "close": 125.35
-    },
     {
       "timestamp": "2026-11-14T19:49:21.469674+00:00",
       "close": 125.35
@@ -502,9 +498,45 @@
     {
       "timestamp": "2026-12-24T15:47:19.820784+00:00",
       "close": 119.72
+    },
+    {
+      "timestamp": "2026-12-24T20:54:18.585338+00:00",
+      "close": 120.07
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-24T19:17:45+00:00",
+      "title": "Oracle Stock Rises With $638 Billion in Contracts. When Does the Cash Arrive?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-24T18:05:04+00:00",
+      "title": "Will Oracle Stock Recover After Losing Half Its Value?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-24T15:23:52+00:00",
+      "title": "Sam Altman Wants a Federal Agency to Cap How Smart AI Can Get",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-24T14:18:06+00:00",
+      "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-24T13:36:09+00:00",
       "title": "S&P 500 Premarket Gainers: HOOD, TT, COIN and ORCL Rise Ahead of US Session",
@@ -533,38 +565,6 @@
       "timestamp": "2026-12-24T10:19:26+00:00",
       "title": "Dan Ives Says Google Is Turning Its AI Chips Into ‘Merchant Silicon.’ Nvidia Should Pay Attention",
       "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-24T08:15:00+00:00",
-      "title": "Another Lost Decade? I'm Not Convinced But Here's How You Can Prepare",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-24T07:58:58+00:00",
-      "title": "Nvidia: Replacing Chinese Demand Comes At A Cost (Rating Downgrade)",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-24T07:25:37+00:00",
-      "title": "Oracle: The Fears Are Overblown",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-24T06:29:50+00:00",
-      "title": "Energy Stocks Still Look Cheap Heading Into 2027",
-      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

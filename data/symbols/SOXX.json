@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T15:47:19.820784+00:00",
+  "generated_at": "2026-12-24T20:54:18.585338+00:00",
   "snapshot": {
     "symbol": "SOXX",
-    "price": 143.18,
-    "change_pct": 0.03493327744010788
+    "price": 141.79,
+    "change_pct": -0.936211835394396
   },
   "risk": {
-    "score": 51,
+    "score": 58,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-14T14:56:43.842449+00:00",
-      "close": 149.3
-    },
     {
       "timestamp": "2026-11-14T19:49:21.469674+00:00",
       "close": 149.3
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-24T15:47:19.820784+00:00",
       "close": 143.18
+    },
+    {
+      "timestamp": "2026-12-24T20:54:18.585338+00:00",
+      "close": 141.79
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-24T12:05:00+00:00",
+      "title": "A Geopolitical Year Ahead",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-24T10:05:01+00:00",
       "title": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
@@ -557,14 +565,6 @@
       "timestamp": "2026-12-23T11:39:31+00:00",
       "title": "Here's How Low The AI Trade Could Go",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T11:12:00+00:00",
-      "title": "Trump says chip export bill will likely cause trade war: WSJ",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
