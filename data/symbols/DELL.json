@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-24T08:20:11.791885+00:00",
+  "generated_at": "2026-12-24T15:47:19.820784+00:00",
   "snapshot": {
     "symbol": "DELL",
-    "price": 360.77,
-    "change_pct": 3.4554943794448123
+    "price": 371.25,
+    "change_pct": 2.9048978573606554
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 74,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/DELL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-14T07:59:16.560673+00:00",
-      "close": 344.53
-    },
     {
       "timestamp": "2026-11-14T14:56:43.842449+00:00",
       "close": 344.53
@@ -502,9 +498,37 @@
     {
       "timestamp": "2026-12-24T08:20:11.791885+00:00",
       "close": 360.77
+    },
+    {
+      "timestamp": "2026-12-24T15:47:19.820784+00:00",
+      "close": 371.25
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-24T13:00:00+00:00",
+      "title": "Moderna's 700% moonshot and Nvidia's $1.2 trillion free fall are making 2026 the stock market's wildest ride in years",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-24T12:17:31+00:00",
+      "title": "Super Micro Just Gained 19% in a Week: Take Profits, or Buy More?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-24T12:10:28+00:00",
+      "title": "What Is Driving Dell Stock's Wild Year?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-24T06:19:38+00:00",
       "title": "AI Billionaire Winners And Losers Of 2026: Musk, Bezos, Dell Add Over $520B, But Ellison Loses A Third Of His Fortune",
@@ -538,33 +562,9 @@
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-23T19:57:13+00:00",
-      "title": "Super Micro Computer Has Surged 29% in a Week, Including 5% Today. What Will It Take to Get SMCI Stock Back to $43?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T18:20:25+00:00",
-      "title": "Dell Is Up 173% in 2026 but 41% Off Its High: Take Profits, or Buy More?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T15:04:00+00:00",
-      "title": "DELL's PC Growth Faces Pressure From Apple and HP: What's Ahead?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T08:58:28+00:00",
-      "title": "Jensen Huang: Outside Language, “We Define the Frontier.” That Gives Every Company a Reason to Buy Its Own GPUs",
-      "source": "Yahoo",
+      "timestamp": "2026-12-23T20:05:57+00:00",
+      "title": "S&P 500 Top Movers: Gainers and Decliners in Dec. 23, 2026 US Session",
+      "source": "ChartMill",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

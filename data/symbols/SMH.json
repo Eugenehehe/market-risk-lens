@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T08:20:11.791885+00:00",
+  "generated_at": "2026-12-24T15:47:19.820784+00:00",
   "snapshot": {
     "symbol": "SMH",
-    "price": 451.68,
-    "change_pct": 1.7641094964514936
+    "price": 452.3,
+    "change_pct": 0.1372653205809371
   },
   "risk": {
-    "score": 65,
+    "score": 52,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-14T07:59:16.560673+00:00",
-      "close": 486.75
-    },
     {
       "timestamp": "2026-11-14T14:56:43.842449+00:00",
       "close": 486.75
@@ -502,9 +498,37 @@
     {
       "timestamp": "2026-12-24T08:20:11.791885+00:00",
       "close": 451.68
+    },
+    {
+      "timestamp": "2026-12-24T15:47:19.820784+00:00",
+      "close": 452.3
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-24T11:13:30+00:00",
+      "title": "China Trade, Oil Outlooks Lift Wall Street Pre-Bell; Asia, Europe Up",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-24T09:35:00+00:00",
+      "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, CTRX in Focus (UPDATED)",
+      "source": "Benzinga",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-24T08:31:38+00:00",
+      "title": "Sorry, Wall Street: Nvidia's GPUs Are Not The Biggest AI Chip Story Of 2027",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-23T20:32:22+00:00",
       "title": "Chip Stocks Have Swung 5% or More in a Day 33 Times in 2026. In 2008, It Happened 23 Times",
@@ -540,30 +564,6 @@
     {
       "timestamp": "2026-12-23T11:39:31+00:00",
       "title": "Here's How Low The AI Trade Could Go",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T10:41:30+00:00",
-      "title": "2 Chip Stocks To Ride AI's Storm",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T09:48:45+00:00",
-      "title": "The New AI Chip Bill Just Saved The Memory Bulls' Christmas",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T07:30:41+00:00",
-      "title": "The U.S.-China Chip War Is Back",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,

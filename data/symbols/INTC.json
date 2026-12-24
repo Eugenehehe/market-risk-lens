@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T08:20:11.791885+00:00",
+  "generated_at": "2026-12-24T15:47:19.820784+00:00",
   "snapshot": {
     "symbol": "INTC",
-    "price": 58,
-    "change_pct": 1.9869878670652374
+    "price": 57.93,
+    "change_pct": -0.12068965517241237
   },
   "risk": {
-    "score": 66,
+    "score": 51,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/INTC"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-14T07:59:16.560673+00:00",
-      "close": 59.66
-    },
     {
       "timestamp": "2026-11-14T14:56:43.842449+00:00",
       "close": 59.66
@@ -502,9 +498,29 @@
     {
       "timestamp": "2026-12-24T08:20:11.791885+00:00",
       "close": 58
+    },
+    {
+      "timestamp": "2026-12-24T15:47:19.820784+00:00",
+      "close": 57.93
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-24T13:38:01+00:00",
+      "title": "Alphabet Has One of the Cheapest AI Valuations in Big Tech. Here's What the Market Is Missing.",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-24T10:55:34+00:00",
+      "title": "Intel Has 72% of Its Stock Portfolio in Mobileye Global. The Stock Has Tumbled 36% Since Sept. 30",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-24T04:54:02+00:00",
       "title": "Chinese Tech Giants Reportedly Committed to Buy Over 2 Million of Intel's New Chips. Here's What I Think of the Stock Now.",
@@ -538,32 +554,16 @@
       "sentiment": 0
     },
     {
+      "timestamp": "2026-12-23T19:05:40+00:00",
+      "title": "Most-Active S&P 500 Stocks: NVIDIA Leads Volume, SMCI Top Gainer on December 23",
+      "source": "ChartMill",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-23T18:10:04+00:00",
       "title": "Why Did Marvell Stock Fall On Tuesday?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T17:50:12+00:00",
-      "title": "AMD CEO Lisa Su Sold $16 Million of Stock Last Week. Shares Have Climbed 14% in a Week and Are Up 121% This Year",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T17:14:20+00:00",
-      "title": "Is Broadcom Paying You Enough For The Swings?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T16:09:04+00:00",
-      "title": "Why Tencent Fans Might Look At ETFs After Intel Chip News",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

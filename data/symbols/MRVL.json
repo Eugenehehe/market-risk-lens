@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-24T08:20:11.791885+00:00",
+  "generated_at": "2026-12-24T15:47:19.820784+00:00",
   "snapshot": {
     "symbol": "MRVL",
-    "price": 164.58,
-    "change_pct": 1.8881941435027638
+    "price": 162.23,
+    "change_pct": -1.4278770202940994
   },
   "risk": {
-    "score": 66,
+    "score": 62,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/MRVL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-14T07:59:16.560673+00:00",
-      "close": 156.76
-    },
     {
       "timestamp": "2026-11-14T14:56:43.842449+00:00",
       "close": 156.76
@@ -502,9 +498,29 @@
     {
       "timestamp": "2026-12-24T08:20:11.791885+00:00",
       "close": 164.58
+    },
+    {
+      "timestamp": "2026-12-24T15:47:19.820784+00:00",
+      "close": 162.23
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-24T12:30:02+00:00",
+      "title": "Here's How Much a $1000 Investment in Marvell Technology Made 10 Years Ago Would Be Worth Today",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-24T09:26:01+00:00",
+      "title": "Nvidia’s Next Big Catalyst Has Arrived, Making the Stock a No-Brainer Buy Right Now",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-23T18:40:08+00:00",
       "title": "What Is Driving Cerebras Stock?",
@@ -548,22 +564,6 @@
     {
       "timestamp": "2026-12-23T15:02:01+00:00",
       "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus in Morning Trading",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T14:10:26+00:00",
-      "title": "China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt — Flags COHR As Most Exposed To Optical Supply Curbs",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T13:55:02+00:00",
-      "title": "Wall Street Analysts See a 53.09% Upside in Marvell (MRVL): Can the Stock Really Move This High?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
