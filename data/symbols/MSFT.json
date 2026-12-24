@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T01:54:54.575013+00:00",
+  "generated_at": "2026-12-24T08:20:11.791885+00:00",
   "snapshot": {
     "symbol": "MSFT",
     "price": 460.21,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/MSFT"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-14T01:35:08.963289+00:00",
-      "close": 523.88
-    },
     {
       "timestamp": "2026-11-14T07:59:16.560673+00:00",
       "close": 523.88
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-24T01:54:54.575013+00:00",
       "close": 460.21
+    },
+    {
+      "timestamp": "2026-12-24T08:20:11.791885+00:00",
+      "close": 460.21
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-24T02:36:51+00:00",
+      "title": "Any Investor Could Have Made Money on Palo Alto’s Earnings, If They Looked",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-23T22:47:00+00:00",
       "title": "ChatGPT faces backlash over a change to its $20 subscription",
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-23T20:30:03+00:00",
       "title": "Leaving Nvidia? What To Decide About Your Company Stock",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T19:11:04+00:00",
-      "title": "Google Tackles a Hidden Threat to Its AI Ambitions",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
