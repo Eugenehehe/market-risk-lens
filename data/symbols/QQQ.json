@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T15:10:59.704597+00:00",
+  "generated_at": "2026-12-25T20:34:12.534071+00:00",
   "snapshot": {
     "symbol": "QQQ",
     "price": 680.88,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/QQQ"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-15T10:39:21.170559+00:00",
-      "close": 679.89
-    },
     {
       "timestamp": "2026-11-15T17:24:16.237051+00:00",
       "close": 679.89
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-25T15:10:59.704597+00:00",
       "close": 680.88
+    },
+    {
+      "timestamp": "2026-12-25T20:34:12.534071+00:00",
+      "close": 680.88
     }
   ],
   "events": [
@@ -509,6 +509,14 @@
       "timestamp": "2026-12-25T11:11:01+00:00",
       "title": "$10,000 In A Savings Account Earned Just $37 In 2026. It Still Beat Bitcoin, Gold And Several Big Tech Stocks.",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-25T10:15:15+00:00",
+      "title": "I'm Staying Long Through The Chip Ban",
+      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -557,14 +565,6 @@
       "timestamp": "2026-12-24T14:56:34+00:00",
       "title": "Anthropic's 119% Stock Rebound: How QQQ, QQQM Investors Are Cashing in",
       "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-24T14:18:06+00:00",
-      "title": "Nasdaq Composite Today: Trade Truce Spurs Tech Before the Opening Bell",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
