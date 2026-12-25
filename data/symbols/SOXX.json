@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-24T20:54:18.585338+00:00",
+  "generated_at": "2026-12-25T01:04:10.980743+00:00",
   "snapshot": {
     "symbol": "SOXX",
-    "price": 141.79,
-    "change_pct": -0.936211835394396
+    "price": 141.76,
+    "change_pct": -0.9571718018584585
   },
   "risk": {
     "score": 58,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-14T19:49:21.469674+00:00",
-      "close": 149.3
-    },
     {
       "timestamp": "2026-11-14T23:26:20.653604+00:00",
       "close": 149.3
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-24T20:54:18.585338+00:00",
       "close": 141.79
+    },
+    {
+      "timestamp": "2026-12-25T01:04:10.980743+00:00",
+      "close": 141.76
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-24T17:42:48+00:00",
+      "title": "JPMorgan Says Broadcom Is a Top Semiconductor Pick for 2027. What This Means for AVGO Stock",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-24T12:05:00+00:00",
       "title": "A Geopolitical Year Ahead",
@@ -557,14 +565,6 @@
       "timestamp": "2026-12-23T12:32:29+00:00",
       "title": "AMD Stock Forecast: Tight CPU Supply Meets Export-Control Risks",
       "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T11:39:31+00:00",
-      "title": "Here's How Low The AI Trade Could Go",
-      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
