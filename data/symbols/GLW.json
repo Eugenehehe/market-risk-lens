@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-25T01:04:10.980743+00:00",
+  "generated_at": "2026-12-25T07:37:20.931102+00:00",
   "snapshot": {
     "symbol": "GLW",
     "price": 107.11,
     "change_pct": -1.82401466544454
   },
   "risk": {
-    "score": 59,
+    "score": 61,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/GLW"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-14T23:26:20.653604+00:00",
-      "close": 114.08
-    },
     {
       "timestamp": "2026-11-15T02:57:57.578747+00:00",
       "close": 114.08
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-25T01:04:10.980743+00:00",
       "close": 107.11
+    },
+    {
+      "timestamp": "2026-12-25T07:37:20.931102+00:00",
+      "close": 107.11
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-24T23:37:40+00:00",
+      "title": "UTG: AI Needs Electricity",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-24T15:50:05+00:00",
       "title": "Is Amphenol Stock Priced Right Against Its Peers?",
