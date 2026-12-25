@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T07:37:20.931102+00:00",
+  "generated_at": "2026-12-25T15:10:59.704597+00:00",
   "snapshot": {
     "symbol": "SOXX",
-    "price": 141.76,
-    "change_pct": -0.9571718018584585
+    "price": 141.79,
+    "change_pct": -0.936211835394396
   },
   "risk": {
     "score": 58,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-15T02:57:57.578747+00:00",
-      "close": 149.3
-    },
     {
       "timestamp": "2026-11-15T10:39:21.170559+00:00",
       "close": 149.3
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-25T07:37:20.931102+00:00",
       "close": 141.76
+    },
+    {
+      "timestamp": "2026-12-25T15:10:59.704597+00:00",
+      "close": 141.79
     }
   ],
   "events": [
@@ -509,6 +509,14 @@
       "timestamp": "2026-12-24T17:42:48+00:00",
       "title": "JPMorgan Says Broadcom Is a Top Semiconductor Pick for 2027. What This Means for AVGO Stock",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-24T13:08:33+00:00",
+      "title": "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today",
+      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -557,14 +565,6 @@
       "timestamp": "2026-12-23T13:00:00+00:00",
       "title": "Are Semiconductor ETFs at Risk as US Congress Curbs AI Chip Exports?",
       "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T12:32:29+00:00",
-      "title": "AMD Stock Forecast: Tight CPU Supply Meets Export-Control Risks",
-      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
