@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T06:33:41.305406+00:00",
+  "generated_at": "2026-12-26T13:40:41.803813+00:00",
   "snapshot": {
     "symbol": "SMH",
     "price": 448.65,
     "change_pct": -0.6708289054197736
   },
   "risk": {
-    "score": 48,
-    "label": "低到中風險：暫無明顯異常"
+    "score": 52,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-16T01:47:25.994870+00:00",
-      "close": 486.75
-    },
     {
       "timestamp": "2026-11-16T08:38:12.635594+00:00",
       "close": 486.75
@@ -502,9 +498,29 @@
     {
       "timestamp": "2026-12-26T06:33:41.305406+00:00",
       "close": 448.65
+    },
+    {
+      "timestamp": "2026-12-26T13:40:41.803813+00:00",
+      "close": 448.65
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-26T07:18:57+00:00",
+      "title": "My 2027 Outlook: A Major Market Pivot Is Coming",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-26T05:33:18+00:00",
+      "title": "Memory Will Lead AI In 2027: 2 Strong Picks To Ride The Wave",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-24T12:05:00+00:00",
       "title": "A Geopolitical Year Ahead",

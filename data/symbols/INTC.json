@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:33:41.305406+00:00",
+  "generated_at": "2026-12-26T13:40:41.803813+00:00",
   "snapshot": {
     "symbol": "INTC",
     "price": 57.07,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/INTC"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-16T01:47:25.994870+00:00",
-      "close": 59.66
-    },
     {
       "timestamp": "2026-11-16T08:38:12.635594+00:00",
       "close": 59.66
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-26T06:33:41.305406+00:00",
       "close": 57.07
+    },
+    {
+      "timestamp": "2026-12-26T13:40:41.803813+00:00",
+      "close": 57.07
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-26T06:44:10+00:00",
+      "title": "What Moved Markets This Week",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-25T15:38:42+00:00",
       "title": "New Nancy Pelosi? A Congresswoman Just Disclosed 3,013 Stock Trades at Once",
@@ -557,14 +565,6 @@
       "timestamp": "2026-12-24T19:05:43+00:00",
       "title": "Most-Active S&P 500 Stocks on December 24",
       "source": "ChartMill",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-24T16:40:05+00:00",
-      "title": "Don't Buy IonQ Stock Just Because It Looks Cheap",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
