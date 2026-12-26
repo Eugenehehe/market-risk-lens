@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T18:25:35.965853+00:00",
+  "generated_at": "2026-12-26T22:15:55.799771+00:00",
   "snapshot": {
     "symbol": "SPY",
     "price": 740.23,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SPY"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-16T18:55:01.457035+00:00",
-      "close": 741.63
-    },
     {
       "timestamp": "2026-11-17T02:18:37.363211+00:00",
       "close": 739.95
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-26T18:25:35.965853+00:00",
       "close": 740.23
+    },
+    {
+      "timestamp": "2026-12-26T22:15:55.799771+00:00",
+      "close": 740.23
     }
   ],
   "events": [
@@ -509,6 +509,14 @@
       "timestamp": "2026-12-26T17:43:36+00:00",
       "title": "Regional Bank Stocks Just Hit Their Weakest Point vs. the S&P 500 in KRE’s 20-Year History",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-26T16:08:31+00:00",
+      "title": "Weekly Indicators: Little Change On The Surface",
+      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-26T08:00:00+00:00",
       "title": "How I Use Capital-Efficient ETFs Like NTSX And RSST",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-26T07:49:39+00:00",
-      "title": "Trump Struck Twice On A Saturday; A Cuba Weekend Could Be Coming Next",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
