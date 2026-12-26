@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-25T20:34:12.534071+00:00",
+  "generated_at": "2026-12-26T00:32:04.072716+00:00",
   "snapshot": {
     "symbol": "SMH",
-    "price": 448.69,
-    "change_pct": -0.661973078285516
+    "price": 448.65,
+    "change_pct": -0.6708289054197736
   },
   "risk": {
-    "score": 56,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 48,
+    "label": "低到中風險：暫無明顯異常"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-15T17:24:16.237051+00:00",
-      "close": 486.75
-    },
     {
       "timestamp": "2026-11-15T21:57:53.413932+00:00",
       "close": 486.75
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-25T20:34:12.534071+00:00",
       "close": 448.69
+    },
+    {
+      "timestamp": "2026-12-26T00:32:04.072716+00:00",
+      "close": 448.65
     }
   ],
   "events": [
@@ -533,38 +533,6 @@
       "timestamp": "2026-12-24T08:31:38+00:00",
       "title": "Sorry, Wall Street: Nvidia's GPUs Are Not The Biggest AI Chip Story Of 2027",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T20:32:22+00:00",
-      "title": "Chip Stocks Have Swung 5% or More in a Day 33 Times in 2026. In 2008, It Happened 23 Times",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T17:33:57+00:00",
-      "title": "I Called The AI Bottlenecks Of 2026, Here Are My 2027 Picks",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T15:09:17+00:00",
-      "title": "Which Funds With Semiconductor Exposure Fit Big Techs AI Buildout?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-23T13:00:00+00:00",
-      "title": "Are Semiconductor ETFs at Risk as US Congress Curbs AI Chip Exports?",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

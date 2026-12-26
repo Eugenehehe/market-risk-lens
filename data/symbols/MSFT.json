@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-25T20:34:12.534071+00:00",
+  "generated_at": "2026-12-26T00:32:04.072716+00:00",
   "snapshot": {
     "symbol": "MSFT",
-    "price": 466.67,
-    "change_pct": 1.4037070033245724
+    "price": 466.63,
+    "change_pct": 1.3950153190934511
   },
   "risk": {
     "score": 62,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/MSFT"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-15T17:24:16.237051+00:00",
-      "close": 523.88
-    },
     {
       "timestamp": "2026-11-15T21:57:53.413932+00:00",
       "close": 523.88
@@ -502,12 +498,24 @@
     {
       "timestamp": "2026-12-25T20:34:12.534071+00:00",
       "close": 466.67
+    },
+    {
+      "timestamp": "2026-12-26T00:32:04.072716+00:00",
+      "close": 466.63
     }
   ],
   "events": [
     {
       "timestamp": "2026-12-25T19:07:40+00:00",
       "title": "Is Microsoft (MSFT) Fully Valued Following Its Bosch AI Partnership?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-25T17:55:56+00:00",
+      "title": "Opinion: AI’s Capex Boom Will Probably “Crest” by End of 2027, per Gary Gensler. That’s a Warning for Nvidia Holders",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-25T15:50:30+00:00",
       "title": "Sam Altman: OpenAI Has “Substantially Slowed” Its Capability Gains. That’s a Problem for Microsoft",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-25T14:50:45+00:00",
-      "title": "Azure Acceleration Strengthens Microsoft Corp.’s (MSFT) Performance",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
