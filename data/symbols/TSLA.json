@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T19:20:51.247632+00:00",
+  "generated_at": "2026-12-27T23:01:16.587070+00:00",
   "snapshot": {
     "symbol": "TSLA",
     "price": 393.52,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/TSLA"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-18T09:16:43.180562+00:00",
-      "close": 380.11
-    },
     {
       "timestamp": "2026-11-18T18:12:01.116044+00:00",
       "close": 383.04
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-27T19:20:51.247632+00:00",
       "close": 393.52
+    },
+    {
+      "timestamp": "2026-12-27T23:01:16.587070+00:00",
+      "close": 393.52
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-27T21:20:33+00:00",
+      "title": "Musk: Model Y Is “the Best-Selling Car in the World.” Europe Now Agrees, and Q4 Deliveries Should Show It",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-27T17:20:31+00:00",
       "title": "Tesla Sold Its First Cybercab for $29,990. Now January 2 Deliveries Have to Clear 477,000",
@@ -557,14 +565,6 @@
       "timestamp": "2026-12-27T05:53:53+00:00",
       "title": "Wall Street Week Ahead",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-27T05:09:54+00:00",
-      "title": "Tesla Stock And 2 China Exposed Shares Worth A Closer Look",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
