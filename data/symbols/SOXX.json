@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-27T07:47:37.725341+00:00",
+  "generated_at": "2026-12-27T14:53:04.617646+00:00",
   "snapshot": {
     "symbol": "SOXX",
     "price": 141.76,
     "change_pct": -0.9571718018584585
   },
   "risk": {
-    "score": 48,
-    "label": "低到中風險：暫無明顯異常"
+    "score": 50,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-17T19:28:49.818465+00:00",
-      "close": 139.5
-    },
     {
       "timestamp": "2026-11-18T01:49:32.251854+00:00",
       "close": 141.46
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-27T07:47:37.725341+00:00",
       "close": 141.76
+    },
+    {
+      "timestamp": "2026-12-27T14:53:04.617646+00:00",
+      "close": 141.76
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-27T11:40:02+00:00",
+      "title": "Worried About a Recession? 2 Dividend Stocks Investors Can Count on No Matter What 2027 Brings",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-26T14:37:33+00:00",
       "title": "Intel Stock Is Having Its Worst Quarter Since at Least 1980",
