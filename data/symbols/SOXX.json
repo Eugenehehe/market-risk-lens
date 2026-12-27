@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T22:15:55.799771+00:00",
+  "generated_at": "2026-12-27T01:40:32.779593+00:00",
   "snapshot": {
     "symbol": "SOXX",
     "price": 141.76,
     "change_pct": -0.9571718018584585
   },
   "risk": {
-    "score": 56,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 48,
+    "label": "低到中風險：暫無明顯異常"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-17T02:18:37.363211+00:00",
-      "close": 141.22
-    },
     {
       "timestamp": "2026-11-17T10:51:30.791623+00:00",
       "close": 141.22
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-26T22:15:55.799771+00:00",
       "close": 141.76
+    },
+    {
+      "timestamp": "2026-12-27T01:40:32.779593+00:00",
+      "close": 141.76
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-26T14:37:33+00:00",
+      "title": "Intel Stock Is Having Its Worst Quarter Since at Least 1980",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-26T07:18:57+00:00",
       "title": "My 2027 Outlook: A Major Market Pivot Is Coming",
@@ -517,46 +525,6 @@
       "timestamp": "2026-12-26T05:33:18+00:00",
       "title": "Memory Will Lead AI In 2027: 2 Strong Picks To Ride The Wave",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-24T17:42:48+00:00",
-      "title": "JPMorgan Says Broadcom Is a Top Semiconductor Pick for 2027. What This Means for AVGO Stock",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-24T13:08:33+00:00",
-      "title": "Santa Rally Lands on Wall Street, Bitcoin Jumps 6%: Stock Market Today",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-24T12:05:00+00:00",
-      "title": "A Geopolitical Year Ahead",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-24T10:05:01+00:00",
-      "title": "The AI Sell-Off Is Sending Shockwaves Through Tech ETFs. History Says Investors Who Do This 1 Thing Will Come Out Ahead.",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-24T09:43:10+00:00",
-      "title": "Firewall Fever Hits Wall Street — Q4 Belonged to Cybersecurity Stocks",
-      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

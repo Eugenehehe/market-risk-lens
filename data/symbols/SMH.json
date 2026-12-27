@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-26T22:15:55.799771+00:00",
+  "generated_at": "2026-12-27T01:40:32.779593+00:00",
   "snapshot": {
     "symbol": "SMH",
     "price": 448.65,
     "change_pct": -0.6708289054197736
   },
   "risk": {
-    "score": 52,
-    "label": "中等風險：需要跨市場與期權牆確認"
+    "score": 44,
+    "label": "低到中風險：暫無明顯異常"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-17T02:18:37.363211+00:00",
-      "close": 461.9
-    },
     {
       "timestamp": "2026-11-17T10:51:30.791623+00:00",
       "close": 461.9
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-26T22:15:55.799771+00:00",
       "close": 448.65
+    },
+    {
+      "timestamp": "2026-12-27T01:40:32.779593+00:00",
+      "close": 448.65
     }
   ],
   "events": [
@@ -516,38 +516,6 @@
     {
       "timestamp": "2026-12-26T05:33:18+00:00",
       "title": "Memory Will Lead AI In 2027: 2 Strong Picks To Ride The Wave",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-24T12:05:00+00:00",
-      "title": "A Geopolitical Year Ahead",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-24T11:13:30+00:00",
-      "title": "China Trade, Oil Outlooks Lift Wall Street Pre-Bell; Asia, Europe Up",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-24T09:35:00+00:00",
-      "title": "Stock Market Today: Dow, S&P 500, Nasdaq Futures Rise on Trade Truce Extension With China — BLIN, SPCX, CTRX in Focus (UPDATED)",
-      "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-24T08:31:38+00:00",
-      "title": "Sorry, Wall Street: Nvidia's GPUs Are Not The Biggest AI Chip Story Of 2027",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,

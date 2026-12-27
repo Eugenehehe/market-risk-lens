@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-26T22:15:55.799771+00:00",
+  "generated_at": "2026-12-27T01:40:32.779593+00:00",
   "snapshot": {
     "symbol": "IWM",
     "price": 268.07,
     "change_pct": 0.4873111669228214
   },
   "risk": {
-    "score": 54,
+    "score": 50,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/IWM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-17T02:18:37.363211+00:00",
-      "close": 272.94
-    },
     {
       "timestamp": "2026-11-17T10:51:30.791623+00:00",
       "close": 272.94
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-26T22:15:55.799771+00:00",
       "close": 268.07
+    },
+    {
+      "timestamp": "2026-12-27T01:40:32.779593+00:00",
+      "close": 268.07
     }
   ],
   "events": [
@@ -549,22 +549,6 @@
       "timestamp": "2026-12-25T01:20:00+00:00",
       "title": "Top 10 Economic Insights For 2027",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-24T15:02:00+00:00",
-      "title": "Global Leading Indicators, November 2026 - Downturn Underway",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-24T14:15:11+00:00",
-      "title": "Stock Market Today: A Holiday-Shortened Day Starts the ‘Santa Claus Rally’ Period",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
