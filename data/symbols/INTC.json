@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T01:40:32.779593+00:00",
+  "generated_at": "2026-12-27T07:47:37.725341+00:00",
   "snapshot": {
     "symbol": "INTC",
     "price": 57.07,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/INTC"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-17T10:51:30.791623+00:00",
-      "close": 55.47
-    },
     {
       "timestamp": "2026-11-17T19:28:49.818465+00:00",
       "close": 53.72
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-27T01:40:32.779593+00:00",
       "close": 57.07
+    },
+    {
+      "timestamp": "2026-12-27T07:47:37.725341+00:00",
+      "close": 57.07
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-27T04:09:25+00:00",
+      "title": "3 Export Stocks With Limited China Exposure as Recession Fears Rise",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-26T18:05:59+00:00",
       "title": "Intel (INTC), Why Is This Fresh Development Drawing So Much Attention?",
@@ -557,14 +565,6 @@
       "timestamp": "2026-12-26T09:00:06+00:00",
       "title": "Benzinga Bulls and Bears: Anthropic, Intel, KB Home",
       "source": "Benzinga",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-26T08:39:55+00:00",
-      "title": "NMAI: A Unique CEF With Low Tech Exposure And A High Yield",
-      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
