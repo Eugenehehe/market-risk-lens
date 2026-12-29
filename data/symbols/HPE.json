@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-28T21:02:14.734261+00:00",
+  "generated_at": "2026-12-29T03:36:42.815725+00:00",
   "snapshot": {
     "symbol": "HPE",
     "price": 49.92,
     "change_pct": -1.963864886095834
   },
   "risk": {
-    "score": 62,
+    "score": 60,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/HPE"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-19T16:50:35.840656+00:00",
-      "close": 47.4
-    },
     {
       "timestamp": "2026-11-19T23:18:11.618060+00:00",
       "close": 45.49
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-28T21:02:14.734261+00:00",
       "close": 49.92
+    },
+    {
+      "timestamp": "2026-12-29T03:36:42.815725+00:00",
+      "close": 49.92
     }
   ],
   "events": [
@@ -540,14 +540,6 @@
     {
       "timestamp": "2026-12-28T08:39:31+00:00",
       "title": "Super Micro Is the Real Loser as Nvidia Takes On Its Biggest Customer, SpaceX",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-26T05:46:31+00:00",
-      "title": "Forget Nvidia: Super Micro Has More to Lose From Singapore’s Megaspeed Charges",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
