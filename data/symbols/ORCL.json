@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T03:36:42.815725+00:00",
+  "generated_at": "2026-12-29T11:38:39.431222+00:00",
   "snapshot": {
     "symbol": "ORCL",
     "price": 117.71,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ORCL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-19T23:18:11.618060+00:00",
-      "close": 110.57
-    },
     {
       "timestamp": "2026-11-20T04:03:32.359932+00:00",
       "close": 110.57
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-29T03:36:42.815725+00:00",
       "close": 117.71
+    },
+    {
+      "timestamp": "2026-12-29T11:38:39.431222+00:00",
+      "close": 117.71
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-29T00:30:03+00:00",
+      "title": "CubeSmart Just Hiked Its Dividend by Under 2%. If You Buy CUBE Stock, Prepare for a Slow Climb Higher.",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-28T20:50:20+00:00",
       "title": "“They Need the Money”: OpenAI’s Reported Q4 Miss Tests AMD’s Up-to-6-Gigawatt Deal",
@@ -530,6 +538,14 @@
       "sentiment": 0
     },
     {
+      "timestamp": "2026-12-28T17:35:29+00:00",
+      "title": "S&P 500 Top Movers for Dec. 28: Dollar Tree and Hershey Lead Gainers, Moderna and Dell Lead Declines",
+      "source": "ChartMill",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-28T17:06:02+00:00",
       "title": "Bad News for Oracle: OpenAI “Must Go Public Next Year,” and It Reportedly Just Missed Its Q4 Target",
       "source": "Yahoo",
@@ -549,22 +565,6 @@
       "timestamp": "2026-12-28T16:06:25+00:00",
       "title": "Oracle: One Notch Above Junk With 2-3 Years Of Negative FCFs Ahead",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-28T15:58:00+00:00",
-      "title": "MDB vs. ORCL: Which Stock Is a Better Bet on AI-Driven Database Growth?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-28T15:33:02+00:00",
-      "title": "AMD’s 10-Year Return Is Extraordinary. Can AI Fuel Another Run?",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
