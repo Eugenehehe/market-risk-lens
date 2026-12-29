@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T11:38:39.431222+00:00",
+  "generated_at": "2026-12-29T19:08:36.327377+00:00",
   "snapshot": {
     "symbol": "ASML",
-    "price": 1402.11,
-    "change_pct": 4.281761792137084
+    "price": 1377.18,
+    "change_pct": -1.7780345336671055
   },
   "risk": {
-    "score": 76,
-    "label": "高風險：價格波動、事件或期權結構偏緊"
+    "score": 65,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ASML"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-20T04:03:32.359932+00:00",
-      "close": 1356.2
-    },
     {
       "timestamp": "2026-11-20T12:45:44.248513+00:00",
       "close": 1356.2
@@ -502,68 +498,72 @@
     {
       "timestamp": "2026-12-29T11:38:39.431222+00:00",
       "close": 1402.11
+    },
+    {
+      "timestamp": "2026-12-29T19:08:36.327377+00:00",
+      "close": 1377.18
     }
   ],
   "events": [
     {
-      "timestamp": "2026-12-29T00:55:58+00:00",
-      "title": "Why ASML Holding Stock Triumphed Today",
+      "timestamp": "2026-12-29T16:21:01+00:00",
+      "title": "ASML Is Down 30% From Its June High. What Will It Take to Get Back to $1,950?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-29T00:19:50+00:00",
-      "title": "S&P 500, Nasdaq Futures Slip As Geopolitics Take Centerstage —  BE, NVDA, ASML, AAPL, IONQ In Focus",
+      "timestamp": "2026-12-29T16:08:15+00:00",
+      "title": "Samsung Stock and ASML Shares Facing the AI Cash Crunch",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-28T22:50:34+00:00",
-      "title": "US Chip Controls Are at a Crossroads. Is Washington Ready for What's Next?",
+      "timestamp": "2026-12-29T13:05:51+00:00",
+      "title": "Semiconductor Equipment Stocks’ Profit-Price Disconnect Creates a Contrarian Watchlist",
+      "source": "ChartMill",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-29T12:48:53+00:00",
+      "title": "China Is on Track for Record Chip-Tool Imports in 2026, per SemiAnalysis. That Could Make ASML’s 2027 Drop Steeper",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-28T20:22:33+00:00",
-      "title": "Tracking Pat Dorsey's Dorsey Asset Management 13F Portfolio - Q3 2026 Update",
+      "timestamp": "2026-12-29T12:08:30+00:00",
+      "title": "Trump's Chip Decision Exposes a Bigger Risk Than Nvidia",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-29T10:24:32+00:00",
+      "title": "Why I'm Adding To Chips After The Export Law",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-28T16:51:28+00:00",
-      "title": "2027: Stagflation Is Becoming A Distinct Possibility",
+      "timestamp": "2026-12-29T10:03:58+00:00",
+      "title": "TSMC: Critical AI-Chip Maker A Bargain After Irrational Sell-Off",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
     },
     {
-      "timestamp": "2026-12-28T16:42:43+00:00",
-      "title": "Here’s What Positions ASML Holding N.V. (ASML) for Multi-Year Returns",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-28T16:20:38+00:00",
-      "title": "Sandisk Falls 2% as Trump Lets Chip Export Bill Become Law, Calling It a National Security Danger",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-28T16:05:02+00:00",
-      "title": "Prediction: This Will Be the Top-Performing AI Semiconductor Stock in 2027",
+      "timestamp": "2026-12-29T09:49:36+00:00",
+      "title": "ASML Has More to Lose in China Than Chipmaking Equipment Sales",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-29T11:38:39.431222+00:00",
+  "generated_at": "2026-12-29T19:08:36.327377+00:00",
   "snapshot": {
     "symbol": "GLW",
-    "price": 107.07,
-    "change_pct": -0.03734478573429456
+    "price": 105.33,
+    "change_pct": -1.6251050714485848
   },
   "risk": {
-    "score": 41,
-    "label": "低到中風險：暫無明顯異常"
+    "score": 58,
+    "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
     "score": 0,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/GLW"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-20T04:03:32.359932+00:00",
-      "close": 105.97
-    },
     {
       "timestamp": "2026-11-20T12:45:44.248513+00:00",
       "close": 105.97
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-29T11:38:39.431222+00:00",
       "close": 107.07
+    },
+    {
+      "timestamp": "2026-12-29T19:08:36.327377+00:00",
+      "close": 105.33
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-29T12:11:01+00:00",
+      "title": "1 Unstoppable AI Stock That Could Soar by 59% in 2027, According to Wall Street",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-29T08:13:18+00:00",
       "title": "3 US Growth Stocks Built To Handle Higher Rates And AI Infrastructure Demand",
@@ -517,6 +525,14 @@
       "timestamp": "2026-12-28T13:26:32+00:00",
       "title": "Why Corning (GLW) Rebound History May Not Help",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-28T11:32:00+00:00",
+      "title": "Stock of the Day: Disappointed Investors Push Corning Lower",
+      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
