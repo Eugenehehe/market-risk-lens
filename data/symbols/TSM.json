@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-30T07:14:08.954883+00:00",
+  "generated_at": "2026-12-30T15:16:44.562190+00:00",
   "snapshot": {
     "symbol": "TSM",
-    "price": 342.59,
-    "change_pct": -1.5630836422147465
+    "price": 345.86,
+    "change_pct": 0.9544937096821471
   },
   "risk": {
-    "score": 63,
+    "score": 58,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/TSM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-21T01:48:48.069249+00:00",
-      "close": 318.71
-    },
     {
       "timestamp": "2026-11-21T08:52:17.817500+00:00",
       "close": 318.71
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-30T07:14:08.954883+00:00",
       "close": 342.59
+    },
+    {
+      "timestamp": "2026-12-30T15:16:44.562190+00:00",
+      "close": 345.86
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-30T07:17:43+00:00",
+      "title": "TSMC: Beware The Cracks In Taiwan's Silicon Shield",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-29T21:48:40+00:00",
       "title": "Trump: “Almost All Chips Are Made in China (Taiwan!).” Here’s the Downside Scenario for TSMC and Nvidia",
@@ -557,14 +565,6 @@
       "timestamp": "2026-12-29T20:14:58+00:00",
       "title": "Tracking Polen Capital Management's 13F Portfolio - Q3 2026 Update",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-29T19:38:57+00:00",
-      "title": "Google, AMD Reportedly Gain Ground On Nvidia As Huang Faces Washington Fallout",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
