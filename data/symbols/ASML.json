@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:35:45.956020+00:00",
+  "generated_at": "2026-12-30T07:14:08.954883+00:00",
   "snapshot": {
     "symbol": "ASML",
     "price": 1375.28,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ASML"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-20T20:46:47.858598+00:00",
-      "close": 1268.89
-    },
     {
       "timestamp": "2026-11-21T01:48:48.069249+00:00",
       "close": 1266.22
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-30T00:35:45.956020+00:00",
       "close": 1375.28
+    },
+    {
+      "timestamp": "2026-12-30T07:14:08.954883+00:00",
+      "close": 1375.28
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-30T04:44:27+00:00",
+      "title": "Nvidia Chips Were Never the Lever on China, Says Daniel Newman: It's 'a Dutch Company Most Americans Can't Name'",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-29T21:45:04+00:00",
       "title": "Here's Why ASML (ASML) Fell More Than Broader Market",
@@ -557,14 +565,6 @@
       "timestamp": "2026-12-29T12:08:30+00:00",
       "title": "Trump's Chip Decision Exposes a Bigger Risk Than Nvidia",
       "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-29T10:24:32+00:00",
-      "title": "Why I'm Adding To Chips After The Export Law",
-      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

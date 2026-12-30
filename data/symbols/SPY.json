@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T00:35:45.956020+00:00",
+  "generated_at": "2026-12-30T07:14:08.954883+00:00",
   "snapshot": {
     "symbol": "SPY",
     "price": 736.27,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SPY"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-20T20:46:47.858598+00:00",
-      "close": 693.46
-    },
     {
       "timestamp": "2026-11-21T01:48:48.069249+00:00",
       "close": 689.81
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-30T00:35:45.956020+00:00",
       "close": 736.27
+    },
+    {
+      "timestamp": "2026-12-30T07:14:08.954883+00:00",
+      "close": 736.27
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-30T03:31:36+00:00",
+      "title": "Jim Cramer Sees Weeks of ‘Purgatory’ for Stocks After Death Cross Hits S&P 500 and Dow",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-29T22:53:25+00:00",
       "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-29T16:42:27+00:00",
       "title": "Elliott Wanted to Break Up Phillips 66. The Stock Has More Than Doubled Since",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-29T16:35:06+00:00",
-      "title": "Merck's Cancer Drug Loses Its Patent In 2028. Sell?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
