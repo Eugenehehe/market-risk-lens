@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T19:08:36.327377+00:00",
+  "generated_at": "2026-12-30T00:35:45.956020+00:00",
   "snapshot": {
     "symbol": "IWM",
-    "price": 266.03,
-    "change_pct": -0.4416002395119967
+    "price": 266.58,
+    "change_pct": -0.23576961940047214
   },
   "risk": {
-    "score": 54,
+    "score": 52,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/IWM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-20T12:45:44.248513+00:00",
-      "close": 264.22
-    },
     {
       "timestamp": "2026-11-20T20:46:47.858598+00:00",
       "close": 258.29
@@ -502,9 +498,29 @@
     {
       "timestamp": "2026-12-29T19:08:36.327377+00:00",
       "close": 266.03
+    },
+    {
+      "timestamp": "2026-12-30T00:35:45.956020+00:00",
+      "close": 266.58
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-29T17:28:11+00:00",
+      "title": "S&P 500 Outlook For 2027: Don't Count The Bull Market Out Yet",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-29T14:18:57+00:00",
+      "title": "Stock Market Today: Dow, S&P 500, and Nasdaq in Focus at the Opening Bell",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-29T12:18:22+00:00",
       "title": "The Stock Market Faces A Steep Decline In 2027 As The Fed Fights Inflation",
@@ -548,22 +564,6 @@
     {
       "timestamp": "2026-12-29T07:37:29+00:00",
       "title": "2027 S&P 500 Market Outlook: Earnings Growth May Not Be Enough",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-29T04:29:04+00:00",
-      "title": "Two AI Software Stocks I'd Own With Treasuries Yielding 5%",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-29T00:30:00+00:00",
-      "title": "AI Data Center Mania Blows Out Trade Deficit",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,

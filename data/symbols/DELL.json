@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T19:08:36.327377+00:00",
+  "generated_at": "2026-12-30T00:35:45.956020+00:00",
   "snapshot": {
     "symbol": "DELL",
-    "price": 358.64,
-    "change_pct": 0.28241478623158844
+    "price": 357.18,
+    "change_pct": -0.12582837010317593
   },
   "risk": {
-    "score": 53,
+    "score": 52,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/DELL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-20T12:45:44.248513+00:00",
-      "close": 312.54
-    },
     {
       "timestamp": "2026-11-20T20:46:47.858598+00:00",
       "close": 279.86
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-29T19:08:36.327377+00:00",
       "close": 358.64
+    },
+    {
+      "timestamp": "2026-12-30T00:35:45.956020+00:00",
+      "close": 357.18
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-29T20:21:00+00:00",
+      "title": "Top Research Reports for Dell, BHP & Boeing",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-29T15:55:07+00:00",
       "title": "What Would Make Super Micro Stock A Buy?",
@@ -538,6 +546,14 @@
       "sentiment": 0
     },
     {
+      "timestamp": "2026-12-29T14:00:03+00:00",
+      "title": "Dell Stock Still Looks Undervalued Using 3 Methods - Shorting Puts Works",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-29T13:38:00+00:00",
       "title": "Can Apple Sustain Its Gross Margin Expansion Amid Rising Memory Costs?",
       "source": "Yahoo",
@@ -548,22 +564,6 @@
     {
       "timestamp": "2026-12-29T13:06:33+00:00",
       "title": "Micron’s and Sandisk’s “Excess Profitability” Is Hyperscaler Spending, per Josh Brown. Memory’s Boom Now Rides Big Tech’s Margins",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-29T12:48:00+00:00",
-      "title": "The Zacks Analyst Blog Highlights Dell Technologies, Sandisk, Lattice Semiconductor and CrowdStrike",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-29T12:37:13+00:00",
-      "title": "Super Micro Computer Shed 38% Of Its Market Cap in 3 Months: This Wall Street Pro Says 143% Will Materialize Within 12 Months",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-29T19:08:36.327377+00:00",
+  "generated_at": "2026-12-30T00:35:45.956020+00:00",
   "snapshot": {
     "symbol": "HPE",
-    "price": 49.42,
-    "change_pct": -1.001602564102566
+    "price": 49.1,
+    "change_pct": -1.6426282051282048
   },
   "risk": {
-    "score": 59,
+    "score": 64,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/HPE"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-20T12:45:44.248513+00:00",
-      "close": 45.49
-    },
     {
       "timestamp": "2026-11-20T20:46:47.858598+00:00",
       "close": 41.47
@@ -502,9 +498,37 @@
     {
       "timestamp": "2026-12-29T19:08:36.327377+00:00",
       "close": 49.42
+    },
+    {
+      "timestamp": "2026-12-30T00:35:45.956020+00:00",
+      "close": 49.1
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-29T23:48:47+00:00",
+      "title": "Scott Bessent: America’s “Investment Supercycle Is in Full Swing.” Dell and Nvidia Are Cashing the Checks",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-29T20:17:55+00:00",
+      "title": "This Pipeline Stock Yields Nearly 6% and Generates Almost Twice the Cash Needed to Cover Its Payout",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-29T20:10:03+00:00",
+      "title": "What Is Hewlett Packard Enterprise (HPE) Proving With Its New Multicloud Software Win?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-29T13:55:02+00:00",
       "title": "Wall Street Analysts Believe Hewlett Packard Enterprise (HPE) Could Rally 27.26%: Here's is How to Trade",
@@ -541,30 +565,6 @@
       "timestamp": "2026-12-29T12:00:00+00:00",
       "title": "Can Extreme Networks' 3 Growth Engines Sustain Its FY2027 Momentum?",
       "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-29T11:06:54+00:00",
-      "title": "TSMC and Micron Are Building “Hundred Billion Dollar Plus Factories” in the US, Investor Says. Is Micron’s Glut Coming?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-29T10:16:48+00:00",
-      "title": "AI Agents Generate “Up to 450% More Traffic” Than Humans, per Cisco Research. That’s Great News for Cisco and Arista",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-29T09:03:23+00:00",
-      "title": "EXCLUSIVE: ‘It’s Been All Nvidia’ — but AI Customers Are Starting to Ask for Alternatives, Cloud CEO Says",
-      "source": "Benzinga",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
