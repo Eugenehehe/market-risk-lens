@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T16:54:32.972098+00:00",
+  "generated_at": "2026-12-31T22:28:15.816772+00:00",
   "snapshot": {
     "symbol": "SOXX",
-    "price": 135.28,
-    "change_pct": -1.8429836017994417
+    "price": 135.67,
+    "change_pct": -1.5600058046727705
   },
   "risk": {
-    "score": 65,
+    "score": 63,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-22T08:53:20.913410+00:00",
-      "close": 123.4
-    },
     {
       "timestamp": "2026-11-22T16:50:57.149375+00:00",
       "close": 123.4
@@ -502,9 +498,21 @@
     {
       "timestamp": "2026-12-31T16:54:32.972098+00:00",
       "close": 135.28
+    },
+    {
+      "timestamp": "2026-12-31T22:28:15.816772+00:00",
+      "close": 135.67
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-31T13:10:15+00:00",
+      "title": "Wall Street Fears The Memory Cycle, But Micron Just Locked In $172 Billion",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-31T09:37:11+00:00",
       "title": "My Top Three Tech Stocks For 2027",
@@ -557,14 +565,6 @@
       "timestamp": "2026-12-29T22:53:25+00:00",
       "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
       "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-29T21:18:54+00:00",
-      "title": "Cuba And China: 3 Stocks That May Win",
-      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

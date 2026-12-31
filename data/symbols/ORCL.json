@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T16:54:32.972098+00:00",
+  "generated_at": "2026-12-31T22:28:15.816772+00:00",
   "snapshot": {
     "symbol": "ORCL",
-    "price": 110.29,
-    "change_pct": -2.7596543819432107
+    "price": 111.04,
+    "change_pct": -2.09839534473637
   },
   "risk": {
-    "score": 73,
+    "score": 67,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/ORCL"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-22T08:53:20.913410+00:00",
-      "close": 101.19
-    },
     {
       "timestamp": "2026-11-22T16:50:57.149375+00:00",
       "close": 101.19
@@ -502,9 +498,53 @@
     {
       "timestamp": "2026-12-31T16:54:32.972098+00:00",
       "close": 110.29
+    },
+    {
+      "timestamp": "2026-12-31T22:28:15.816772+00:00",
+      "close": 111.04
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-31T21:20:25+00:00",
+      "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Chips as Nvidia Pushes Back. That’s More OpenAI Risk for Broadcom",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-31T19:02:05+00:00",
+      "title": "Big Tech’s $1.2 Trillion Spending Bill for 2027 Beats the Rest of the S&P 500 Put Together",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-31T18:26:59+00:00",
+      "title": "In 2028, Anthropic “Will Be Broadcom’s Largest Customer,” per Gil Luria. Broadcom’s Growth Now Rides on Two AI Labs",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-31T17:55:08+00:00",
+      "title": "Broadcom’s Reported $15.7B Oracle Deal Locks Out Nvidia—Buy the Custom Silicon Breakout",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-31T16:10:04+00:00",
+      "title": "What Are IBM Stock Bears Missing?",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-31T15:16:33+00:00",
       "title": "Broadcom Reportedly Agrees to Lend Oracle Up to $15.7 Billion for OpenAI’s Jalapeño Chips. Cerebras Is the Real Loser",
@@ -524,46 +564,6 @@
     {
       "timestamp": "2026-12-31T14:58:48+00:00",
       "title": "Amazon is outperforming its hyperscaler rivals: 3 things to watch in 2027",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-31T14:52:00+00:00",
-      "title": "Broadcom Is Reportedly Lending Oracle Up to $15.7 Billion",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-31T14:20:49+00:00",
-      "title": "Not Good: OpenAI’s Lenders Turn Tougher and Project Jupiter’s Pipeline Slips. That’s a Double Hit for Oracle",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-31T14:10:00+00:00",
-      "title": "CBRS Hyperscaler Deals Lift Demand Visibility: Can It Beat AMD & INTC?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-31T13:51:11+00:00",
-      "title": "Broadcom Is Only Up 13% in 2026, but Its Adjusted Earnings Grew 72%. Time to Buy?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-31T13:37:26+00:00",
-      "title": "Amazon stock crushes Microsoft, Alphabet, Meta, and Oracle in 2026 as AWS fuels its AI comeback",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
