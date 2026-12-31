@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T01:52:46.458495+00:00",
+  "generated_at": "2026-12-31T08:52:16.956390+00:00",
   "snapshot": {
     "symbol": "SPY",
     "price": 729.61,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SPY"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-21T21:50:22.458033+00:00",
-      "close": 689.81
-    },
     {
       "timestamp": "2026-11-22T01:43:03.679531+00:00",
       "close": 689.81
@@ -502,13 +498,41 @@
     {
       "timestamp": "2026-12-31T01:52:46.458495+00:00",
       "close": 729.61
+    },
+    {
+      "timestamp": "2026-12-31T08:52:16.956390+00:00",
+      "close": 729.61
     }
   ],
   "events": [
     {
+      "timestamp": "2026-12-31T00:05:00+00:00",
+      "title": "When The Majority Doesn't Rule",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
       "timestamp": "2026-12-30T23:51:20+00:00",
       "title": "S&P 500, Nasdaq Drop For Third Session Amid Broader Tech Weakness, While Fed Minutes Reveal Lingering Inflation —  ANT, UBER, INTC, NVDA, SPCX In Focus",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-30T23:48:43+00:00",
+      "title": "IDEX: Advantaged Markets Are Starting To Matter",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2026-12-30T23:03:41+00:00",
+      "title": "Avista: Not Likely To Benefit From Data Centers, But Valuation Is Nice",
+      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -540,30 +564,6 @@
     {
       "timestamp": "2026-12-30T20:30:55+00:00",
       "title": "Borrowing Mistakes Are Rarest Around 53. How Do You Stay Sharp?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-30T18:17:39+00:00",
-      "title": "The 10-Year Treasury Yield Is Above 5% and Morgan Stanley Has a Warning for Stock Investors",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-30T18:02:07+00:00",
-      "title": "Eaton Has a $20 Billion Backlog and Its Worst Quarter in a Decade",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-30T16:56:49+00:00",
-      "title": "4 S&P 500 Consumer Staples Dividend Stocks That Struggled in 2026 and Can Rebound in 2027",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
