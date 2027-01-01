@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-31T22:28:15.816772+00:00",
+  "generated_at": "2027-01-01T03:05:55.381884+00:00",
   "snapshot": {
     "symbol": "SOXX",
     "price": 135.67,
     "change_pct": -1.5600058046727705
   },
   "risk": {
-    "score": 63,
+    "score": 61,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-22T16:50:57.149375+00:00",
-      "close": 123.4
-    },
     {
       "timestamp": "2026-11-22T22:12:20.022819+00:00",
       "close": 123.4
@@ -502,6 +498,10 @@
     {
       "timestamp": "2026-12-31T22:28:15.816772+00:00",
       "close": 135.67
+    },
+    {
+      "timestamp": "2027-01-01T03:05:55.381884+00:00",
+      "close": 135.67
     }
   ],
   "events": [
@@ -557,14 +557,6 @@
       "timestamp": "2026-12-30T03:22:31+00:00",
       "title": "My 2027 Hot Take: Semis Unlikely To See New ATHs",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-29T22:53:25+00:00",
-      "title": "S&P 500, Nasdaq Drop Most In A Week After Cyberattack Targets Google’s Gemini —  NVDA, GOOG, SBUX, SPCX, COIN In Focus",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
