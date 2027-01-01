@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:05:55.381884+00:00",
+  "generated_at": "2027-01-01T10:56:09.458124+00:00",
   "snapshot": {
     "symbol": "META",
     "price": 703.13,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/META"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-22T22:12:20.022819+00:00",
-      "close": 560.84
-    },
     {
       "timestamp": "2026-11-23T02:49:26.418677+00:00",
       "close": 560.84
@@ -502,9 +498,21 @@
     {
       "timestamp": "2027-01-01T03:05:55.381884+00:00",
       "close": 703.13
+    },
+    {
+      "timestamp": "2027-01-01T10:56:09.458124+00:00",
+      "close": 703.13
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-31T23:44:00+00:00",
+      "title": "ETY: Very Attractive Price, But Substantial Tech Exposure Poses Risks In 2027",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-31T23:13:31+00:00",
       "title": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
@@ -556,14 +564,6 @@
     {
       "timestamp": "2026-12-31T18:55:30+00:00",
       "title": "Trump Media Is Up 4% Today but Still Down 87% in 2026 After the Nuclear Fusion Pivot. What Will It Take to Get DJT Stock Back to $2?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-31T18:33:00+00:00",
-      "title": "House Democrat has 3 blunt words for SpaceX and Anthropic",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T03:05:55.381884+00:00",
+  "generated_at": "2027-01-01T10:56:09.458124+00:00",
   "snapshot": {
     "symbol": "TSM",
     "price": 339.09,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/TSM"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-22T22:12:20.022819+00:00",
-      "close": 318.71
-    },
     {
       "timestamp": "2026-11-23T02:49:26.418677+00:00",
       "close": 318.71
@@ -502,9 +498,21 @@
     {
       "timestamp": "2027-01-01T03:05:55.381884+00:00",
       "close": 339.09
+    },
+    {
+      "timestamp": "2027-01-01T10:56:09.458124+00:00",
+      "close": 339.09
     }
   ],
   "events": [
+    {
+      "timestamp": "2026-12-31T23:29:00+00:00",
+      "title": "TSMC: The AI Boom Is Far From Over, But The Growth Premium Is Gone",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2026-12-31T21:07:56+00:00",
       "title": "Broadcom (AVGO) Customers Face Up To Two Year Waits For AI Chips",
@@ -557,14 +565,6 @@
       "timestamp": "2026-12-31T08:40:22+00:00",
       "title": "KLA Corporation Is Cheap Only If You Forget About Taiwan",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-31T08:03:37+00:00",
-      "title": "China’s Yttrium Could “Grind Much of the Semiconductor Supply Chain Down to a Halt.” Lam Research and TSMC Are Exposed",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
