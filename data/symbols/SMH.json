@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T18:45:54.940640+00:00",
+  "generated_at": "2027-01-02T00:16:20.743445+00:00",
   "snapshot": {
     "symbol": "SMH",
-    "price": 431.08,
-    "change_pct": -1.3862835704808507
+    "price": 431.04,
+    "change_pct": -1.3954339570846797
   },
   "risk": {
-    "score": 62,
+    "score": 60,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-23T11:22:02.314788+00:00",
-      "close": 400.06
-    },
     {
       "timestamp": "2026-11-23T22:47:21.654030+00:00",
       "close": 460.18
@@ -502,6 +498,10 @@
     {
       "timestamp": "2027-01-01T18:45:54.940640+00:00",
       "close": 431.08
+    },
+    {
+      "timestamp": "2027-01-02T00:16:20.743445+00:00",
+      "close": 431.04
     }
   ],
   "events": [
@@ -557,14 +557,6 @@
       "timestamp": "2026-12-31T01:05:00+00:00",
       "title": "SOXX: Up 40%, Down 35%, But Just Getting Started",
       "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-30T21:47:38+00:00",
-      "title": "Update: US Equity Indexes Slump Third Day Following Hawkish Fed Meeting Minutes",
-      "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0

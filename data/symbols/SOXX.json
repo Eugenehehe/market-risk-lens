@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-01T18:45:54.940640+00:00",
+  "generated_at": "2027-01-02T00:16:20.743445+00:00",
   "snapshot": {
     "symbol": "SOXX",
-    "price": 135.7,
-    "change_pct": -1.5382382818168616
+    "price": 135.67,
+    "change_pct": -1.5600058046727705
   },
   "risk": {
-    "score": 63,
+    "score": 59,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SOXX"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-23T11:22:02.314788+00:00",
-      "close": 123.4
-    },
     {
       "timestamp": "2026-11-23T22:47:21.654030+00:00",
       "close": 140.22
@@ -502,6 +498,10 @@
     {
       "timestamp": "2027-01-01T18:45:54.940640+00:00",
       "close": 135.7
+    },
+    {
+      "timestamp": "2027-01-02T00:16:20.743445+00:00",
+      "close": 135.67
     }
   ],
   "events": [
@@ -548,22 +548,6 @@
     {
       "timestamp": "2026-12-31T01:05:00+00:00",
       "title": "SOXX: Up 40%, Down 35%, But Just Getting Started",
-      "source": "SeekingAlpha",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-30T08:26:37+00:00",
-      "title": "NVDA, INTC, MU Face Emboldened China In 2027 — Huawei Touts Record $150B Sales This Year, More Investment",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-30T03:22:31+00:00",
-      "title": "My 2027 Hot Take: Semis Unlikely To See New ATHs",
       "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
