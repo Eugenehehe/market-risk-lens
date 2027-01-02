@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-02T00:16:20.743445+00:00",
+  "generated_at": "2027-01-02T06:46:47.668780+00:00",
   "snapshot": {
     "symbol": "SMH",
     "price": 431.04,
     "change_pct": -1.3954339570846797
   },
   "risk": {
-    "score": 60,
+    "score": 62,
     "label": "中等風險：需要跨市場與期權牆確認"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/SMH"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-23T22:47:21.654030+00:00",
-      "close": 460.18
-    },
     {
       "timestamp": "2026-11-24T06:30:20.298202+00:00",
       "close": 460.18
@@ -502,9 +498,21 @@
     {
       "timestamp": "2027-01-02T00:16:20.743445+00:00",
       "close": 431.04
+    },
+    {
+      "timestamp": "2027-01-02T06:46:47.668780+00:00",
+      "close": 431.04
     }
   ],
   "events": [
+    {
+      "timestamp": "2027-01-01T16:27:38+00:00",
+      "title": "The Chip Crash Spared Just 4 of 21 Stocks, Led by Broadcom and NXP",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
     {
       "timestamp": "2027-01-01T11:41:38+00:00",
       "title": "Memory Demand Still Points To A Strong 2027 For Chips",

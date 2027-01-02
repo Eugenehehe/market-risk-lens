@@ -1,12 +1,12 @@
 {
-  "generated_at": "2027-01-02T00:16:20.743445+00:00",
+  "generated_at": "2027-01-02T06:46:47.668780+00:00",
   "snapshot": {
     "symbol": "FUTU",
     "price": 87.29,
     "change_pct": 0.7851287380210126
   },
   "risk": {
-    "score": 41,
+    "score": 43,
     "label": "低到中風險：暫無明顯異常"
   },
   "prepricing": {
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/FUTU"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-23T22:47:21.654030+00:00",
-      "close": 88.5
-    },
     {
       "timestamp": "2026-11-24T06:30:20.298202+00:00",
       "close": 88.5
@@ -502,9 +498,22 @@
     {
       "timestamp": "2027-01-02T00:16:20.743445+00:00",
       "close": 87.29
+    },
+    {
+      "timestamp": "2027-01-02T06:46:47.668780+00:00",
+      "close": 87.29
     }
   ],
-  "events": [],
+  "events": [
+    {
+      "timestamp": "2027-01-01T22:06:45+00:00",
+      "title": "3 Stocks Riding Higher Cash Yields in U.S. Money Markets",
+      "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    }
+  ],
   "cross_market": [],
   "probability_distribution": {
     "p10": null,
