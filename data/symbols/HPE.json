@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-02T14:06:57.052751+00:00",
+  "generated_at": "2027-01-02T19:23:23.528969+00:00",
   "snapshot": {
     "symbol": "HPE",
     "price": 48.69,
@@ -23,10 +23,6 @@
     "error": "401 Client Error: Unauthorized for url: https://query2.finance.yahoo.com/v7/finance/options/HPE"
   },
   "price_series": [
-    {
-      "timestamp": "2026-11-24T18:11:45.757758+00:00",
-      "close": 40.37
-    },
     {
       "timestamp": "2026-11-25T02:31:33.151582+00:00",
       "close": 40.19
@@ -502,6 +498,10 @@
     {
       "timestamp": "2027-01-02T14:06:57.052751+00:00",
       "close": 48.69
+    },
+    {
+      "timestamp": "2027-01-02T19:23:23.528969+00:00",
+      "close": 48.69
     }
   ],
   "events": [
@@ -509,6 +509,22 @@
       "timestamp": "2027-01-02T12:25:28+00:00",
       "title": "NetApp Is Down 16% From Its October High. What Will It Take to Get Back to $240?",
       "source": "Yahoo",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2027-01-02T09:52:27+00:00",
+      "title": "Hewlett Packard: Lower Margins Are Priced In, But Networking Is Still Unproven",
+      "source": "SeekingAlpha",
+      "event_type": "news",
+      "severity": 3,
+      "sentiment": 0
+    },
+    {
+      "timestamp": "2027-01-02T09:31:50+00:00",
+      "title": "Hewlett Packard: One Fundamental Metric To Watch In 2027 Amid High Demand",
+      "source": "SeekingAlpha",
       "event_type": "news",
       "severity": 3,
       "sentiment": 0
@@ -548,22 +564,6 @@
     {
       "timestamp": "2026-12-31T12:36:00+00:00",
       "title": "Can HPE Sustain Its Operating Margin Expansion Through 2027?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-31T12:24:00+00:00",
-      "title": "Can SMCI Turn Record AI Revenues Into Positive Cash Flow?",
-      "source": "Yahoo",
-      "event_type": "news",
-      "severity": 3,
-      "sentiment": 0
-    },
-    {
-      "timestamp": "2026-12-31T12:15:26+00:00",
-      "title": "Is AMD Worth 12 Times Hewlett Packard Enterprise?",
       "source": "Yahoo",
       "event_type": "news",
       "severity": 3,
